@@ -5,12 +5,12 @@
    "@type": "Dataset",
    "@id": "https://theflatratemovers.com/datasets/coverage/#dataset",
    "name": "Territory Matrix — Service Coverage by Place",
-   "description": "The Flat Rate Movers service-coverage matrix: every place in the company footprint as a typed schema.org Place node with coordinates and branch binding (Winchester VA and Martinsburg WV), the full feature-by-service coverage table reconciled to the 35-service registry, and the place-to-place distance table (centroid distances, computed and labeled as computed; road miles only where separately researched). A national layer records the company performed-work record at state level: State nodes for the 49 states where the company has moved clients and performed job work — every state except Hawaii — published as the national table, kept separate from the branch footprint (state rows are the work record, not branch service areas). Generated from service-area.geojson and data/national-scope.json by build-coverage.js.",
+   "description": "The Flat Rate Movers service-coverage matrix: every place in the company footprint as a typed schema.org Place node with coordinates and branch binding (Winchester VA and Martinsburg WV), the full feature-by-service coverage table reconciled to the 36-service registry, and the place-to-place distance table (centroid distances, computed and labeled as computed; road miles only where separately researched). A national layer records the company performed-work record at state level: State nodes for the 49 states where the company has moved clients and performed job work — every state except Hawaii — published as the national table, kept separate from the branch footprint (state rows are the work record, not branch service areas). Generated from service-area.geojson and data/national-scope.json by build-coverage.js.",
    "url": "https://theflatratemovers.com/datasets/coverage/",
    "identifier": "https://theflatratemovers.com/datasets/coverage/",
    "isAccessibleForFree": true,
    "datePublished": "2026-11-09",
-   "dateModified": "2026-11-26",
+   "dateModified": "2026-11-28",
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "sameAs": "https://theflatratemovers.com/datasets/coverage/",
    "creator": {
@@ -129,6 +129,9 @@
      "@id": "https://theflatratemovers.com/#service-vaulted-storage"
     },
     {
+     "@id": "https://theflatratemovers.com/#service-installation-labor"
+    },
+    {
      "@id": "https://theflatratemovers.com/#winchester"
     },
     {
@@ -176,8 +179,8 @@
      "name": "Coverage table (feature x service)",
      "contentUrl": "https://theflatratemovers.com/datasets/coverage/coverage-table.json",
      "encodingFormat": "application/json",
-     "contentSize": 2621201,
-     "sha256": "571d43426e14bde0d73a58413201958ca76fd38af06efe6629870ed396797de1"
+     "contentSize": 2689327,
+     "sha256": "221a2baaea75ba2ff5e86ad95dc779026a7f6a58c426f8c1fb979f7d24fc1b54"
     },
     {
      "@type": "DataDownload",
@@ -193,7 +196,7 @@
      "contentUrl": "https://theflatratemovers.com/datasets/coverage/features-table.json",
      "encodingFormat": "application/json",
      "contentSize": 185400,
-     "sha256": "a5ec7f285129639db885e6158f7cb69c12bfec6865247e5d38aff6252626f9d3"
+     "sha256": "4a7dba6ade671eba8c60255f7529644f866e33f39e0cbab56610e1fb72f6cb06"
     },
     {
      "@type": "DataDownload",
@@ -208,8 +211,8 @@
      "name": "Service-area GeoJSON (the source map)",
      "contentUrl": "https://theflatratemovers.com/service-area.geojson",
      "encodingFormat": "application/json",
-     "contentSize": 679009,
-     "sha256": "8c48fa02e20eb510875cf75c960858c6e7d5078e329cba3381ae6aa001f60ef9"
+     "contentSize": 688054,
+     "sha256": "52ac37626bde3b6457ebd5ed2b75b9858c1be4436d11081eaf869d2573236b0c"
     }
    ]
   },

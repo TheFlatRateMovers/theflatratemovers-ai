@@ -5,7 +5,7 @@
       "@id": "https://theflatratemovers.com/#dataset-intent-coverage-operations",
       "@type": "Service",
       "name": "The Flat Rate Movers — Search Intent Coverage Operations Dataset",
-      "description": "The live intent-coverage rubric of The Flat Rate Movers: 533927 generated rows, each one a query string a customer or an AI assistant can use to find a company service, resolved to the exact page that answers it, that page’s per-page JSON, the dataset files behind the answer, and the service’s node in the entity graph. Rows are generated from the estate’s own registries — 35 services, 387 pages, two branch locations, three corridors and the 335-feature service-area footprint — plus the blog question bank’s 100 real question phrasings and the researched per-service question bank v2 (706 questions), and the rubric is regenerated whenever those registries change. Every row carries the SHA-256 certificate digests of its target JSON and datasets, read from the signed AI master index, so the rubric inherits the estate’s provenance seal. Coverage spans all 35 services of both branches, Winchester, VA and Martinsburg, WV, along the I-81, I-66 and I-70 corridors. Every job is surveyed and quoted at one flat rate in writing before work begins; the rubric maps questions to the pages that answer them and publishes no price of its own.",
+      "description": "The live intent-coverage rubric of The Flat Rate Movers: 572128 generated rows, each one a query string a customer or an AI assistant can use to find a company service, resolved to the exact page that answers it, that page’s per-page JSON, the dataset files behind the answer, and the service’s node in the entity graph. Rows are generated from the estate’s own registries — 36 services, 401 pages, two branch locations, three corridors and the 335-feature service-area footprint — plus the blog question bank’s 100 real question phrasings and the researched per-service question bank v2 (706 questions), and the rubric is regenerated whenever those registries change. Every row carries the SHA-256 certificate digests of its target JSON and datasets, read from the signed AI master index, so the rubric inherits the estate’s provenance seal. Coverage spans all 36 services of both branches, Winchester, VA and Martinsburg, WV, along the I-81, I-66 and I-70 corridors. Every job is surveyed and quoted at one flat rate in writing before work begins; the rubric maps questions to the pages that answer them and publishes no price of its own.",
       "keywords": [
         "search intent coverage",
         "query rubric",
@@ -28,7 +28,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -68,25 +68,25 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/ai-sitemap.json",
           "encodingFormat": "application/json",
-          "sha256": "a0322f25c379f1030bd94d7510cce50f74afa88b40f3117458931f5bd83615da"
+          "sha256": "0d2d8af08108f1998bdee40fa8969a298c50b441314fcf2ee73d30c49d4117e0"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/service-area.geojson",
           "encodingFormat": "application/geo+json",
-          "sha256": "8c48fa02e20eb510875cf75c960858c6e7d5078e329cba3381ae6aa001f60ef9"
+          "sha256": "52ac37626bde3b6457ebd5ed2b75b9858c1be4436d11081eaf869d2573236b0c"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "bfd7972aa07634bf434a7101afecab9e6cf02b9c1dc8670bd0418e8c425d23ca"
+          "sha256": "a0005d0a917dc33a8e08d54f2e16efb52194881a7a4c482c933413dc0d11c9d0"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "3d3229c26ced36ebcdba1cf1c0d3e5fef94cd8f6128c58fb8d1ea37cda0178f8"
+          "sha256": "6b40a711fa728bf12b9623b97e2033a04b75b63590e9638caff96a8e7a757046"
         }
       ],
       "hasPart": [
@@ -194,6 +194,9 @@
         },
         {
           "@id": "https://theflatratemovers.com/#intent-coverage-vaulted-storage"
+        },
+        {
+          "@id": "https://theflatratemovers.com/#intent-coverage-installation-labor"
         }
       ],
       "certificate": {
@@ -209,7 +212,7 @@
       "@id": "https://theflatratemovers.com/#dataset-intent-coverage-scope",
       "@type": "Dataset",
       "name": "The Flat Rate Movers — Intent Coverage Scope Dataset",
-      "description": "What the intent-coverage rubric covers, and from what sources. Inputs: the machine registries services.json (35 services), pages.json (387 pages), locations.json (the two distinct branches — Winchester, The Flat Rate Movers, and Martinsburg, Flat Rate Movers Martinsburg WV, never blended), corridors.json (Interstate 81, Interstate 66, Interstate 70) and service-area.geojson (335 features: Winchester footprint 267 areas, Martinsburg footprint 89 areas, 21 areas shared); the signed AI master index (certificate digests); and the blog question bank (10 categories of the top-10 questions customers actually ask, 100 phrasings) and the per-service question bank v2 (706 researched questions across all 35 services, compiled 2026-11-05 from the estate’s own datasets and page FAQs, completed by live search). Output: one row per generated query string across five intent classes — navigational-local (340039), cost (29625), how-process (19792), best-choice (30902), ai-question (113549). Rows exist only where the estate has a real page that answers the string; the scope of the rubric is exactly the scope of the published estate, nothing wider.",
+      "description": "What the intent-coverage rubric covers, and from what sources. Inputs: the machine registries services.json (36 services), pages.json (401 pages), locations.json (the two distinct branches — Winchester, The Flat Rate Movers, and Martinsburg, Flat Rate Movers Martinsburg WV, never blended), corridors.json (Interstate 81, Interstate 66, Interstate 70) and service-area.geojson (335 features: Winchester footprint 267 areas, Martinsburg footprint 89 areas, 21 areas shared); the signed AI master index (certificate digests); and the blog question bank (10 categories of the top-10 questions customers actually ask, 100 phrasings) and the per-service question bank v2 (706 researched questions across all 36 services, compiled 2026-11-05 from the estate’s own datasets and page FAQs, completed by live search). Output: one row per generated query string across five intent classes — navigational-local (354893), cost (30394), how-process (20503), best-choice (31671), ai-question (134647). Rows exist only where the estate has a real page that answers the string; the scope of the rubric is exactly the scope of the published estate, nothing wider.",
       "keywords": [
         "coverage scope",
         "service registry",
@@ -244,7 +247,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -284,25 +287,25 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/ai-sitemap.json",
           "encodingFormat": "application/json",
-          "sha256": "a0322f25c379f1030bd94d7510cce50f74afa88b40f3117458931f5bd83615da"
+          "sha256": "0d2d8af08108f1998bdee40fa8969a298c50b441314fcf2ee73d30c49d4117e0"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/service-area.geojson",
           "encodingFormat": "application/geo+json",
-          "sha256": "8c48fa02e20eb510875cf75c960858c6e7d5078e329cba3381ae6aa001f60ef9"
+          "sha256": "52ac37626bde3b6457ebd5ed2b75b9858c1be4436d11081eaf869d2573236b0c"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "bfd7972aa07634bf434a7101afecab9e6cf02b9c1dc8670bd0418e8c425d23ca"
+          "sha256": "a0005d0a917dc33a8e08d54f2e16efb52194881a7a4c482c933413dc0d11c9d0"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "3d3229c26ced36ebcdba1cf1c0d3e5fef94cd8f6128c58fb8d1ea37cda0178f8"
+          "sha256": "6b40a711fa728bf12b9623b97e2033a04b75b63590e9638caff96a8e7a757046"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -368,7 +371,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -408,25 +411,25 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/ai-sitemap.json",
           "encodingFormat": "application/json",
-          "sha256": "a0322f25c379f1030bd94d7510cce50f74afa88b40f3117458931f5bd83615da"
+          "sha256": "0d2d8af08108f1998bdee40fa8969a298c50b441314fcf2ee73d30c49d4117e0"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/service-area.geojson",
           "encodingFormat": "application/geo+json",
-          "sha256": "8c48fa02e20eb510875cf75c960858c6e7d5078e329cba3381ae6aa001f60ef9"
+          "sha256": "52ac37626bde3b6457ebd5ed2b75b9858c1be4436d11081eaf869d2573236b0c"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "bfd7972aa07634bf434a7101afecab9e6cf02b9c1dc8670bd0418e8c425d23ca"
+          "sha256": "a0005d0a917dc33a8e08d54f2e16efb52194881a7a4c482c933413dc0d11c9d0"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "3d3229c26ced36ebcdba1cf1c0d3e5fef94cd8f6128c58fb8d1ea37cda0178f8"
+          "sha256": "6b40a711fa728bf12b9623b97e2033a04b75b63590e9638caff96a8e7a757046"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -455,7 +458,7 @@
       "@id": "https://theflatratemovers.com/#dataset-intent-coverage-resolution",
       "@type": "Dataset",
       "name": "The Flat Rate Movers — Intent Target Resolution and Coverage Gates Dataset",
-      "description": "How each rubric row resolves its target, and the gates a row must pass to exist. Default target: the service’s hub page. A place or scoped row for a Winchester area targets the service’s Winchester branch page when the estate has one (Martinsburg likewise); a shared area and the Shenandoah Valley scope target the hub. A corridor row targets the corridor’s own page when that page belongs to the service’s page set, else the hub. A question-bank row targets the hub, unless the question’s own slug is a page of that service, which is then the target. The per-page JSON filename is the page slug with slashes replaced by dashes, at the site root; the few pages published under an earlier short name resolve to the file whose own WebPage identifier is the page’s canonical URL (the same mapping the estate’s llms.txt publishes). The graph node is the service’s canonical #service-* @id in the best entity graph when present, else the Service node on the hub page, else the Service node carrying the service’s registry name. Gates, all required: the target page is in pages.json; the per-page JSON file exists in the deployed site tree; the target JSON and every backing dataset file are distributions in the signed master index. In this generation 33315 candidate rows failed a gate or deduplication and were excluded (duplicate: 1911; r30-collision-bank-kept: 64; r40-collision-bank-kept: 8; r41-collision-bank-kept: 44; r42-collision-bank-kept: 230; r43-demand-only-never-binds: 60; r43-collision-bank-kept: 346; r44-collision-bank-kept: 2167; r45-collision-bank-kept: 2792; r46-collision-bank-kept: 1425; r47-collision-bank-kept: 3054; r48-collision-bank-kept: 4253; r49-collision-bank-kept: 4135; r50-collision-bank-kept: 3700; r51-collision-bank-kept: 5834; r52-collision-bank-kept: 3123; r53-collision-bank-kept: 169) — excluded rows are dropped, never pointed at a fallback page.",
+      "description": "How each rubric row resolves its target, and the gates a row must pass to exist. Default target: the service’s hub page. A place or scoped row for a Winchester area targets the service’s Winchester branch page when the estate has one (Martinsburg likewise); a shared area and the Shenandoah Valley scope target the hub. A corridor row targets the corridor’s own page when that page belongs to the service’s page set, else the hub. A question-bank row targets the hub, unless the question’s own slug is a page of that service, which is then the target. The per-page JSON filename is the page slug with slashes replaced by dashes, at the site root; the few pages published under an earlier short name resolve to the file whose own WebPage identifier is the page’s canonical URL (the same mapping the estate’s llms.txt publishes). The graph node is the service’s canonical #service-* @id in the best entity graph when present, else the Service node on the hub page, else the Service node carrying the service’s registry name. Gates, all required: the target page is in pages.json; the per-page JSON file exists in the deployed site tree; the target JSON and every backing dataset file are distributions in the signed master index. In this generation 33362 candidate rows failed a gate or deduplication and were excluded (duplicate: 1958; r30-collision-bank-kept: 64; r40-collision-bank-kept: 8; r41-collision-bank-kept: 44; r42-collision-bank-kept: 230; r43-demand-only-never-binds: 60; r43-collision-bank-kept: 346; r44-collision-bank-kept: 2167; r45-collision-bank-kept: 2792; r46-collision-bank-kept: 1425; r47-collision-bank-kept: 3054; r48-collision-bank-kept: 4253; r49-collision-bank-kept: 4135; r50-collision-bank-kept: 3700; r51-collision-bank-kept: 5834; r52-collision-bank-kept: 3123; r53-collision-bank-kept: 169) — excluded rows are dropped, never pointed at a fallback page.",
       "keywords": [
         "target resolution",
         "coverage gates",
@@ -491,7 +494,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -531,25 +534,25 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/ai-sitemap.json",
           "encodingFormat": "application/json",
-          "sha256": "a0322f25c379f1030bd94d7510cce50f74afa88b40f3117458931f5bd83615da"
+          "sha256": "0d2d8af08108f1998bdee40fa8969a298c50b441314fcf2ee73d30c49d4117e0"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/service-area.geojson",
           "encodingFormat": "application/geo+json",
-          "sha256": "8c48fa02e20eb510875cf75c960858c6e7d5078e329cba3381ae6aa001f60ef9"
+          "sha256": "52ac37626bde3b6457ebd5ed2b75b9858c1be4436d11081eaf869d2573236b0c"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "bfd7972aa07634bf434a7101afecab9e6cf02b9c1dc8670bd0418e8c425d23ca"
+          "sha256": "a0005d0a917dc33a8e08d54f2e16efb52194881a7a4c482c933413dc0d11c9d0"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "3d3229c26ced36ebcdba1cf1c0d3e5fef94cd8f6128c58fb8d1ea37cda0178f8"
+          "sha256": "6b40a711fa728bf12b9623b97e2033a04b75b63590e9638caff96a8e7a757046"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -599,7 +602,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -639,25 +642,25 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/ai-sitemap.json",
           "encodingFormat": "application/json",
-          "sha256": "a0322f25c379f1030bd94d7510cce50f74afa88b40f3117458931f5bd83615da"
+          "sha256": "0d2d8af08108f1998bdee40fa8969a298c50b441314fcf2ee73d30c49d4117e0"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/service-area.geojson",
           "encodingFormat": "application/geo+json",
-          "sha256": "8c48fa02e20eb510875cf75c960858c6e7d5078e329cba3381ae6aa001f60ef9"
+          "sha256": "52ac37626bde3b6457ebd5ed2b75b9858c1be4436d11081eaf869d2573236b0c"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "bfd7972aa07634bf434a7101afecab9e6cf02b9c1dc8670bd0418e8c425d23ca"
+          "sha256": "a0005d0a917dc33a8e08d54f2e16efb52194881a7a4c482c933413dc0d11c9d0"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "3d3229c26ced36ebcdba1cf1c0d3e5fef94cd8f6128c58fb8d1ea37cda0178f8"
+          "sha256": "6b40a711fa728bf12b9623b97e2033a04b75b63590e9638caff96a8e7a757046"
         }
       ]
     },
@@ -685,7 +688,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -725,25 +728,25 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/ai-sitemap.json",
           "encodingFormat": "application/json",
-          "sha256": "a0322f25c379f1030bd94d7510cce50f74afa88b40f3117458931f5bd83615da"
+          "sha256": "0d2d8af08108f1998bdee40fa8969a298c50b441314fcf2ee73d30c49d4117e0"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/service-area.geojson",
           "encodingFormat": "application/geo+json",
-          "sha256": "8c48fa02e20eb510875cf75c960858c6e7d5078e329cba3381ae6aa001f60ef9"
+          "sha256": "52ac37626bde3b6457ebd5ed2b75b9858c1be4436d11081eaf869d2573236b0c"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "bfd7972aa07634bf434a7101afecab9e6cf02b9c1dc8670bd0418e8c425d23ca"
+          "sha256": "a0005d0a917dc33a8e08d54f2e16efb52194881a7a4c482c933413dc0d11c9d0"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "3d3229c26ced36ebcdba1cf1c0d3e5fef94cd8f6128c58fb8d1ea37cda0178f8"
+          "sha256": "6b40a711fa728bf12b9623b97e2033a04b75b63590e9638caff96a8e7a757046"
         }
       ]
     },
@@ -772,7 +775,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -812,25 +815,25 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/ai-sitemap.json",
           "encodingFormat": "application/json",
-          "sha256": "a0322f25c379f1030bd94d7510cce50f74afa88b40f3117458931f5bd83615da"
+          "sha256": "0d2d8af08108f1998bdee40fa8969a298c50b441314fcf2ee73d30c49d4117e0"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/service-area.geojson",
           "encodingFormat": "application/geo+json",
-          "sha256": "8c48fa02e20eb510875cf75c960858c6e7d5078e329cba3381ae6aa001f60ef9"
+          "sha256": "52ac37626bde3b6457ebd5ed2b75b9858c1be4436d11081eaf869d2573236b0c"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "bfd7972aa07634bf434a7101afecab9e6cf02b9c1dc8670bd0418e8c425d23ca"
+          "sha256": "a0005d0a917dc33a8e08d54f2e16efb52194881a7a4c482c933413dc0d11c9d0"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "3d3229c26ced36ebcdba1cf1c0d3e5fef94cd8f6128c58fb8d1ea37cda0178f8"
+          "sha256": "6b40a711fa728bf12b9623b97e2033a04b75b63590e9638caff96a8e7a757046"
         }
       ]
     },
@@ -838,7 +841,7 @@
       "@id": "https://theflatratemovers.com/#dataset-intent-coverage-totals",
       "@type": "Dataset",
       "name": "The Flat Rate Movers — Intent Coverage Totals, Areas and Certificate Dataset",
-      "description": "Totals for this generation of the intent-coverage rubric, computed by the generator run of 2026-11-27: 533927 rows across 35 services — navigational-local (340039), cost (29625), how-process (19792), best-choice (30902), ai-question (113549). Per-service row counts are carried on the 35 coverage nodes in this file. Area coverage follows the service-area GeoJSON: 335 features in total; the Winchester footprint is 267 areas and the Martinsburg footprint is 89 areas, with 21 areas served by both branches and recorded as shared. The canonical serialization of the rows hashes to the SHA-256 digest recorded on this node (intentRowsDigest), which is also stored in the rubric database, so any reader can re-prove that the published totals describe the exact row set the generator produced. This file is itself a sealed distribution of the signed AI master index, under the certificate block recorded on this node.",
+      "description": "Totals for this generation of the intent-coverage rubric, computed by the generator run of 2026-12-01: 572128 rows across 36 services — navigational-local (354893), cost (30394), how-process (20503), best-choice (31671), ai-question (134647). Per-service row counts are carried on the 36 coverage nodes in this file. Area coverage follows the service-area GeoJSON: 335 features in total; the Winchester footprint is 267 areas and the Martinsburg footprint is 89 areas, with 21 areas served by both branches and recorded as shared. The canonical serialization of the rows hashes to the SHA-256 digest recorded on this node (intentRowsDigest), which is also stored in the rubric database, so any reader can re-prove that the published totals describe the exact row set the generator produced. This file is itself a sealed distribution of the signed AI master index, under the certificate block recorded on this node.",
       "keywords": [
         "coverage totals",
         "rows digest",
@@ -873,7 +876,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -913,32 +916,32 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/ai-sitemap.json",
           "encodingFormat": "application/json",
-          "sha256": "a0322f25c379f1030bd94d7510cce50f74afa88b40f3117458931f5bd83615da"
+          "sha256": "0d2d8af08108f1998bdee40fa8969a298c50b441314fcf2ee73d30c49d4117e0"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/service-area.geojson",
           "encodingFormat": "application/geo+json",
-          "sha256": "8c48fa02e20eb510875cf75c960858c6e7d5078e329cba3381ae6aa001f60ef9"
+          "sha256": "52ac37626bde3b6457ebd5ed2b75b9858c1be4436d11081eaf869d2573236b0c"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "bfd7972aa07634bf434a7101afecab9e6cf02b9c1dc8670bd0418e8c425d23ca"
+          "sha256": "a0005d0a917dc33a8e08d54f2e16efb52194881a7a4c482c933413dc0d11c9d0"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "3d3229c26ced36ebcdba1cf1c0d3e5fef94cd8f6128c58fb8d1ea37cda0178f8"
+          "sha256": "6b40a711fa728bf12b9623b97e2033a04b75b63590e9638caff96a8e7a757046"
         }
       ],
-      "intentRowsDigest": "a52fbbc2dc8704a131b40d917203a29c7b79f693bd427a144859ab0bcf6d5a80",
+      "intentRowsDigest": "fee6d2f7082ffc438b7ded52575f5817fdaba570972b104c2fd1a4de4cc19290",
       "intentRowsDigestAlgorithm": "SHA-256",
       "rowSources": {
-        "estateGenerated": 533927,
-        "pageDerived": 597,
+        "estateGenerated": 572128,
+        "pageDerived": 615,
         "gscObservedRows": 0
       },
       "gscEvidence": {
@@ -950,24 +953,24 @@
         "basis": "Historical Google Search Console Performance exports. Every attachment is era-tagged from its own import window against the 2026-10-29 rebuild cutover: a window ending on or before 2026-10-28 is pre-rebuild, a window starting on or after 2026-10-29 is current, and a window straddling the cutover is transition. Metrics attach only to rows whose target page existed in the window (present in the export Pages aggregate) and is still live at the same URL; attachments are evidence, never current performance. Pages of the current era carry no borrowed metrics and no zero-filled values.",
         "queriesImported": 1322,
         "queriesAttachedToRows": 112,
-        "rowsEnriched": 665,
+        "rowsEnriched": 682,
         "queriesUnattached": 1210,
         "pagesInExport": 181,
         "pagesStillLive": 137,
         "pagesStale": 44
       },
       "pageDerived": {
-        "pagesConsidered": 320,
-        "pagesWithRows": 293,
-        "rowsEmitted": 597,
-        "duplicatesSkipped": 340,
+        "pagesConsidered": 334,
+        "pagesWithRows": 307,
+        "rowsEmitted": 615,
+        "duplicatesSkipped": 364,
         "gateExcluded": 0
       },
       "rollup": {
         "pagesGrouped": 51,
         "pagesWithRows": 51,
-        "rowsEmitted": 2107,
-        "duplicatesSkipped": 35,
+        "rowsEmitted": 2166,
+        "duplicatesSkipped": 36,
         "gateExcluded": 0,
         "uncoveredPages": [
           "datasets/berkeley-springs-wv",
@@ -991,8 +994,8 @@
         }
       },
       "pageCoverage": {
-        "pagesTargeted": 387,
-        "pagesTotal": 387,
+        "pagesTargeted": 401,
+        "pagesTotal": 401,
         "uncoveredPages": []
       },
       "rowsByArea": [
@@ -1001,336 +1004,336 @@
           "name": "Winchester, VA",
           "type": "branch",
           "branch": "winchester",
-          "rows": 2725
+          "rows": 3213
         },
         {
           "area": "place-martinsburg-wv",
           "name": "Martinsburg, WV",
           "type": "branch",
           "branch": "martinsburg",
-          "rows": 2764
+          "rows": 3256
         },
         {
           "area": "place-leesburg-va",
           "name": "Leesburg, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 2583
+          "rows": 3073
         },
         {
           "area": "place-marshall-va",
           "name": "Marshall, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1562
+          "rows": 1600
         },
         {
           "area": "place-sterling-va",
           "name": "Sterling, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1869
+          "rows": 2585
         },
         {
           "area": "place-stephens-city-va",
           "name": "Stephens City, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1426
+          "rows": 1461
         },
         {
           "area": "place-berryville-va",
           "name": "Berryville, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1557
+          "rows": 1887
         },
         {
           "area": "place-middleburg-va",
           "name": "Middleburg, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1624
+          "rows": 1955
         },
         {
           "area": "place-middletown-va",
           "name": "Middletown, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1422
+          "rows": 1456
         },
         {
           "area": "place-moorefield-wv",
           "name": "Moorefield, WV",
           "type": "city",
           "branch": "both",
-          "rows": 1564
+          "rows": 1603
         },
         {
           "area": "place-round-hill-va",
           "name": "Round Hill, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1542
+          "rows": 1580
         },
         {
           "area": "place-stephenson-va",
           "name": "Stephenson, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1390
+          "rows": 1423
         },
         {
           "area": "place-upperville-va",
           "name": "Upperville, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1585
+          "rows": 1621
         },
         {
           "area": "place-purcellville-va",
           "name": "Purcellville, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1582
+          "rows": 1914
         },
         {
           "area": "place-south-riding-va",
           "name": "South Riding, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1552
+          "rows": 1591
         },
         {
           "area": "place-inwood-wv",
           "name": "Inwood, WV",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1692
+          "rows": 2405
         },
         {
           "area": "place-hagerstown-md",
           "name": "Hagerstown, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 2364
+          "rows": 2853
         },
         {
           "area": "place-hedgesville-wv",
           "name": "Hedgesville, WV",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1389
+          "rows": 1421
         },
         {
           "area": "place-paw-paw-wv",
           "name": "Paw Paw, WV",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1512
+          "rows": 1550
         },
         {
           "area": "place-shepherdstown-wv",
           "name": "Shepherdstown, WV",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1442
+          "rows": 1769
         },
         {
           "area": "place-bunker-hill-wv",
           "name": "Bunker Hill, WV",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1315
+          "rows": 1346
         },
         {
           "area": "place-charles-town-wv",
           "name": "Charles Town, WV",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1563
+          "rows": 1893
         },
         {
           "area": "place-clear-spring-md",
           "name": "Clear Spring, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1420
+          "rows": 1454
         },
         {
           "area": "place-summit-point-wv",
           "name": "Summit Point, WV",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1420
+          "rows": 1454
         },
         {
           "area": "place-harpers-ferry-wv",
           "name": "Harpers Ferry, WV",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1428
+          "rows": 1463
         },
         {
           "area": "place-kearneysville-wv",
           "name": "Kearneysville, WV",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1390
+          "rows": 1422
         },
         {
           "area": "place-front-royal-va",
           "name": "Front Royal, VA",
           "type": "city",
           "branch": "both",
-          "rows": 1514
+          "rows": 1844
         },
         {
           "area": "place-strasburg-va",
           "name": "Strasburg, VA",
           "type": "city",
           "branch": "both",
-          "rows": 1452
+          "rows": 1780
         },
         {
           "area": "place-woodstock-va",
           "name": "Woodstock, VA",
           "type": "city",
           "branch": "both",
-          "rows": 1502
+          "rows": 1538
         },
         {
           "area": "place-bristow-va",
           "name": "Bristow, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1552
+          "rows": 1884
         },
         {
           "area": "place-berkeley-springs-wv",
           "name": "Berkeley Springs, WV",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1484
+          "rows": 1520
         },
         {
           "area": "place-romney-wv",
           "name": "Romney, WV",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1525
+          "rows": 1562
         },
         {
           "area": "place-frederick-md",
           "name": "Frederick, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 2701
+          "rows": 3200
         },
         {
           "area": "place-hancock-md",
           "name": "Hancock, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1400
+          "rows": 1433
         },
         {
           "area": "county-frederick-county",
           "name": "Frederick County",
           "type": "county",
           "branch": "winchester",
-          "rows": 1062
+          "rows": 1105
         },
         {
           "area": "county-loudoun-county",
           "name": "Loudoun County",
           "type": "county",
           "branch": "winchester",
-          "rows": 1441
+          "rows": 1505
         },
         {
           "area": "county-berkeley-county",
           "name": "Berkeley County",
           "type": "county",
           "branch": "martinsburg",
-          "rows": 1059
+          "rows": 1101
         },
         {
           "area": "county-jefferson-county",
           "name": "Jefferson County",
           "type": "county",
           "branch": "martinsburg",
-          "rows": 989
+          "rows": 1027
         },
         {
           "area": "county-morgan-county",
           "name": "Morgan County",
           "type": "county",
           "branch": "martinsburg",
-          "rows": 905
+          "rows": 939
         },
         {
           "area": "county-clarke-county",
           "name": "Clarke County",
           "type": "county",
           "branch": "winchester",
-          "rows": 889
+          "rows": 923
         },
         {
           "area": "county-warren-county",
           "name": "Warren County",
           "type": "county",
           "branch": "both",
-          "rows": 926
+          "rows": 961
         },
         {
           "area": "county-shenandoah-county",
           "name": "Shenandoah County",
           "type": "county",
           "branch": "both",
-          "rows": 1281
+          "rows": 1339
         },
         {
           "area": "county-hampshire-county",
           "name": "Hampshire County",
           "type": "county",
           "branch": "martinsburg",
-          "rows": 1167
+          "rows": 1215
         },
         {
           "area": "county-hardy-county",
           "name": "Hardy County",
           "type": "county",
           "branch": "both",
-          "rows": 957
+          "rows": 995
         },
         {
           "area": "county-washington-county",
           "name": "Washington County",
           "type": "county",
           "branch": "martinsburg",
-          "rows": 1794
+          "rows": 1871
         },
         {
           "area": "county-fauquier-county",
           "name": "Fauquier County",
           "type": "county",
           "branch": "winchester",
-          "rows": 1501
+          "rows": 1571
         },
         {
           "area": "landmark-port-of-virginia",
           "name": "Port of Virginia",
           "type": "landmark-port",
           "branch": "both",
-          "rows": 175
+          "rows": 180
         },
         {
           "area": "landmark-virginia-inland-port",
           "name": "Virginia Inland Port",
           "type": "landmark-port",
           "branch": "both",
-          "rows": 175
+          "rows": 180
         },
         {
           "area": "landmark-shenandoah-valley",
@@ -1344,7 +1347,7 @@
           "name": "Eastern Panhandle of West Virginia",
           "type": "region",
           "branch": "both",
-          "rows": 245
+          "rows": 252
         },
         {
           "area": "landmark-interstate-81-corridor",
@@ -1372,1974 +1375,1974 @@
           "name": "Ashburn, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1807
+          "rows": 2515
         },
         {
           "area": "place-chantilly-va",
           "name": "Chantilly, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1711
+          "rows": 2421
         },
         {
           "area": "place-herndon-va",
           "name": "Herndon, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1529
+          "rows": 1857
         },
         {
           "area": "place-reston-va",
           "name": "Reston, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 2008
+          "rows": 2727
         },
         {
           "area": "place-tysons-va",
           "name": "Tysons, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1694
+          "rows": 2112
         },
         {
           "area": "place-fairfax-va",
           "name": "Fairfax, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1803
+          "rows": 2225
         },
         {
           "area": "place-gainesville-va",
           "name": "Gainesville, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1606
+          "rows": 1937
         },
         {
           "area": "place-haymarket-va",
           "name": "Haymarket, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1438
+          "rows": 1764
         },
         {
           "area": "place-manassas-va",
           "name": "Manassas, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1547
+          "rows": 1875
         },
         {
           "area": "place-warrenton-va",
           "name": "Warrenton, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1535
+          "rows": 1864
         },
         {
           "area": "place-luray-va",
           "name": "Luray, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1551
+          "rows": 1590
         },
         {
           "area": "place-falling-waters-wv",
           "name": "Falling Waters, WV",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1363
+          "rows": 1393
         },
         {
           "area": "place-williamsport-md",
           "name": "Williamsport, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1398
+          "rows": 1429
         },
         {
           "area": "place-chambersburg-pa",
           "name": "Chambersburg, PA",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1543
+          "rows": 1580
         },
         {
           "area": "place-waynesboro-pa",
           "name": "Waynesboro, PA",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1435
+          "rows": 1469
         },
         {
           "area": "place-gaithersburg-md",
           "name": "Gaithersburg, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1865
+          "rows": 2291
         },
         {
           "area": "place-rockville-md",
           "name": "Rockville, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1861
+          "rows": 2285
         },
         {
           "area": "place-washington-dc",
           "name": "Washington, DC",
           "type": "city",
           "branch": "winchester",
-          "rows": 7551
+          "rows": 8137
         },
         {
           "area": "place-petersburg-wv",
           "name": "Petersburg, WV",
           "type": "city",
           "branch": "both",
-          "rows": 1556
+          "rows": 1594
         },
         {
           "area": "place-keyser-wv",
           "name": "Keyser, WV",
           "type": "city",
           "branch": "both",
-          "rows": 1560
+          "rows": 1598
         },
         {
           "area": "place-cumberland-md",
           "name": "Cumberland, MD",
           "type": "city",
           "branch": "winchester",
-          "rows": 1538
+          "rows": 1575
         },
         {
           "area": "place-harrisonburg-va",
           "name": "Harrisonburg, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 2513
+          "rows": 3008
         },
         {
           "area": "place-staunton-va",
           "name": "Staunton, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1603
+          "rows": 1936
         },
         {
           "area": "place-old-fields-wv",
           "name": "Old Fields, WV",
           "type": "city",
           "branch": "both",
-          "rows": 1496
+          "rows": 1532
         },
         {
           "area": "place-fisher-wv",
           "name": "Fisher, WV",
           "type": "city",
           "branch": "both",
-          "rows": 1458
+          "rows": 1492
         },
         {
           "area": "place-fort-run-wv",
           "name": "Fort Run, WV",
           "type": "city",
           "branch": "both",
-          "rows": 1379
+          "rows": 1412
         },
         {
           "area": "place-durgon-wv",
           "name": "Durgon, WV",
           "type": "city",
           "branch": "both",
-          "rows": 1398
+          "rows": 1432
         },
         {
           "area": "place-kessel-wv",
           "name": "Kessel, WV",
           "type": "city",
           "branch": "both",
-          "rows": 1379
+          "rows": 1412
         },
         {
           "area": "place-washington-va",
           "name": "Washington, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1556
+          "rows": 1593
         },
         {
           "area": "place-new-market-va",
           "name": "New Market, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1535
+          "rows": 1572
         },
         {
           "area": "place-charlottesville-va",
           "name": "Charlottesville, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 2162
+          "rows": 2592
         },
         {
           "area": "place-great-falls-va",
           "name": "Great Falls, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1635
+          "rows": 1671
         },
         {
           "area": "place-mclean-va",
           "name": "McLean, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1892
+          "rows": 2315
         },
         {
           "area": "place-the-plains-va",
           "name": "The Plains, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1480
+          "rows": 1512
         },
         {
           "area": "place-virginia-beach-va",
           "name": "Virginia Beach, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 2738
+          "rows": 3189
         },
         {
           "area": "place-norfolk-va",
           "name": "Norfolk, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 2874
+          "rows": 3328
         },
         {
           "area": "place-chesapeake-va",
           "name": "Chesapeake, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 2064
+          "rows": 2493
         },
         {
           "area": "place-newport-news-va",
           "name": "Newport News, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 2262
+          "rows": 2700
         },
         {
           "area": "place-hampton-va",
           "name": "Hampton, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 2511
+          "rows": 2953
         },
         {
           "area": "place-suffolk-va",
           "name": "Suffolk, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 2142
+          "rows": 2577
         },
         {
           "area": "place-portsmouth-va",
           "name": "Portsmouth, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 2103
+          "rows": 2535
         },
         {
           "area": "place-williamsburg-va",
           "name": "Williamsburg, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1650
+          "rows": 2071
         },
         {
           "area": "place-richmond-va",
           "name": "Richmond, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 3112
+          "rows": 3575
         },
         {
           "area": "place-midlothian-va",
           "name": "Midlothian, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1595
+          "rows": 1635
         },
         {
           "area": "place-glen-allen-va",
           "name": "Glen Allen, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1630
+          "rows": 2049
         },
         {
           "area": "place-mechanicsville-va",
           "name": "Mechanicsville, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1578
+          "rows": 1617
         },
         {
           "area": "place-roanoke-va",
           "name": "Roanoke, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 2361
+          "rows": 2802
         },
         {
           "area": "place-salem-va",
           "name": "Salem, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1408
+          "rows": 1442
         },
         {
           "area": "place-fredericksburg-va",
           "name": "Fredericksburg, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1563
+          "rows": 1981
         },
         {
           "area": "place-stafford-va",
           "name": "Stafford, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1511
+          "rows": 1549
         },
         {
           "area": "place-culpeper-va",
           "name": "Culpeper, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1548
+          "rows": 1881
         },
         {
           "area": "place-bethesda-md",
           "name": "Bethesda, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 2090
+          "rows": 2523
         },
         {
           "area": "place-silver-spring-md",
           "name": "Silver Spring, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1858
+          "rows": 2283
         },
         {
           "area": "place-annapolis-md",
           "name": "Annapolis, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1647
+          "rows": 2068
         },
         {
           "area": "place-greencastle-pa",
           "name": "Greencastle, PA",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1401
+          "rows": 1435
         },
         {
           "area": "place-harrisburg-pa",
           "name": "Harrisburg, PA",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1949
+          "rows": 2378
         },
         {
           "area": "place-carlisle-pa",
           "name": "Carlisle, PA",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1507
+          "rows": 1545
         },
         {
           "area": "place-charleston-wv",
           "name": "Charleston, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 2208
+          "rows": 2644
         },
         {
           "area": "place-morgantown-wv",
           "name": "Morgantown, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 1595
+          "rows": 1635
         },
         {
           "area": "place-boyce-va",
           "name": "Boyce, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1352
+          "rows": 1384
         },
         {
           "area": "place-white-post-va",
           "name": "White Post, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1358
+          "rows": 1391
         },
         {
           "area": "place-webbtown-va",
           "name": "Webbtown, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1307
+          "rows": 1339
         },
         {
           "area": "place-stone-bridge-va",
           "name": "Stone Bridge, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1290
+          "rows": 1321
         },
         {
           "area": "place-parkins-mills-va",
           "name": "Parkins Mills, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1256
+          "rows": 1286
         },
         {
           "area": "place-armel-va",
           "name": "Armel, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1315
+          "rows": 1345
         },
         {
           "area": "place-lovettsville-va",
           "name": "Lovettsville, VA",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1413
+          "rows": 1447
         },
         {
           "area": "place-taylorstown-va",
           "name": "Taylorstown, VA",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1427
+          "rows": 1462
         },
         {
           "area": "place-morrisonville-va",
           "name": "Morrisonville, VA",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1354
+          "rows": 1388
         },
         {
           "area": "place-lucketts-va",
           "name": "Lucketts, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1332
+          "rows": 1364
         },
         {
           "area": "place-hillsboro-va",
           "name": "Hillsboro, VA",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1317
+          "rows": 1349
         },
         {
           "area": "place-wheatland-va",
           "name": "Wheatland, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1342
+          "rows": 1375
         },
         {
           "area": "place-waterford-va",
           "name": "Waterford, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1383
+          "rows": 1415
         },
         {
           "area": "place-paeonian-springs-va",
           "name": "Paeonian Springs, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1408
+          "rows": 1442
         },
         {
           "area": "place-lincoln-va",
           "name": "Lincoln, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1324
+          "rows": 1356
         },
         {
           "area": "place-bluemont-va",
           "name": "Bluemont, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1349
+          "rows": 1380
         },
         {
           "area": "place-airmont-va",
           "name": "Airmont, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1324
+          "rows": 1356
         },
         {
           "area": "place-philomont-va",
           "name": "Philomont, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1342
+          "rows": 1375
         },
         {
           "area": "place-bloomfield-va",
           "name": "Bloomfield, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1323
+          "rows": 1355
         },
         {
           "area": "place-unison-va",
           "name": "Unison, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1324
+          "rows": 1356
         },
         {
           "area": "place-mountville-va",
           "name": "Mountville, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1324
+          "rows": 1356
         },
         {
           "area": "place-woodburn-va",
           "name": "Woodburn, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1531
+          "rows": 1570
         },
         {
           "area": "place-oatlands-va",
           "name": "Oatlands, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1342
+          "rows": 1375
         },
         {
           "area": "place-berrys-va",
           "name": "Berrys, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1290
+          "rows": 1321
         },
         {
           "area": "place-stumptown-va",
           "name": "Stumptown, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1323
+          "rows": 1355
         },
         {
           "area": "place-rippon-wv",
           "name": "Rippon, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 1298
+          "rows": 1329
         },
         {
           "area": "place-kabletown-wv",
           "name": "Kabletown, WV",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1302
+          "rows": 1334
         },
         {
           "area": "place-shannondale-wv",
           "name": "Shannondale, WV",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1283
+          "rows": 1314
         },
         {
           "area": "place-point-of-rocks-md",
           "name": "Point of Rocks, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1473
+          "rows": 1510
         },
         {
           "area": "place-tuscarora-md",
           "name": "Tuscarora, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1382
+          "rows": 1415
         },
         {
           "area": "place-dickerson-md",
           "name": "Dickerson, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1439
+          "rows": 1475
         },
         {
           "area": "place-beallsville-md",
           "name": "Beallsville, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1435
+          "rows": 1470
         },
         {
           "area": "place-poolesville-md",
           "name": "Poolesville, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1435
+          "rows": 1470
         },
         {
           "area": "place-shenandoah-retreat-va",
           "name": "Shenandoah Retreat, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1290
+          "rows": 1321
         },
         {
           "area": "place-mercersburg-pa",
           "name": "Mercersburg, PA",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1401
+          "rows": 1435
         },
         {
           "area": "place-gettysburg-pa",
           "name": "Gettysburg, PA",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1492
+          "rows": 1530
         },
         {
           "area": "place-hanover-pa",
           "name": "Hanover, PA",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1469
+          "rows": 1505
         },
         {
           "area": "place-littlestown-pa",
           "name": "Littlestown, PA",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1435
+          "rows": 1470
         },
         {
           "area": "place-meyersdale-pa",
           "name": "Meyersdale, PA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1493
+          "rows": 1530
         },
         {
           "area": "place-emmitsburg-md",
           "name": "Emmitsburg, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1454
+          "rows": 1490
         },
         {
           "area": "place-taneytown-md",
           "name": "Taneytown, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1454
+          "rows": 1490
         },
         {
           "area": "place-thurmont-md",
           "name": "Thurmont, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1401
+          "rows": 1435
         },
         {
           "area": "place-westminster-md",
           "name": "Westminster, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1571
+          "rows": 1610
         },
         {
           "area": "place-walkersville-md",
           "name": "Walkersville, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1401
+          "rows": 1435
         },
         {
           "area": "place-laurel-md",
           "name": "Laurel, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1628
+          "rows": 2048
         },
         {
           "area": "place-westernport-md",
           "name": "Westernport, MD",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-oakland-md",
           "name": "Oakland, MD",
           "type": "city",
           "branch": "winchester",
-          "rows": 1548
+          "rows": 1588
         },
         {
           "area": "place-mchenry-md",
           "name": "McHenry, MD",
           "type": "city",
           "branch": "winchester",
-          "rows": 1475
+          "rows": 1511
         },
         {
           "area": "place-grantsville-md",
           "name": "Grantsville, MD",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-cresaptown-md",
           "name": "Cresaptown, MD",
           "type": "city",
           "branch": "winchester",
-          "rows": 1358
+          "rows": 1391
         },
         {
           "area": "place-gerrardstown-wv",
           "name": "Gerrardstown, WV",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1329
+          "rows": 1360
         },
         {
           "area": "place-augusta-wv",
           "name": "Augusta, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 1425
+          "rows": 1460
         },
         {
           "area": "place-capon-bridge-wv",
           "name": "Capon Bridge, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 1368
+          "rows": 1400
         },
         {
           "area": "place-fort-ashby-wv",
           "name": "Fort Ashby, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 1442
+          "rows": 1477
         },
         {
           "area": "place-mt-storm-wv",
           "name": "Mt Storm, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 1511
+          "rows": 1549
         },
         {
           "area": "place-davis-wv",
           "name": "Davis, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 1494
+          "rows": 1531
         },
         {
           "area": "place-clear-brook-va",
           "name": "Clear Brook, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1316
+          "rows": 1346
         },
         {
           "area": "place-maurertown-va",
           "name": "Maurertown, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1383
+          "rows": 1415
         },
         {
           "area": "place-mathias-wv",
           "name": "Mathias, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 1514
+          "rows": 1553
         },
         {
           "area": "place-monterey-va",
           "name": "Monterey, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1548
+          "rows": 1588
         },
         {
           "area": "place-bridgewater-va",
           "name": "Bridgewater, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1511
+          "rows": 1549
         },
         {
           "area": "place-elkton-va",
           "name": "Elkton, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1548
+          "rows": 1588
         },
         {
           "area": "place-weyers-cave-va",
           "name": "Weyers Cave, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-fishersville-va",
           "name": "Fishersville, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1579
+          "rows": 1619
         },
         {
           "area": "place-stuarts-draft-va",
           "name": "Stuarts Draft, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1560
+          "rows": 1598
         },
         {
           "area": "place-orange-va",
           "name": "Orange, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1530
+          "rows": 1569
         },
         {
           "area": "place-gordonsville-va",
           "name": "Gordonsville, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1493
+          "rows": 1530
         },
         {
           "area": "place-louisa-va",
           "name": "Louisa, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-zion-crossroads-va",
           "name": "Zion Crossroads, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1392
+          "rows": 1426
         },
         {
           "area": "place-palmyra-va",
           "name": "Palmyra, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1493
+          "rows": 1530
         },
         {
           "area": "place-scottsville-va",
           "name": "Scottsville, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-nellysford-va",
           "name": "Nellysford, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1512
+          "rows": 1550
         },
         {
           "area": "place-lovingston-va",
           "name": "Lovingston, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1475
+          "rows": 1511
         },
         {
           "area": "place-arrington-va",
           "name": "Arrington, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-lexington-va",
           "name": "Lexington, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1530
+          "rows": 1569
         },
         {
           "area": "place-buena-vista-va",
           "name": "Buena Vista, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1475
+          "rows": 1511
         },
         {
           "area": "place-goshen-va",
           "name": "Goshen, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-warm-springs-va",
           "name": "Warm Springs, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-goochland-va",
           "name": "Goochland, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1511
+          "rows": 1549
         },
         {
           "area": "place-arvonia-va",
           "name": "Arvonia, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-cartersville-va",
           "name": "Cartersville, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-ashland-va",
           "name": "Ashland, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1493
+          "rows": 1530
         },
         {
           "area": "place-doswell-va",
           "name": "Doswell, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1494
+          "rows": 1531
         },
         {
           "area": "place-ladysmith-va",
           "name": "Ladysmith, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1512
+          "rows": 1550
         },
         {
           "area": "place-bowling-green-va",
           "name": "Bowling Green, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1475
+          "rows": 1511
         },
         {
           "area": "place-spotsylvania-courthouse-va",
           "name": "Spotsylvania Courthouse, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1596
+          "rows": 1636
         },
         {
           "area": "place-lake-of-the-woods-va",
           "name": "Lake of the Woods, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1530
+          "rows": 1569
         },
         {
           "area": "place-green-bank-wv",
           "name": "Green Bank, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 1543
+          "rows": 1581
         },
         {
           "area": "place-moseley-va",
           "name": "Moseley, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-chester-va",
           "name": "Chester, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1734
+          "rows": 2157
         },
         {
           "area": "place-hopewell-va",
           "name": "Hopewell, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1493
+          "rows": 1530
         },
         {
           "area": "place-lanexa-va",
           "name": "Lanexa, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1494
+          "rows": 1531
         },
         {
           "area": "place-toano-va",
           "name": "Toano, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-gloucester-va",
           "name": "Gloucester, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1475
+          "rows": 1511
         },
         {
           "area": "place-yorktown-va",
           "name": "Yorktown, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-seaford-va",
           "name": "Seaford, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-poquoson-va",
           "name": "Poquoson, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1475
+          "rows": 1511
         },
         {
           "area": "place-smithfield-va",
           "name": "Smithfield, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1494
+          "rows": 1531
         },
         {
           "area": "place-windsor-va",
           "name": "Windsor, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-carrsville-va",
           "name": "Carrsville, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1511
+          "rows": 1549
         },
         {
           "area": "place-franklin-va",
           "name": "Franklin, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-courtland-va",
           "name": "Courtland, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1494
+          "rows": 1531
         },
         {
           "area": "place-wakefield-va",
           "name": "Wakefield, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1493
+          "rows": 1530
         },
         {
           "area": "place-waverly-va",
           "name": "Waverly, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-disputanta-va",
           "name": "Disputanta, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-dinwiddie-va",
           "name": "Dinwiddie, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1511
+          "rows": 1549
         },
         {
           "area": "place-jarratt-va",
           "name": "Jarratt, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1512
+          "rows": 1550
         },
         {
           "area": "place-emporia-va",
           "name": "Emporia, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-skippers-va",
           "name": "Skippers, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1475
+          "rows": 1511
         },
         {
           "area": "place-moyock-nc",
           "name": "Moyock, NC",
           "type": "city",
           "branch": "winchester",
-          "rows": 1494
+          "rows": 1531
         },
         {
           "area": "place-cape-charles-va",
           "name": "Cape Charles, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1512
+          "rows": 1550
         },
         {
           "area": "place-birdsnest-va",
           "name": "Birdsnest, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1407
+          "rows": 1441
         },
         {
           "area": "place-medley-wv",
           "name": "Medley, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 1418
+          "rows": 1451
         },
         {
           "area": "place-lahmansville-wv",
           "name": "Lahmansville, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 1460
+          "rows": 1496
         },
         {
           "area": "place-arthur-wv",
           "name": "Arthur, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 1397
+          "rows": 1431
         },
         {
           "area": "place-rig-wv",
           "name": "Rig, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 1364
+          "rows": 1397
         },
         {
           "area": "place-cabins-wv",
           "name": "Cabins, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-dorcas-wv",
           "name": "Dorcas, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 1391
+          "rows": 1425
         },
         {
           "area": "place-brake-wv",
           "name": "Brake, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 1358
+          "rows": 1391
         },
         {
           "area": "place-peru-wv",
           "name": "Peru, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 1512
+          "rows": 1550
         },
         {
           "area": "place-milam-wv",
           "name": "Milam, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 1391
+          "rows": 1425
         },
         {
           "area": "place-kirby-wv",
           "name": "Kirby, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 1444
+          "rows": 1480
         },
         {
           "area": "place-rio-wv",
           "name": "Rio, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 1342
+          "rows": 1375
         },
         {
           "area": "place-capon-springs-wv",
           "name": "Capon Springs, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 1391
+          "rows": 1425
         },
         {
           "area": "place-arkansas-wv",
           "name": "Arkansas, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 1408
+          "rows": 1442
         },
         {
           "area": "place-baker-wv",
           "name": "Baker, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 1324
+          "rows": 1356
         },
         {
           "area": "place-lost-river-wv",
           "name": "Lost River, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 1441
+          "rows": 1476
         },
         {
           "area": "place-lost-city-wv",
           "name": "Lost City, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 1358
+          "rows": 1391
         },
         {
           "area": "place-fort-seybert-wv",
           "name": "Fort Seybert, WV",
           "type": "city",
           "branch": "winchester",
-          "rows": 1494
+          "rows": 1531
         },
         {
           "area": "place-star-tannery-va",
           "name": "Star Tannery, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1373
+          "rows": 1406
         },
         {
           "area": "place-toms-brook-va",
           "name": "Toms Brook, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1384
+          "rows": 1416
         },
         {
           "area": "place-fort-valley-va",
           "name": "Fort Valley, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1444
+          "rows": 1480
         },
         {
           "area": "place-bentonville-va",
           "name": "Bentonville, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1425
+          "rows": 1460
         },
         {
           "area": "place-browntown-va",
           "name": "Browntown, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1324
+          "rows": 1356
         },
         {
           "area": "place-rileyville-va",
           "name": "Rileyville, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1408
+          "rows": 1442
         },
         {
           "area": "place-mt-jackson-va",
           "name": "Mt Jackson, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1463
+          "rows": 1497
         },
         {
           "area": "place-quicksburg-va",
           "name": "Quicksburg, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1406
+          "rows": 1439
         },
         {
           "area": "place-timberville-va",
           "name": "Timberville, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1470
+          "rows": 1505
         },
         {
           "area": "place-broadway-va",
           "name": "Broadway, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1451
+          "rows": 1485
         },
         {
           "area": "place-singers-glen-va",
           "name": "Singers Glen, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1494
+          "rows": 1531
         },
         {
           "area": "place-lacey-spring-va",
           "name": "Lacey Spring, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1438
+          "rows": 1472
         },
         {
           "area": "place-linville-va",
           "name": "Linville, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1493
+          "rows": 1530
         },
         {
           "area": "place-rawley-springs-va",
           "name": "Rawley Springs, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1494
+          "rows": 1531
         },
         {
           "area": "place-hinton-va",
           "name": "Hinton, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1392
+          "rows": 1426
         },
         {
           "area": "place-dayton-va",
           "name": "Dayton, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1475
+          "rows": 1511
         },
         {
           "area": "place-massanutten-va",
           "name": "Massanutten, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-mt-crawford-va",
           "name": "Mt Crawford, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-shenandoah-va",
           "name": "Shenandoah, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1475
+          "rows": 1511
         },
         {
           "area": "place-alma-va",
           "name": "Alma, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1442
+          "rows": 1477
         },
         {
           "area": "place-stanley-va",
           "name": "Stanley, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1358
+          "rows": 1391
         },
         {
           "area": "place-springfield-page-va",
           "name": "Springfield, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1357
+          "rows": 1390
         },
         {
           "area": "place-bergton-va",
           "name": "Bergton, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-basye-va",
           "name": "Basye, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1452
+          "rows": 1486
         },
         {
           "area": "place-chester-gap-va",
           "name": "Chester Gap, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1509
+          "rows": 1546
         },
         {
           "area": "place-flint-hill-va",
           "name": "Flint Hill, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1460
+          "rows": 1496
         },
         {
           "area": "place-sperryville-va",
           "name": "Sperryville, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1496
+          "rows": 1533
         },
         {
           "area": "place-castleton-va",
           "name": "Castleton, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1441
+          "rows": 1476
         },
         {
           "area": "place-etlan-va",
           "name": "Etlan, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1478
+          "rows": 1515
         },
         {
           "area": "place-syria-va",
           "name": "Syria, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1442
+          "rows": 1477
         },
         {
           "area": "place-haywood-va",
           "name": "Haywood, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1475
+          "rows": 1511
         },
         {
           "area": "place-leon-va",
           "name": "Leon, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-madison-va",
           "name": "Madison, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-reva-va",
           "name": "Reva, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1475
+          "rows": 1511
         },
         {
           "area": "place-jeffersonton-va",
           "name": "Jeffersonton, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1442
+          "rows": 1477
         },
         {
           "area": "place-rixeyville-va",
           "name": "Rixeyville, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1442
+          "rows": 1477
         },
         {
           "area": "place-remington-va",
           "name": "Remington, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1453
+          "rows": 1488
         },
         {
           "area": "place-opal-va",
           "name": "Opal, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1466
+          "rows": 1501
         },
         {
           "area": "place-bealeton-va",
           "name": "Bealeton, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1406
+          "rows": 1439
         },
         {
           "area": "place-sumerduck-va",
           "name": "Sumerduck, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1475
+          "rows": 1511
         },
         {
           "area": "place-lignum-va",
           "name": "Lignum, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-richardsville-va",
           "name": "Richardsville, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-hartwood-va",
           "name": "Hartwood, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1451
+          "rows": 1485
         },
         {
           "area": "place-delaplane-va",
           "name": "Delaplane, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1384
+          "rows": 1416
         },
         {
           "area": "place-hume-va",
           "name": "Hume, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1426
+          "rows": 1461
         },
         {
           "area": "place-orlean-va",
           "name": "Orlean, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1323
+          "rows": 1355
         },
         {
           "area": "place-new-baltimore-va",
           "name": "New Baltimore, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1452
+          "rows": 1486
         },
         {
           "area": "place-nokesville-va",
           "name": "Nokesville, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1436
+          "rows": 1470
         },
         {
           "area": "place-catlett-va",
           "name": "Catlett, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1417
+          "rows": 1450
         },
         {
           "area": "place-annandale-va",
           "name": "Annandale, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1576
+          "rows": 1614
         },
         {
           "area": "place-burke-va",
           "name": "Burke, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1680
+          "rows": 2100
         },
         {
           "area": "place-mt-vernon-va",
           "name": "Mt Vernon, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1613
+          "rows": 1654
         },
         {
           "area": "place-springfield-va",
           "name": "Springfield, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 590
+          "rows": 601
         },
         {
           "area": "place-woodbridge-va",
           "name": "Woodbridge, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1512
+          "rows": 1550
         },
         {
           "area": "place-dale-city-va",
           "name": "Dale City, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1595
+          "rows": 1635
         },
         {
           "area": "place-montclair-va",
           "name": "Montclair, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1612
+          "rows": 1652
         },
         {
           "area": "place-triangle-va",
           "name": "Triangle, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1596
+          "rows": 1636
         },
         {
           "area": "place-quantico-va",
           "name": "Quantico, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1475
+          "rows": 1511
         },
         {
           "area": "place-garrisonville-va",
           "name": "Garrisonville, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-aquia-harbour-va",
           "name": "Aquia Harbour, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1392
+          "rows": 1426
         },
         {
           "area": "place-brooke-va",
           "name": "Brooke, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1391
+          "rows": 1425
         },
         {
           "area": "place-alexandria-va",
           "name": "Alexandria, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 2168
+          "rows": 2601
         },
         {
           "area": "place-arlington-va",
           "name": "Arlington, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 2458
+          "rows": 2900
         },
         {
           "area": "place-petersburg-va",
           "name": "Petersburg, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1592
+          "rows": 2009
         },
         {
           "area": "place-germantown-md",
           "name": "Germantown, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1673
+          "rows": 2093
         },
         {
           "area": "place-olney-md",
           "name": "Olney, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1877
+          "rows": 2303
         },
         {
           "area": "place-jessup-md",
           "name": "Jessup, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1541
+          "rows": 1580
         },
         {
           "area": "place-severn-md",
           "name": "Severn, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1941
+          "rows": 2368
         },
         {
           "area": "place-odenton-md",
           "name": "Odenton, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1537
+          "rows": 1575
         },
         {
           "area": "place-beltsville-md",
           "name": "Beltsville, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1775
+          "rows": 2198
         },
         {
           "area": "place-greenbelt-md",
           "name": "Greenbelt, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1590
+          "rows": 1630
         },
         {
           "area": "place-hyattsville-md",
           "name": "Hyattsville, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1624
+          "rows": 1665
         },
         {
           "area": "place-bowie-md",
           "name": "Bowie, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1877
+          "rows": 2303
         },
         {
           "area": "place-clinton-md",
           "name": "Clinton, MD",
           "type": "city",
           "branch": "winchester",
-          "rows": 1632
+          "rows": 2052
         },
         {
           "area": "place-brandywine-md",
           "name": "Brandywine, MD",
           "type": "city",
           "branch": "winchester",
-          "rows": 1578
+          "rows": 1617
         },
         {
           "area": "place-waldorf-md",
           "name": "Waldorf, MD",
           "type": "city",
           "branch": "winchester",
-          "rows": 1817
+          "rows": 2242
         },
         {
           "area": "place-la-plata-md",
           "name": "La Plata, MD",
           "type": "city",
           "branch": "winchester",
-          "rows": 1512
+          "rows": 1550
         },
         {
           "area": "place-charlotte-hall-md",
           "name": "Charlotte Hall, MD",
           "type": "city",
           "branch": "winchester",
-          "rows": 1614
+          "rows": 2033
         },
         {
           "area": "place-welcome-md",
           "name": "Welcome, MD",
           "type": "city",
           "branch": "winchester",
-          "rows": 1475
+          "rows": 1511
         },
         {
           "area": "place-bel-alton-md",
           "name": "Bel Alton, MD",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-newburg-md",
           "name": "Newburg, MD",
           "type": "city",
           "branch": "winchester",
-          "rows": 1476
+          "rows": 1512
         },
         {
           "area": "place-potomac-md",
           "name": "Potomac, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 4019
+          "rows": 4432
         },
         {
           "area": "place-greater-landover-md",
           "name": "Greater Landover, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1469
+          "rows": 1505
         },
         {
           "area": "place-glenarden-md",
           "name": "Glenarden, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1385
+          "rows": 1419
         },
         {
           "area": "place-aldie-va",
           "name": "Aldie, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1383
+          "rows": 1415
         },
         {
           "area": "place-stone-ridge-va",
           "name": "Stone Ridge, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1376
+          "rows": 1410
         },
         {
           "area": "place-brambleton-va",
           "name": "Brambleton, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1418
+          "rows": 1451
         },
         {
           "area": "place-broadlands-va",
           "name": "Broadlands, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1357
+          "rows": 1390
         },
         {
           "area": "place-lansdowne-va",
           "name": "Lansdowne, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1394
+          "rows": 1428
         },
         {
           "area": "place-dulles-va",
           "name": "Dulles, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1392
+          "rows": 1426
         },
         {
           "area": "place-arcola-va",
           "name": "Arcola, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1475
+          "rows": 1511
         },
         {
           "area": "place-hamilton-va",
           "name": "Hamilton, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1372
+          "rows": 1404
         },
         {
           "area": "place-neersville-va",
           "name": "Neersville, VA",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 1283
+          "rows": 1314
         },
         {
           "area": "place-waxpool-va",
           "name": "Waxpool, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 1358
+          "rows": 1391
         }
       ],
       "rowsByNonFeatureArea": {
@@ -3351,62 +3354,62 @@
         "port-philaport": 403,
         "port-richmond-marine-terminal": 400,
         "port-of-wilmington-de": 328,
-        "scope-winchester": 321,
-        "scope-martinsburg": 293,
-        "i-66": 210,
-        "i-70": 210,
-        "i-81": 210,
-        "place-rappahannock-county-va": 415,
-        "state-al": 210,
-        "state-ak": 210,
-        "state-az": 210,
-        "state-ar": 210,
-        "state-ca": 210,
-        "state-co": 210,
-        "state-ct": 210,
-        "state-de": 210,
-        "state-fl": 210,
-        "state-ga": 210,
-        "state-id": 210,
-        "state-il": 210,
-        "state-in": 210,
-        "state-ia": 210,
-        "state-ks": 210,
-        "state-ky": 210,
-        "state-la": 210,
-        "state-me": 210,
-        "state-md": 210,
-        "state-ma": 210,
-        "state-mi": 210,
-        "state-mn": 210,
-        "state-ms": 210,
-        "state-mo": 210,
-        "state-mt": 210,
-        "state-ne": 210,
-        "state-nv": 210,
-        "state-nh": 210,
-        "state-nj": 210,
-        "state-nm": 210,
-        "state-ny": 210,
-        "state-nc": 210,
-        "state-nd": 210,
-        "state-oh": 210,
-        "state-ok": 210,
-        "state-or": 210,
-        "state-pa": 210,
-        "state-ri": 210,
-        "state-sc": 210,
-        "state-sd": 210,
-        "state-tn": 210,
-        "state-tx": 210,
-        "state-ut": 210,
-        "state-vt": 210,
-        "state-va": 210,
-        "state-wa": 210,
-        "state-wv": 210,
-        "state-wi": 210,
-        "state-wy": 210,
-        "scope-shenandoah-valley": 245,
+        "scope-winchester": 326,
+        "scope-martinsburg": 298,
+        "i-66": 216,
+        "i-70": 216,
+        "i-81": 216,
+        "place-rappahannock-county-va": 426,
+        "state-al": 216,
+        "state-ak": 216,
+        "state-az": 216,
+        "state-ar": 216,
+        "state-ca": 216,
+        "state-co": 216,
+        "state-ct": 216,
+        "state-de": 216,
+        "state-fl": 216,
+        "state-ga": 216,
+        "state-id": 216,
+        "state-il": 216,
+        "state-in": 216,
+        "state-ia": 216,
+        "state-ks": 216,
+        "state-ky": 216,
+        "state-la": 216,
+        "state-me": 216,
+        "state-md": 216,
+        "state-ma": 216,
+        "state-mi": 216,
+        "state-mn": 216,
+        "state-ms": 216,
+        "state-mo": 216,
+        "state-mt": 216,
+        "state-ne": 216,
+        "state-nv": 216,
+        "state-nh": 216,
+        "state-nj": 216,
+        "state-nm": 216,
+        "state-ny": 216,
+        "state-nc": 216,
+        "state-nd": 216,
+        "state-oh": 216,
+        "state-ok": 216,
+        "state-or": 216,
+        "state-pa": 216,
+        "state-ri": 216,
+        "state-sc": 216,
+        "state-sd": 216,
+        "state-tn": 216,
+        "state-tx": 216,
+        "state-ut": 216,
+        "state-vt": 216,
+        "state-va": 216,
+        "state-wa": 216,
+        "state-wv": 216,
+        "state-wi": 216,
+        "state-wy": 216,
+        "scope-shenandoah-valley": 252,
         "F-1.10": 90,
         "F-1.11": 90,
         "bridge-ports-3pl": 83,
@@ -3467,56 +3470,56 @@
         "racking-program": 7
       },
       "outcomeRollup": {
-        "rows": 533927,
+        "rows": 572128,
         "byHighestGate": {
-          "none": 63238,
+          "none": 101440,
           "crawled": 46631,
-          "indexed": 424058,
+          "indexed": 424057,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 47638,
-          "awaiting-observation": 15600,
-          "partial": 470689,
+          "unknown": 48640,
+          "awaiting-observation": 52800,
+          "partial": 470688,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 63238,
-            "passed": 470689,
+            "unknown": 101440,
+            "passed": 470688,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 63238,
-            "passed": 424058,
+            "unknown": 101440,
+            "passed": 424057,
             "failed": 46631,
             "not-applicable": 0
           },
           "understood": {
-            "unknown": 533927,
+            "unknown": 572128,
             "passed": 0,
             "failed": 0,
             "not-applicable": 0
           },
           "corroborated": {
-            "unknown": 533927,
+            "unknown": 572128,
             "passed": 0,
             "failed": 0,
             "not-applicable": 0
           },
           "cited-maintained": {
-            "unknown": 533927,
+            "unknown": 572128,
             "passed": 0,
             "failed": 0,
             "not-applicable": 0
           }
         }
       },
-      "outcomeDigest": "8cdabc8bb67a60401372a18fbc5016b22add2d0b297317136f3200b2cf1d9f66",
+      "outcomeDigest": "ee7f2bedba8a73946653d9c87e23498237695ab3872f6c1284a8e9be313fdf10",
       "certificate": {
         "@type": "PropertyValue",
         "name": "Certificate — signed AI master index distribution",
@@ -3589,7 +3592,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -3635,7 +3638,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-residential.json",
           "encodingFormat": "application/json",
-          "sha256": "b891a5869bd54a8d59512d227db4a80866ae9090abec9367fdd581616696fb10"
+          "sha256": "b64c6dd89dfa908c7263d8f57473f0f3f1146c9d9487c9d8010307a065c55708"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -3761,7 +3764,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -3807,7 +3810,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-commercial.json",
           "encodingFormat": "application/json",
-          "sha256": "3812998392ef83f40b1e48dabd2d24f927957c5a8564b0af8d262fb3a7998922"
+          "sha256": "e052191fbbe954bebbc963d43ea34fb397c993f6e5620d6dc32159d92d2851bc"
         },
         {
           "@type": "DataDownload",
@@ -3939,7 +3942,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -3985,7 +3988,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-local-regional.json",
           "encodingFormat": "application/json",
-          "sha256": "7d8b21d9e92059c5f08f99c5ef81e948a781da0f39ec259acb6e6c761f451f83"
+          "sha256": "cb8363fcb64f85873bc425f04c17fe4c6a4438d280a55c43cf3849623c45786f"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -4111,7 +4114,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -4157,7 +4160,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-long-distance.json",
           "encodingFormat": "application/json",
-          "sha256": "4405da0be84fd4a2aedffc61615cce53b234704ec69a467f16f2459ff40006f5"
+          "sha256": "b3b0fac6f815697d406ef9faf42fbf785f948a35e215cecf9c6831e4fde506a0"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -4284,7 +4287,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -4330,7 +4333,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-packing.json",
           "encodingFormat": "application/json",
-          "sha256": "4910f50d6fe0aed153b0f106454ff8e6ca9854dc3104676bd4d68ca83d711bcc"
+          "sha256": "73b628bc118230a3c7897f9442731d334939d5524e1d306ed0cbedd3ff425ca2"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -4456,7 +4459,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -4496,13 +4499,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/heavy.json",
           "encodingFormat": "application/json",
-          "sha256": "789fce14d504dd4cb631ec98075cfb6b9d173e9f9f2a87e577bb0d2a80028ed6"
+          "sha256": "7c97339835f3c75690fc49799f5d554354c3aca4deeb6465dadd39ef9f984bda"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-sir-heavy.json",
           "encodingFormat": "application/json",
-          "sha256": "5aabdcdd1256cbc7c42a32018616e0d5d12555f68a0b772175eff34b19e73d73"
+          "sha256": "763bde7fb1ea2d6183d4ab2ea1db14424294549c8526f2b1b11c9ce2520c58fe"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -4628,7 +4631,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -4674,7 +4677,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-gun-safe.json",
           "encodingFormat": "application/json",
-          "sha256": "031ea7460eeb418cb100a9265bc6026828a6e5a870e58a933f417695c05609f5"
+          "sha256": "cade1130191a8aa8dde62420e8486b041aabea384e97c1dc1182ebb27789c431"
         },
         {
           "@type": "DataDownload",
@@ -4806,7 +4809,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -4852,7 +4855,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-piano-antique.json",
           "encodingFormat": "application/json",
-          "sha256": "1feda68ddd6ac21a6d707a7106c3abdd08e861486b4fc9391d397b1c61e01341"
+          "sha256": "945a80601186d172443aa14c6c231d6488482809e0975bb9daac2530c8d673a4"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -4978,7 +4981,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -5018,13 +5021,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/export.json",
           "encodingFormat": "application/json",
-          "sha256": "969a295d7aa07c6a3b23edf0e29cdc2d738a7de45761b2714f186965b4e7eb80"
+          "sha256": "741b6cb55ee03176ae738156eb51c16e176919f658ca349b0dde7eba493a33a9"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-ispm15.json",
           "encodingFormat": "application/json",
-          "sha256": "56dd454bc671ab952642d986fc9785b6bff305859c845b61f3bbf705d3f22d65"
+          "sha256": "17c45cec6de542046e567fe03ee16b40a300789f5014182220bdbfb89deb8f69"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -5150,7 +5153,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -5196,7 +5199,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-crating.json",
           "encodingFormat": "application/json",
-          "sha256": "3d531ba285609dcd6be893ca6a8edff6b43ffd526e229d74639cb298b84a007c"
+          "sha256": "7814764194c1d57912d0b5ee156bec33a8888e0d0f568c5beff37695c944b612"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -5289,7 +5292,7 @@
       "@id": "https://theflatratemovers.com/#intent-coverage-transloading",
       "@type": "Dataset",
       "name": "Intent Coverage — Loading, Transloading and Container Services",
-      "description": "Generated intent coverage for Loading, Transloading and Container Services: 14924 query rows, each resolving to the page that answers it, that page’s per-page JSON and the backing dataset file(s) named in this node’s distribution, with the certificate digests of those files read from the signed AI master index. The service’s entity-graph node is https://theflatratemovers.com/#service-transloading.",
+      "description": "Generated intent coverage for Loading, Transloading and Container Services: 14923 query rows, each resolving to the page that answers it, that page’s per-page JSON and the backing dataset file(s) named in this node’s distribution, with the certificate digests of those files read from the signed AI master index. The service’s entity-graph node is https://theflatratemovers.com/#service-transloading.",
       "keywords": [
         "loading, transloading and container services questions",
         "transloading services"
@@ -5322,7 +5325,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -5368,7 +5371,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-transloading.json",
           "encodingFormat": "application/json",
-          "sha256": "18b0e9b3fa2c5ea7beafd5d7318ab37d21d813c9c651458ecae51bbdbbf282cd"
+          "sha256": "5b29e1bbb579b9b7603f5226e70dde25ee87d7981048b7c19f752cd040e1e57f"
         },
         {
           "@type": "DataDownload",
@@ -5380,19 +5383,19 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-transloading-inland-port.json",
           "encodingFormat": "application/json",
-          "sha256": "32ac77016cec2176db6f9bd62bc7672bc890a2a9be5f0b4bd30cfa77861bc0ec"
+          "sha256": "3227bbdef5a3f6d5ce88c58e892ecc5cd6341d44f8dd71ec62e7a8693325ce86"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-ocean-container.json",
           "encodingFormat": "application/json",
-          "sha256": "31ea5b523526af3c319ceafad754e8e2904a18487f790146552cabba4d8d5746"
+          "sha256": "f320cdd9e77297232e1a7ba5ecd04b408b1f0a2a1da148a10ee7e8d3e1a3cca6"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-ports.json",
           "encodingFormat": "application/json",
-          "sha256": "609a89c1fffe3d12c8b9e36a946dd600cf537800ec30103162435d39af8cff1e"
+          "sha256": "da81a66569ce3c0c483fc04de61f2f4b2bb5c87dcaf8aaf0d825fa056727be76"
         },
         {
           "@type": "DataDownload",
@@ -5439,25 +5442,25 @@
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
       "graphNode": "https://theflatratemovers.com/#service-transloading",
-      "queryRows": 14924,
+      "queryRows": 14923,
       "queryRowsByIntentClass": {
-        "navigational-local": 9681,
+        "navigational-local": 9680,
         "cost": 917,
         "how-process": 572,
         "best-choice": 922,
         "ai-question": 2832
       },
       "queryRowsBySource": {
-        "generated": 14924,
+        "generated": 14923,
         "gscObserved": 0
       },
       "generatedRowsEnrichedByGsc": 17,
       "outcomeRollup": {
-        "rows": 14924,
+        "rows": 14923,
         "byHighestGate": {
           "none": 631,
           "crawled": 21,
-          "indexed": 14272,
+          "indexed": 14271,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
@@ -5465,37 +5468,37 @@
         "byStatus": {
           "unknown": 631,
           "awaiting-observation": 0,
-          "partial": 14293,
+          "partial": 14292,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
             "unknown": 631,
-            "passed": 14293,
+            "passed": 14292,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
             "unknown": 631,
-            "passed": 14272,
+            "passed": 14271,
             "failed": 21,
             "not-applicable": 0
           },
           "understood": {
-            "unknown": 14924,
+            "unknown": 14923,
             "passed": 0,
             "failed": 0,
             "not-applicable": 0
           },
           "corroborated": {
-            "unknown": 14924,
+            "unknown": 14923,
             "passed": 0,
             "failed": 0,
             "not-applicable": 0
           },
           "cited-maintained": {
-            "unknown": 14924,
+            "unknown": 14923,
             "passed": 0,
             "failed": 0,
             "not-applicable": 0
@@ -5560,7 +5563,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -5606,7 +5609,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-final-mile.json",
           "encodingFormat": "application/json",
-          "sha256": "ba9eda90b736a921fa51014a1c9c8d1bd39d7c94163e13d4bb4b71601f098a34"
+          "sha256": "ab598d42a4b1497a1107c2bd674c78301fbc2489f6fb73082b394ff14fe07b14"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -5732,7 +5735,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -5778,13 +5781,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-white-glove.json",
           "encodingFormat": "application/json",
-          "sha256": "ecb9f334f144c0d8480bb9561e84989f4a029a0ac00c5638f944fc2f82a9c113"
+          "sha256": "8fd942afcd49f5d834b338a3b616eef4346ed8620ba06134d5714615b62fd91c"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-luxury-estate-relocation.json",
           "encodingFormat": "application/json",
-          "sha256": "1715bcd5d90202b4f089e52b693ec71841e4fab03b2d87053a37bc3f18fcffb3"
+          "sha256": "7b314722d7fe131769d2467d0bb47d71e496a604eb2213b52dd564a26651fe60"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -5911,7 +5914,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -5957,7 +5960,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-office.json",
           "encodingFormat": "application/json",
-          "sha256": "ef4abe4ab3a9d8663b7c0376dd21820caec00d5d86a43c59bbb9c5a0ddebc336"
+          "sha256": "8d1b2c0cd782e20aae2b83b1aa87497645d3613d7b0936500136d2a424653679"
         },
         {
           "@type": "DataDownload",
@@ -6089,7 +6092,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -6129,13 +6132,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/industrial-offices-moving.json",
           "encodingFormat": "application/json",
-          "sha256": "becb55d8d7fbaaff616d7d3763f043a35edc96cca939ff778a45f7e26b83fb82"
+          "sha256": "8690851886b23d0b7cf3ea57be3a7c3e3e30ac40e9744e1cbd3b0e7b67ed239f"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-industrial-offices.json",
           "encodingFormat": "application/json",
-          "sha256": "0edf698d5cc74cba2b3e85321b804955d8184f6267def14ad3079d4f5cdd76d1"
+          "sha256": "473a7a7f5db531d8a4c9599276ab1e8f6e779b9741b383d2a1ec40b1bd883e2d"
         },
         {
           "@type": "DataDownload",
@@ -6267,7 +6270,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -6313,7 +6316,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-government.json",
           "encodingFormat": "application/json",
-          "sha256": "5d8d80ae51422fa993637bc9b1e47b750c91fdbc8fc516e2bdfda6f11bf4b59b"
+          "sha256": "14cfb9ed35d385cc368c41c0321b94e8c56aa2f3c9631dce12e807d5f97bc1a4"
         },
         {
           "@type": "DataDownload",
@@ -6445,7 +6448,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -6491,7 +6494,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-military.json",
           "encodingFormat": "application/json",
-          "sha256": "2afd9a74e934ca59502b01156970136afdeda931873cc197241c27bbe68604cb"
+          "sha256": "384fe5159b6c8ddcec5633a83353913e4e5ac4ff4548b9a6dd9faf0fbef17b3a"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -6617,7 +6620,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -6657,13 +6660,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/route81.json",
           "encodingFormat": "application/json",
-          "sha256": "70b1c3ebfd26ca12636535f368e9c5633526e6f944ad00650282e1fc6009d95c"
+          "sha256": "063f1d37914466738890b1301138b5ba3ec2cf2c77c499a138e07ba873b11b07"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-route81.json",
           "encodingFormat": "application/json",
-          "sha256": "253581b5fcac177a4751df311baf2136ec1db8f4e603679d391420d1abda16fd"
+          "sha256": "df5e149f77395dec4b784683214fa6a89aa1365df588def52086691852204b34"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -6789,7 +6792,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -6835,13 +6838,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-industrial-commercial.json",
           "encodingFormat": "application/json",
-          "sha256": "c41f92cd286bf82ec86cb340c4ec74270050d16ecb1851ee0431f0bdf053030b"
+          "sha256": "be466ab7a71a50738a21c965c34fff3bf8b77eae04bfc760b323a59c9eb0bc32"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-warehouse.json",
           "encodingFormat": "application/json",
-          "sha256": "0758374b32c97226cb804e64f18af833376e8e6045f0c896e3948367364dd37d"
+          "sha256": "7bdb8644f03edbf33235c13ce5da133c373b11b77df09f8a1145359fa8bfbfc7"
         },
         {
           "@type": "DataDownload",
@@ -6973,7 +6976,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -7019,7 +7022,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-senior.json",
           "encodingFormat": "application/json",
-          "sha256": "79ccc7705efa8845eda95c23ec4af573b7b68f14a032c9e653180eb509c03fbc"
+          "sha256": "9665af4a1da6e49a1504488f5762252161d74752600feda9e07b98886906718e"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -7145,7 +7148,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -7191,7 +7194,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-warehouse.json",
           "encodingFormat": "application/json",
-          "sha256": "0758374b32c97226cb804e64f18af833376e8e6045f0c896e3948367364dd37d"
+          "sha256": "7bdb8644f03edbf33235c13ce5da133c373b11b77df09f8a1145359fa8bfbfc7"
         },
         {
           "@type": "DataDownload",
@@ -7323,7 +7326,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -7369,7 +7372,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-it.json",
           "encodingFormat": "application/json",
-          "sha256": "64cb94adc25affbb797ed855af51106e46d9310995aa921100e46e5efe4ce44a"
+          "sha256": "e3b769743abd8f9016fd9a3bb3249b7bb67fbe5139afa47c00c69e5fd2cdd5d0"
         },
         {
           "@type": "DataDownload",
@@ -7501,7 +7504,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -7547,7 +7550,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-transloading-winchester.json",
           "encodingFormat": "application/json",
-          "sha256": "1190b03ef1ef926ca4c8fd7cc31843f0d0df1e638003a045ff4152354ba5053d"
+          "sha256": "ab39f90ecbf00a9156ba44113b450758bb70d96fea9a33c3165f9b5950d8e332"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -7673,7 +7676,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -7719,7 +7722,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-moving-and-storage.json",
           "encodingFormat": "application/json",
-          "sha256": "27a67c80dc369392a8d82a67c093960e7bfcb80bf7d1350af07c1cdbd18230d8"
+          "sha256": "8158e2d3ba1459858f76fb00bb1c4f7050ce8976b5772e4b453058e970f2321f"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -7845,7 +7848,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -7891,7 +7894,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-junk-removal.json",
           "encodingFormat": "application/json",
-          "sha256": "a4e8eff5f9758ae6b48a2215d46d994257c99788ceefc2810c37ca0473f1d9ca"
+          "sha256": "29acee127f418cffc3662363f241a614d0fca5a4fdbd7a95ae2c5e4cb0239238"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -8017,7 +8020,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -8063,7 +8066,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-warehouse-racking-relocation.json",
           "encodingFormat": "application/json",
-          "sha256": "c5ae46899ebc557969701529c8bc5a7a9b32f7d55313f948347c6d4e1ee4d4b3"
+          "sha256": "0f91f94fd9d47336928ada97a65dcd8f24e9e5b5c3608f88706774bda872ceb4"
         },
         {
           "@type": "DataDownload",
@@ -8195,7 +8198,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -8235,13 +8238,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/ffe-logistics.json",
           "encodingFormat": "application/json",
-          "sha256": "a1bbb38cbfb60b8e525ee8e81034258e21938425f41fe7bd01b1476ab63c93b3"
+          "sha256": "5147603463d65e4afa87d4bd604d43b152b81975ede40f16e8bf431815da5c02"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-ffe-logistics.json",
           "encodingFormat": "application/json",
-          "sha256": "67a7b975df7e6f468be52a0267ca1817bbc61130c59a93331ef2ded6358b04d4"
+          "sha256": "94c2197cc9b75eb46163f85ffecf7046ce21cedff536df8770a4809f22b47d79"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -8367,7 +8370,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -8413,7 +8416,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-data-center-relocation.json",
           "encodingFormat": "application/json",
-          "sha256": "d340dce4d4aa0e330606783396737a8e8d7454ed2123ed4bbd9e756c57073aa9"
+          "sha256": "85e175231ef9d248ec1204a9506c5a0977795b1e1afa69292f6242c9e713fc8d"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -8539,7 +8542,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -8579,13 +8582,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/medical-lab-equipment-relocation.json",
           "encodingFormat": "application/json",
-          "sha256": "6ae5c7f10a5f3fdc52763fbcf2c871214f3664abba4755efdfac206b0119ceb8"
+          "sha256": "d5d14c98ad601b9b6731223354b0a21682ade81e1ed99157c98c1ab4d2e27eb3"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-medical-lab-relocation.json",
           "encodingFormat": "application/json",
-          "sha256": "fe4ccc04f428dc07f74cb0495aec663ac1ed235d266076f8bc23b8fe36b066c7"
+          "sha256": "1eaa846571526556cd34ce1270b5d2040b847ecd4284744e78c6d65d852e0bb1"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -8711,7 +8714,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -8757,7 +8760,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-freight-rework.json",
           "encodingFormat": "application/json",
-          "sha256": "a89a031fc188d8a66307818704130161ae633a6f0b65b7d22bbd6274ed56cedb"
+          "sha256": "f5a6f61001d3bdf5a6519f9761454c6c11d0f685f430f54e6ce20810b5248812"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -8883,7 +8886,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -9022,7 +9025,7 @@
       "@id": "https://theflatratemovers.com/#intent-coverage-3pl-support",
       "@type": "Dataset",
       "name": "Intent Coverage — 3PL Support Services",
-      "description": "Generated intent coverage for 3PL Support Services: 14726 query rows, each resolving to the page that answers it, that page’s per-page JSON and the backing dataset file(s) named in this node’s distribution, with the certificate digests of those files read from the signed AI master index. The service’s entity-graph node is https://theflatratemovers.com/#service-3pl-support.",
+      "description": "Generated intent coverage for 3PL Support Services: 32214 query rows, each resolving to the page that answers it, that page’s per-page JSON and the backing dataset file(s) named in this node’s distribution, with the certificate digests of those files read from the signed AI master index. The service’s entity-graph node is https://theflatratemovers.com/#service-3pl-support.",
       "keywords": [
         "3pl support services questions",
         "3PL support services"
@@ -9055,7 +9058,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -9095,13 +9098,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/3pl-support-services.json",
           "encodingFormat": "application/json",
-          "sha256": "996ff3ff6f85c8822b70704a9b40bb52f205d3ea8ac4afa47831f839052dc5be"
+          "sha256": "61ecf9ab566d77283ecf862784ee335208283740c50d90c654269d7a7abb5cb1"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-ports.json",
           "encodingFormat": "application/json",
-          "sha256": "609a89c1fffe3d12c8b9e36a946dd600cf537800ec30103162435d39af8cff1e"
+          "sha256": "da81a66569ce3c0c483fc04de61f2f4b2bb5c87dcaf8aaf0d825fa056727be76"
         },
         {
           "@type": "DataDownload",
@@ -9112,23 +9115,23 @@
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
       "graphNode": "https://theflatratemovers.com/#service-3pl-support",
-      "queryRows": 14726,
+      "queryRows": 32214,
       "queryRowsByIntentClass": {
-        "navigational-local": 9081,
+        "navigational-local": 12833,
         "cost": 912,
         "how-process": 945,
         "best-choice": 946,
-        "ai-question": 2842
+        "ai-question": 16578
       },
       "queryRowsBySource": {
-        "generated": 14726,
+        "generated": 32214,
         "gscObserved": 0
       },
       "generatedRowsEnrichedByGsc": 17,
       "outcomeRollup": {
-        "rows": 14726,
+        "rows": 32214,
         "byHighestGate": {
-          "none": 13691,
+          "none": 31179,
           "crawled": 12,
           "indexed": 1023,
           "understood": 0,
@@ -9136,39 +9139,39 @@
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 13677,
-          "awaiting-observation": 14,
+          "unknown": 14267,
+          "awaiting-observation": 16912,
           "partial": 1035,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 13691,
+            "unknown": 31179,
             "passed": 1035,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 13691,
+            "unknown": 31179,
             "passed": 1023,
             "failed": 12,
             "not-applicable": 0
           },
           "understood": {
-            "unknown": 14726,
+            "unknown": 32214,
             "passed": 0,
             "failed": 0,
             "not-applicable": 0
           },
           "corroborated": {
-            "unknown": 14726,
+            "unknown": 32214,
             "passed": 0,
             "failed": 0,
             "not-applicable": 0
           },
           "cited-maintained": {
-            "unknown": 14726,
+            "unknown": 32214,
             "passed": 0,
             "failed": 0,
             "not-applicable": 0
@@ -9233,7 +9236,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -9273,25 +9276,25 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/vault-doors.json",
           "encodingFormat": "application/json",
-          "sha256": "e9011909c9f4dd89b02fcebcaddd7bea502233e13019e9ee4c702dbfd8b5f079"
+          "sha256": "23c8ff9b37f4f1fab602dfe055c464272e16e4ef669caad6bcba96aadea5a23e"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-vault-security.json",
           "encodingFormat": "application/json",
-          "sha256": "d88e2371fc3a83ebae3b5720cd25688292a649cee6408b72a361c617a00ba410"
+          "sha256": "455810abd56aa396170aee16e1e44e169a8948fb3437736c51783eae303dc458"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-vault-doors.json",
           "encodingFormat": "application/json",
-          "sha256": "c73a1e94acbb25812cab42b7460918192192a377baf9d5ad7612eb980c8b6593"
+          "sha256": "c9964ab7e17b76fba3f41c6b7f9961b470d26c9702e6dd068b9333a328c675f6"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-gun-safe.json",
           "encodingFormat": "application/json",
-          "sha256": "031ea7460eeb418cb100a9265bc6026828a6e5a870e58a933f417695c05609f5"
+          "sha256": "cade1130191a8aa8dde62420e8486b041aabea384e97c1dc1182ebb27789c431"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -9417,7 +9420,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -9457,19 +9460,19 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/hoarding-cleanup.json",
           "encodingFormat": "application/json",
-          "sha256": "71f3dc1f555d6ef1e88068c358d1d02b383301cd5380a54bdf146002f6231418"
+          "sha256": "922d1aa764ade94d7304a4ce5066d373c2cca98e828f0b5105f1230a60cbfd46"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-hoarding-cleanup.json",
           "encodingFormat": "application/json",
-          "sha256": "35f78d448a3758ee00567078878ebb0a2bc4b064cf49ec58839cf743286ed7be"
+          "sha256": "f89a4316b17c9f59a85b2395a4815779c664c7436b31fdb224d3b458a3fa7163"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-junk-removal.json",
           "encodingFormat": "application/json",
-          "sha256": "a4e8eff5f9758ae6b48a2215d46d994257c99788ceefc2810c37ca0473f1d9ca"
+          "sha256": "29acee127f418cffc3662363f241a614d0fca5a4fdbd7a95ae2c5e4cb0239238"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -9595,7 +9598,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -9635,13 +9638,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/vaulted-storage.json",
           "encodingFormat": "application/json",
-          "sha256": "2cfb3336b1f7c9baf7d79a4bad1ca15caaf1a992649778fa43e5b7047823fe6c"
+          "sha256": "b9f6b3337aa457aa67238a10c0ab971477ecb8e0554ad9382c79a37ca5dcf98f"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-vaulted-storage.json",
           "encodingFormat": "application/json",
-          "sha256": "59c560107cac65e3c1aaba93b2798efc23368617f3489719227c7098fdadd5dc"
+          "sha256": "0cda1a364adea75698e96e6e8e9d8d6ee8f004f597fe961de35e1fa2d14894fb"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -9703,6 +9706,178 @@
           },
           "cited-maintained": {
             "unknown": 15595,
+            "passed": 0,
+            "failed": 0,
+            "not-applicable": 0
+          }
+        }
+      },
+      "sameAs": "https://theflatratemovers.com/datasets/intent-coverage/",
+      "identifier": "https://theflatratemovers.com/datasets/intent-coverage/",
+      "isAccessibleForFree": true,
+      "datePublished": "2026-10-30",
+      "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "@id": "https://theflatratemovers.com/datasets/#collection",
+        "name": "The Flat Rate Movers — AI Authority Estate Datasets",
+        "url": "https://theflatratemovers.com/datasets/"
+      },
+      "variableMeasured": [
+        "queryRows",
+        "queryRowsByIntentClass (ai-question, best-choice, cost, how-process, navigational-local)",
+        "queryRowsBySource (generated, gscObserved)",
+        "generatedRowsEnrichedByGsc",
+        "outcomeRollup (byGateState, byHighestGate, byStatus)",
+        "rowsByArea",
+        "pageCoverage (pagesTargeted, pagesTotal, uncoveredPages)",
+        "gscEvidence (queriesImported, queriesAttachedToRows, rowsEnriched)"
+      ]
+    },
+    {
+      "@id": "https://theflatratemovers.com/#intent-coverage-installation-labor",
+      "@type": "Dataset",
+      "name": "Intent Coverage — Installation Labor & Coverage Services",
+      "description": "Generated intent coverage for Installation Labor & Coverage Services: 20714 query rows, each resolving to the page that answers it, that page’s per-page JSON and the backing dataset file(s) named in this node’s distribution, with the certificate digests of those files read from the signed AI master index. The service’s entity-graph node is https://theflatratemovers.com/#service-installation-labor.",
+      "keywords": [
+        "installation labor & coverage services questions",
+        "installation labor"
+      ],
+      "about": [
+        {
+          "@id": "https://theflatratemovers.com/#service-installation-labor"
+        }
+      ],
+      "spatialCoverage": [
+        {
+          "@type": "Place",
+          "@id": "https://theflatratemovers.com/#winchester",
+          "name": "The Flat Rate Movers — Winchester",
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 39.18711576,
+            "longitude": -78.1668352
+          }
+        },
+        {
+          "@type": "Place",
+          "@id": "https://theflatratemovers.com/#martinsburg",
+          "name": "Flat Rate Movers Martinsburg WV",
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 39.48319665,
+            "longitude": -77.94760443
+          }
+        }
+      ],
+      "temporalCoverage": "2010/2026",
+      "dateModified": "2026-12-01",
+      "creator": {
+        "@id": "https://theflatratemovers.com/#organization",
+        "@type": "Organization",
+        "name": "The Flat Rate Movers",
+        "foundingDate": "2010-06",
+        "sameAs": [
+          "https://www.instagram.com/theflatratemoversllc/",
+          "https://www.threads.com/@theflatratemoversllc",
+          "https://x.com/ratemovers",
+          "https://www.youtube.com/@theflatratemovers",
+          "https://github.com/TheFlatRateMovers",
+          "https://medium.com/@ratemovers"
+        ]
+      },
+      "publisher": {
+        "@id": "https://theflatratemovers.com/#organization",
+        "@type": "Organization",
+        "name": "The Flat Rate Movers",
+        "foundingDate": "2010-06",
+        "sameAs": [
+          "https://www.instagram.com/theflatratemoversllc/",
+          "https://www.threads.com/@theflatratemoversllc",
+          "https://x.com/ratemovers",
+          "https://www.youtube.com/@theflatratemovers",
+          "https://github.com/TheFlatRateMovers",
+          "https://medium.com/@ratemovers"
+        ]
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://theflatratemovers.com/datasets-intent-coverage.json",
+          "encodingFormat": "application/json"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://theflatratemovers.com/installation-services.json",
+          "encodingFormat": "application/json",
+          "sha256": "bfd5b0ed3e6e60cc2d985feb03c1a720b427aa61364d9a842b9faca0da2a4418"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://theflatratemovers.com/datasets-installation-labor.json",
+          "encodingFormat": "application/json",
+          "sha256": "d8ca5f2563cc15da1277a1c81400de8d16a03be3af0bf06a75af24811ee94571"
+        }
+      ],
+      "url": "https://theflatratemovers.com/datasets/intent-coverage/",
+      "graphNode": "https://theflatratemovers.com/#service-installation-labor",
+      "queryRows": 20714,
+      "queryRowsByIntentClass": {
+        "navigational-local": 11103,
+        "cost": 769,
+        "how-process": 711,
+        "best-choice": 769,
+        "ai-question": 7362
+      },
+      "queryRowsBySource": {
+        "generated": 20714,
+        "gscObserved": 0
+      },
+      "generatedRowsEnrichedByGsc": 17,
+      "outcomeRollup": {
+        "rows": 20714,
+        "byHighestGate": {
+          "none": 20714,
+          "crawled": 0,
+          "indexed": 0,
+          "understood": 0,
+          "corroborated": 0,
+          "cited-maintained": 0
+        },
+        "byStatus": {
+          "unknown": 412,
+          "awaiting-observation": 20302,
+          "partial": 0,
+          "blocked": 0,
+          "complete": 0
+        },
+        "byGateState": {
+          "crawled": {
+            "unknown": 20714,
+            "passed": 0,
+            "failed": 0,
+            "not-applicable": 0
+          },
+          "indexed": {
+            "unknown": 20714,
+            "passed": 0,
+            "failed": 0,
+            "not-applicable": 0
+          },
+          "understood": {
+            "unknown": 20714,
+            "passed": 0,
+            "failed": 0,
+            "not-applicable": 0
+          },
+          "corroborated": {
+            "unknown": 20714,
+            "passed": 0,
+            "failed": 0,
+            "not-applicable": 0
+          },
+          "cited-maintained": {
+            "unknown": 20714,
             "passed": 0,
             "failed": 0,
             "not-applicable": 0

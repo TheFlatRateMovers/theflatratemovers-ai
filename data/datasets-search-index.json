@@ -28,7 +28,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-30",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -73,25 +73,25 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/llms-full.txt",
           "encodingFormat": "text/plain",
-          "sha256": "91f34bff53795d91f3682ca8f37770191b9c25d5af1472320192c84ba29a0685"
+          "sha256": "1583635c862d9ceafaf8a9ad89857fe636453dd0c879d6467bcd9bdab4a91cb8"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/service-area.geojson",
           "encodingFormat": "application/geo+json",
-          "sha256": "52ac37626bde3b6457ebd5ed2b75b9858c1be4436d11081eaf869d2573236b0c"
+          "sha256": "8669f896926f0f30bddc0908ded8cb218d501a86d66ea4a5acd76ca840d13f13"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "a0005d0a917dc33a8e08d54f2e16efb52194881a7a4c482c933413dc0d11c9d0"
+          "sha256": "50c8f322cb8b52c183e3af634f44aa11863ae34f819fb3598a6f23a4269fb7f5"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "6b40a711fa728bf12b9623b97e2033a04b75b63590e9638caff96a8e7a757046"
+          "sha256": "61d010628d82b3305e5aa3297c4ebcb1badf6b85bf38df9dc2e78ad228dac20d"
         }
       ],
       "sameAs": "https://theflatratemovers.com/datasets/search-index/",
@@ -137,7 +137,7 @@
       "@id": "https://theflatratemovers.com/#dataset-search-index-scope",
       "@type": "Dataset",
       "name": "Search Index Scope and Footprint",
-      "description": "The scope the standing system measures: 401 pages in the registry, 36 published services, and the 335-feature service-area footprint (Winchester footprint 267 areas, Martinsburg footprint 89 areas, 21 shared). The two branches are distinct in every table of this file: Winchester is The Flat Rate Movers (116 W Piccadilly St Suite 11, Winchester, VA 22601; hours Mon-Fri 8-6, Sat 9-4, Sun 9-4; Google rating 5.0 from 3 reviews) and Martinsburg is Flat Rate Movers Martinsburg WV (736 Williamsport Pike Suite 2, Martinsburg, WV 25404; hours Mon-Fri 9-6, Sat 9-4, Sun 9-4; Google rating 4.7 from 6 reviews). Branch facts are never blended.",
+      "description": "The scope the standing system measures: 438 pages in the registry, 37 published services, and the 335-feature service-area footprint (Winchester footprint 267 areas, Martinsburg footprint 89 areas, 21 shared). The two branches are distinct in every table of this file: Winchester is The Flat Rate Movers (116 W Piccadilly St Suite 11, Winchester, VA 22601; hours Mon-Fri 8-6, Sat 9-4, Sun 9-4; Google rating 5.0 from 3 reviews) and Martinsburg is Flat Rate Movers Martinsburg WV (736 Williamsport Pike Suite 2, Martinsburg, WV 25404; hours Mon-Fri 9-6, Sat 9-4, Sun 9-4; Google rating 4.7 from 6 reviews). Branch facts are never blended.",
       "keywords": [
         "search index",
         "query clusters",
@@ -174,7 +174,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-30",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -221,8 +221,8 @@
       "identifier": "https://theflatratemovers.com/datasets/search-index/",
       "isAccessibleForFree": true,
       "coverage": {
-        "pagesInRegistry": 401,
-        "servicesPublished": 36,
+        "pagesInRegistry": 438,
+        "servicesPublished": 37,
         "geojsonFeatures": 335,
         "winchesterFootprint": 267,
         "martinsburgFootprint": 89,
@@ -283,7 +283,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-30",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -386,7 +386,7 @@
       "@id": "https://theflatratemovers.com/#dataset-search-index-clusters",
       "@type": "Dataset",
       "name": "Query Clusters",
-      "description": "The demand side: 73421 query clusters grouping all 572128 intent-rubric rows by service, intent class, geo scope and target URL. Each cluster carries its canonical query (the shortest variant, the cluster’s representative phrasing), every variant phrasing, the rubric row ids it groups, and a money weight: the sampled money clusters carry the owner’s priority classes from the research dossier (P1 B2B and freight money plus the defended gun-safe #1, P2 the Winchester head terms, P3 the Martinsburg defense and category hubs); generated clusters carry \"standard\", meaning not separately owner-ordered. Cluster derivation is mechanical — no cluster is hand-written, and an observation-defined cluster whose text matches no rubric row carries an empty rubricRowRefs list rather than invented refs.",
+      "description": "The demand side: 75272 query clusters grouping all 577370 intent-rubric rows by service, intent class, geo scope and target URL. Each cluster carries its canonical query (the shortest variant, the cluster’s representative phrasing), every variant phrasing, the rubric row ids it groups, and a money weight: the sampled money clusters carry the owner’s priority classes from the research dossier (P1 B2B and freight money plus the defended gun-safe #1, P2 the Winchester head terms, P3 the Martinsburg defense and category hubs); generated clusters carry \"standard\", meaning not separately owner-ordered. Cluster derivation is mechanical — no cluster is hand-written, and an observation-defined cluster whose text matches no rubric row carries an empty rubricRowRefs list rather than invented refs.",
       "keywords": [
         "search index",
         "query clusters",
@@ -423,7 +423,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-30",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -468,25 +468,25 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-search-index-clusters.json",
           "encodingFormat": "application/json",
-          "sha256": "bdf953dcdaa0462d52c72de60353f96ecee350fd594b1c2a9b7c276206f59749"
+          "sha256": "a8af6b504b437c542ead88dfb7628f234295b21d0ce2ee9b68c1053d9365c231"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-search-index-clusters-2.json",
           "encodingFormat": "application/json",
-          "sha256": "14319a7cb6d4d6ede8ec7f93fd6f9827b2a8dc28948f6472830f77a386fe77ba"
+          "sha256": "625b1eaaae4b02a2db5e0f47998157673de2378b4b1615a21e0381a2f9515e56"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-search-index-clusters-3.json",
           "encodingFormat": "application/json",
-          "sha256": "2daebe8895e9526b8cc71d1e4df5f0f3720c8f09da6085774ec47067bec1df26"
+          "sha256": "f9bd62ec04a2c2e6a7a15f4c9799fb9e2067e3a4c9cac7d5774883e90934dbda"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-search-index-clusters-4.json",
           "encodingFormat": "application/json",
-          "sha256": "7c9280b8506f82c8230635c37d293be4ea3506c3c23355ef3c35bc7a9b28b222"
+          "sha256": "752cce6c1db8994c33328d1828b9ed675049780405216a229a2fccc97ed742cb"
         }
       ],
       "sameAs": "https://theflatratemovers.com/datasets/search-index/",
@@ -499,7 +499,7 @@
         "https://theflatratemovers.com/datasets-search-index-clusters-3.json",
         "https://theflatratemovers.com/datasets-search-index-clusters-4.json"
       ],
-      "queryClustersCount": 73421,
+      "queryClustersCount": 75272,
       "datePublished": "2026-10-31",
       "includedInDataCatalog": {
         "@type": "DataCatalog",
@@ -518,7 +518,7 @@
       "@id": "https://theflatratemovers.com/#dataset-search-index-supply",
       "@type": "Dataset",
       "name": "URL Supply",
-      "description": "The supply side: one generated row per registry page (401 pages), never hand-kept. Each row carries the page type, the served title, the schema @types in the page’s per-page JSON, the page’s word count from the source shell, its internal inlink count with the top anchor texts used across the site, the registry lastmod, the SHA-256 digest and byte size of its per-page JSON, and its indexation state with source and date. Indexation comes only from the Search Console indexing pass of 2026-10-31 (11 URLs inspected); every other page is recorded unobserved, which is a statement about the evidence on file, not about the page.",
+      "description": "The supply side: one generated row per registry page (438 pages), never hand-kept. Each row carries the page type, the served title, the schema @types in the page’s per-page JSON, the page’s word count from the source shell, its internal inlink count with the top anchor texts used across the site, the registry lastmod, the SHA-256 digest and byte size of its per-page JSON, and its indexation state with source and date. Indexation comes only from the Search Console indexing pass of 2026-10-31 (11 URLs inspected); every other page is recorded unobserved, which is a statement about the evidence on file, not about the page.",
       "keywords": [
         "search index",
         "query clusters",
@@ -555,7 +555,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-30",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -730,6 +730,90 @@
           }
         },
         {
+          "url": "https://theflatratemovers.com/3pl-support-ashburn-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — 3PL Support Services Ashburn VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 994,
+          "internalInlinks": 10,
+          "topAnchorTexts": [
+            "3PL Support Services Ashburn VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "3pl-support-ashburn-va.json",
+          "sealedDigest": "119f6cce2900e18be87117ef7018dae6b1b8d1debff3eb156303fd0e0d58dc6a",
+          "sealedByteSize": 12431,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/3pl-support-dulles-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — 3PL Support Services Dulles VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 1016,
+          "internalInlinks": 11,
+          "topAnchorTexts": [
+            "3PL Support Services Dulles VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "3pl-support-dulles-va.json",
+          "sealedDigest": "c68fd6f73bad3b4acaa825dc58d5715685c6b03d4cd4f6034e2540edf387cd6a",
+          "sealedByteSize": 12460,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/3pl-support-leesburg-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — 3PL Support Services Leesburg VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 1005,
+          "internalInlinks": 10,
+          "topAnchorTexts": [
+            "3PL Support Services Leesburg VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "3pl-support-leesburg-va.json",
+          "sealedDigest": "b4dde5d7dcc8a3053e6a49e3895c77b2aea50d128f8b43c4e9c15e8ba050efe6",
+          "sealedByteSize": 12647,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
           "url": "https://theflatratemovers.com/3pl-support-services/",
           "pageType": "service",
           "title": "The Flat Rate Movers — 3PL Support Services",
@@ -751,6 +835,34 @@
           "perPageJson": "3pl-support-services.json",
           "sealedDigest": "61ecf9ab566d77283ecf862784ee335208283740c50d90c654269d7a7abb5cb1",
           "sealedByteSize": 20051,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/3pl-support-sterling-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — 3PL Support Services Sterling VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 976,
+          "internalInlinks": 11,
+          "topAnchorTexts": [
+            "3PL Support Services Sterling VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "3pl-support-sterling-va.json",
+          "sealedDigest": "10a85475aa8fc92bccef74460443eec63baa9d625571f8c6e5c98647a8fa12f2",
+          "sealedByteSize": 12311,
           "indexation": {
             "state": "unobserved",
             "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
@@ -2338,16 +2450,44 @@
             "WebPage"
           ],
           "wordCount": 1563,
-          "internalInlinks": 6,
+          "internalInlinks": 34,
           "topAnchorTexts": [
-            "Data Center Movers &mdash; Ashburn VA",
             "Data Center Movers — Ashburn VA",
+            "Data Center Movers &mdash; Ashburn VA",
             "Data Center Movers in Ashburn VA"
           ],
           "lastmod": "2026-11-29",
           "perPageJson": "data-center-movers-ashburn-va.json",
           "sealedDigest": "e43f8fdd14c67cd2f0e32145e26cc81104c1d2d420553bb8806f8fd0e4cd71fc",
           "sealedByteSize": 16185,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/data-center-movers-dulles-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — Data Center Movers Dulles VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 1011,
+          "internalInlinks": 9,
+          "topAnchorTexts": [
+            "Data Center Movers Dulles VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "data-center-movers-dulles-va.json",
+          "sealedDigest": "63db1c80813ecbda024042b3f291944340db6dae11c3385264e339c6707fbd6a",
+          "sealedByteSize": 11813,
           "indexation": {
             "state": "unobserved",
             "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
@@ -2368,7 +2508,7 @@
             "WebPage"
           ],
           "wordCount": 1745,
-          "internalInlinks": 3,
+          "internalInlinks": 10,
           "topAnchorTexts": [
             "Data Center Movers — Leesburg VA",
             "data center movers in Leesburg"
@@ -2435,6 +2575,34 @@
           "perPageJson": "data-center-movers-potomac-md.json",
           "sealedDigest": "009cc4d65bf54a8ba86798a8a3eba1b31fe3f004439510b3a6f4356f5848b48a",
           "sealedByteSize": 12339,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/data-center-movers-sterling-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — Data Center Movers Sterling VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 971,
+          "internalInlinks": 9,
+          "topAnchorTexts": [
+            "Data Center Movers Sterling VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "data-center-movers-sterling-va.json",
+          "sealedDigest": "6f658c8a59ee2dabf76e3379a1f57d627fba6282dafd1f1187bde4abdd660d49",
+          "sealedByteSize": 11664,
           "indexation": {
             "state": "unobserved",
             "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
@@ -2517,18 +2685,18 @@
             "WebPage"
           ],
           "wordCount": 898,
-          "internalInlinks": 293,
+          "internalInlinks": 333,
           "topAnchorTexts": [
             "All published datasets",
+            "Dulles Greenway Corridor Dataset",
             "Vaulted Storage Dataset",
             "Warehouse racking &amp; distribution-center decommissioning — the dataset",
-            "Warehouse racking relocation — the dataset",
-            "Installation Labor &amp; Coverage Dataset"
+            "Warehouse racking relocation — the dataset"
           ],
           "lastmod": "2026-11-29",
           "perPageJson": "datasets.json",
-          "sealedDigest": "9dcf16dab78b89e93a9c5ab6c88e5a9f37e3069515e89b174437adfc19322c1e",
-          "sealedByteSize": 18950,
+          "sealedDigest": "c34c0d0bc6608b89509970a0ce68f20eff02529863b84bf636368fd5a1e27bf9",
+          "sealedByteSize": 19050,
           "indexation": {
             "state": "not-indexed",
             "verdict": "Discovered - currently not indexed",
@@ -2777,8 +2945,8 @@
           ],
           "lastmod": "2026-11-29",
           "perPageJson": "dataset-coverage.json",
-          "sealedDigest": "4f7b29d4630d50e85d05ec979348dd6b62144d81b082b1fa386e4f76eecf4a67",
-          "sealedByteSize": 15180,
+          "sealedDigest": "655d0452f2da148e8c0df7c6fed7058d2d53d22ef4cd3e1e88544b79ea417fd9",
+          "sealedByteSize": 15271,
           "indexation": {
             "state": "unobserved",
             "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
@@ -2862,6 +3030,32 @@
           "perPageJson": "dataset-data-center-relocation.json",
           "sealedDigest": "cdfdc00c7da504004c8469aafb743062b64081aa1272a6e526006338a0ea27b1",
           "sealedByteSize": 13375,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/datasets/dulles-greenway-corridor/",
+          "pageType": "page",
+          "title": "The Flat Rate Movers — Dulles Greenway Corridor Dataset",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "Dataset",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "WebPage"
+          ],
+          "wordCount": 638,
+          "internalInlinks": 0,
+          "topAnchorTexts": [],
+          "lastmod": "2026-12-01",
+          "perPageJson": "dataset-dulles-greenway-corridor.json",
+          "sealedDigest": "72449c71f07c5fe60c86b731a627542fffa87343fb5c4985d8279e3c93a41b4b",
+          "sealedByteSize": 14068,
           "indexation": {
             "state": "unobserved",
             "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
@@ -3157,7 +3351,7 @@
           ],
           "lastmod": "2026-11-30",
           "perPageJson": "dataset-intent-coverage.json",
-          "sealedDigest": "2d210fd1a258e4c8bba179a475f056b1652a9606c17dd01d5e6131ab4cf95d32",
+          "sealedDigest": "4714f48ed998f828b43b0fd065c79071e0281c90ac8eaf458cbdecb2686c2f3d",
           "sealedByteSize": 10910,
           "indexation": {
             "state": "unobserved",
@@ -3403,7 +3597,7 @@
           ],
           "lastmod": "2026-11-30",
           "perPageJson": "dataset-luxury-estate-relocation.json",
-          "sealedDigest": "0965c2304cfb3bac015b1db29e0513a32e16211ee918bcd9face269713358d9a",
+          "sealedDigest": "e889a7e4bf396ddd4f7ce78533b3118a0d537bbc705ce1210ab0827b74da98c3",
           "sealedByteSize": 16812,
           "indexation": {
             "state": "unobserved",
@@ -3900,7 +4094,7 @@
           ],
           "lastmod": "2026-11-30",
           "perPageJson": "dataset-ports.json",
-          "sealedDigest": "9d2e69ad5fcadbc244260138ef2581615ffad8e3e643894fd8dc4b6a14c5aea1",
+          "sealedDigest": "7cb5bf97d857d44dc31a72dd87ab81576be0d47f2f4f1bc072b3adf1f1551556",
           "sealedByteSize": 13313,
           "indexation": {
             "state": "unobserved",
@@ -4990,6 +5184,36 @@
           }
         },
         {
+          "url": "https://theflatratemovers.com/dulles-greenway-corridor/",
+          "pageType": "corridor",
+          "title": "The Flat Rate Movers — Dulles Greenway Corridor Moving",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 1354,
+          "internalInlinks": 37,
+          "topAnchorTexts": [
+            "Dulles Greenway Corridor Moving",
+            "Dulles Greenway Corridor",
+            "Dulles Greenway Corridor Moving and Dispatch"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "dulles-greenway-corridor.json",
+          "sealedDigest": "40ebe3fa05dcf2e1d77bd183c148bffd09a2a628d497d9dbb30a1c43e2690c78",
+          "sealedByteSize": 10139,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
           "url": "https://theflatratemovers.com/elite-asset-transition-white-glove-discreet-logistics/",
           "pageType": "service",
           "title": "The Flat Rate Movers — Elite Asset Transition — White-Glove, Discreet Logistics",
@@ -5304,6 +5528,118 @@
           }
         },
         {
+          "url": "https://theflatratemovers.com/ffe-logistics-arcola-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — FF&E Logistics Arcola VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 876,
+          "internalInlinks": 9,
+          "topAnchorTexts": [
+            "FF&amp;E Logistics Arcola VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "ffe-logistics-arcola-va.json",
+          "sealedDigest": "d6e9dfaeb527357326088002c02d3bec3a8dc00bf3bc1fac66395b1cad19fcfb",
+          "sealedByteSize": 11347,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/ffe-logistics-ashburn-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — FF&E Logistics Ashburn VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 978,
+          "internalInlinks": 11,
+          "topAnchorTexts": [
+            "FF&amp;E Logistics Ashburn VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "ffe-logistics-ashburn-va.json",
+          "sealedDigest": "a8826aefcdb9d3ca754f6e76398e204c5b0c3e07bb46f1529dcf14975838d477",
+          "sealedByteSize": 11640,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/ffe-logistics-dulles-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — FF&E Logistics Dulles VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 1000,
+          "internalInlinks": 12,
+          "topAnchorTexts": [
+            "FF&amp;E Logistics Dulles VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "ffe-logistics-dulles-va.json",
+          "sealedDigest": "a6fd00a1438ce036a45f9689052c7b32b41aadb6bd53f150356d939f268a728f",
+          "sealedByteSize": 11669,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/ffe-logistics-leesburg-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — FF&E Logistics Leesburg VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 989,
+          "internalInlinks": 11,
+          "topAnchorTexts": [
+            "FF&amp;E Logistics Leesburg VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "ffe-logistics-leesburg-va.json",
+          "sealedDigest": "20cb338f195af5095c4c2dba06f56f93ca90985ad00a3ab8e5844215cc6afca4",
+          "sealedByteSize": 11856,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
           "url": "https://theflatratemovers.com/ffe-logistics-potomac-md/",
           "pageType": "service",
           "title": "The Flat Rate Movers — FF&E Logistics — Potomac MD",
@@ -5332,6 +5668,34 @@
           }
         },
         {
+          "url": "https://theflatratemovers.com/ffe-logistics-sterling-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — FF&E Logistics Sterling VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 960,
+          "internalInlinks": 12,
+          "topAnchorTexts": [
+            "FF&amp;E Logistics Sterling VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "ffe-logistics-sterling-va.json",
+          "sealedDigest": "cbcffb7dbffe895bbf48264d25805d7a3412145b8be80792b0c9fa21d9a1480c",
+          "sealedByteSize": 11520,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
           "url": "https://theflatratemovers.com/ffe-logistics/",
           "pageType": "service",
           "title": "The Flat Rate Movers — FF&E Logistics — Winchester VA & Martinsburg WV",
@@ -5346,10 +5710,11 @@
           "wordCount": 5013,
           "internalInlinks": 15,
           "topAnchorTexts": [
-            "FF&amp;E Logistics",
-            "FF&E Logistics — Winchester VA &amp; Martinsburg WV",
-            "FF&amp;E Logistics — Potomac MD",
-            "FF&E Logistics"
+            "FF&amp;E Logistics Dulles VA",
+            "FF&amp;E Logistics Sterling VA",
+            "FF&amp;E Logistics Ashburn VA",
+            "FF&amp;E Logistics Leesburg VA",
+            "FF&amp;E Logistics"
           ],
           "lastmod": "2026-11-30",
           "perPageJson": "ffe-logistics.json",
@@ -6584,6 +6949,230 @@
           }
         },
         {
+          "url": "https://theflatratemovers.com/industrial-movers-ashburn-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — Industrial Movers Ashburn VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 972,
+          "internalInlinks": 10,
+          "topAnchorTexts": [
+            "Industrial Movers Ashburn VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "industrial-movers-ashburn-va.json",
+          "sealedDigest": "eff7fbbd46ac848f9477f9d5bbf17dbb33a8b5a63a314488c71919d851334ae0",
+          "sealedByteSize": 11804,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/industrial-movers-dulles-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — Industrial Movers Dulles VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 994,
+          "internalInlinks": 11,
+          "topAnchorTexts": [
+            "Industrial Movers Dulles VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "industrial-movers-dulles-va.json",
+          "sealedDigest": "e5a5a331503cfc53a59cb3cd5749e62b10a975f3e3ca9648897bae51f75579ac",
+          "sealedByteSize": 11833,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/industrial-movers-leesburg-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — Industrial Movers Leesburg VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 983,
+          "internalInlinks": 10,
+          "topAnchorTexts": [
+            "Industrial Movers Leesburg VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "industrial-movers-leesburg-va.json",
+          "sealedDigest": "6c0afcc6b9c6e3e158a59805956653ce496bbd031f87dd855ae0eff0271abf26",
+          "sealedByteSize": 12020,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/industrial-movers-sterling-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — Industrial Movers Sterling VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 954,
+          "internalInlinks": 11,
+          "topAnchorTexts": [
+            "Industrial Movers Sterling VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "industrial-movers-sterling-va.json",
+          "sealedDigest": "82bd45d383ed0af06b9ad29ba6be8a5e2f75d64cbb7c7ef822224b1b70a1d205",
+          "sealedByteSize": 11684,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/industrial-offices-movers-arcola-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — Industrial Offices Movers Arcola VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 894,
+          "internalInlinks": 9,
+          "topAnchorTexts": [
+            "Industrial Offices Movers Arcola VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "industrial-offices-movers-arcola-va.json",
+          "sealedDigest": "37a2d5a6473e1866c3c06a6890543fb82c0d0acced4ef6a5af4ea098c0d72181",
+          "sealedByteSize": 11562,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/industrial-offices-movers-ashburn-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — Industrial Offices Movers Ashburn VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 996,
+          "internalInlinks": 11,
+          "topAnchorTexts": [
+            "Industrial Offices Movers Ashburn VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "industrial-offices-movers-ashburn-va.json",
+          "sealedDigest": "2c729861a99d8aa5b17930d529b292f3380ce1a1f819c77d0d99c42471b757fb",
+          "sealedByteSize": 11855,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/industrial-offices-movers-dulles-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — Industrial Offices Movers Dulles VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 1018,
+          "internalInlinks": 12,
+          "topAnchorTexts": [
+            "Industrial Offices Movers Dulles VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "industrial-offices-movers-dulles-va.json",
+          "sealedDigest": "dd2b1f5ad0add4915f4651547b1f7b0e038b2f1d0bca199b9587c0d562059946",
+          "sealedByteSize": 11884,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/industrial-offices-movers-leesburg-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — Industrial Offices Movers Leesburg VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 1007,
+          "internalInlinks": 11,
+          "topAnchorTexts": [
+            "Industrial Offices Movers Leesburg VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "industrial-offices-movers-leesburg-va.json",
+          "sealedDigest": "60b5a67c1af0ce7d93b8726dd76da95c7a751919ec8f9e894aabb4e8447baacb",
+          "sealedByteSize": 12071,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
           "url": "https://theflatratemovers.com/industrial-offices-movers-martinsburg-wv/",
           "pageType": "service",
           "title": "The Flat Rate Movers — Industrial Offices Moving — Martinsburg WV",
@@ -6631,6 +7220,34 @@
           "perPageJson": "industrial-offices-movers-potomac-md.json",
           "sealedDigest": "779f5483a6e96e5dd7bbdf581ed9b18eb80028741b94f0cd03db43d83f94acda",
           "sealedByteSize": 11823,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/industrial-offices-movers-sterling-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — Industrial Offices Movers Sterling VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 978,
+          "internalInlinks": 12,
+          "topAnchorTexts": [
+            "Industrial Offices Movers Sterling VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "industrial-offices-movers-sterling-va.json",
+          "sealedDigest": "a6c5dde5a0ddef9b5909a434f8b0e2ddc2924129a769c8aad2fa11866e2022da",
+          "sealedByteSize": 11735,
           "indexation": {
             "state": "unobserved",
             "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
@@ -7306,6 +7923,34 @@
           "perPageJson": "ispm15-movers-potomac-md.json",
           "sealedDigest": "e3c3c97b93ef07088a05ba647c606c3c3a72f0ce06beb261fda959731a1c081e",
           "sealedByteSize": 11609,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/it-equipment-movers-arcola-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — IT Equipment Movers Arcola VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 852,
+          "internalInlinks": 5,
+          "topAnchorTexts": [
+            "IT Equipment Movers Arcola VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "it-equipment-movers-arcola-va.json",
+          "sealedDigest": "c0f5ad6c96fb7d32f6b7e4861f6dca2cace3cc20ea0359ea47edfe1b08f0d51b",
+          "sealedByteSize": 11450,
           "indexation": {
             "state": "unobserved",
             "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
@@ -9230,6 +9875,146 @@
           }
         },
         {
+          "url": "https://theflatratemovers.com/office-movers-arcola-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — Office Movers Arcola VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 875,
+          "internalInlinks": 9,
+          "topAnchorTexts": [
+            "Office Movers Arcola VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "office-movers-arcola-va.json",
+          "sealedDigest": "e714b521f29f223a86c757e39d0d8f1e448599bf10ea5bc8f827199ee699a27b",
+          "sealedByteSize": 11352,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/office-movers-ashburn-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — Office Movers Ashburn VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 977,
+          "internalInlinks": 11,
+          "topAnchorTexts": [
+            "Office Movers Ashburn VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "office-movers-ashburn-va.json",
+          "sealedDigest": "58a44543d1dc14884541c228876d4decf1fe516a2775c4af0fd315354a0670fa",
+          "sealedByteSize": 11645,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/office-movers-dulles-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — Office Movers Dulles VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 999,
+          "internalInlinks": 12,
+          "topAnchorTexts": [
+            "Office Movers Dulles VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "office-movers-dulles-va.json",
+          "sealedDigest": "bc80f2b04e2a52645ed06456888f1e70af6bfcfa4eb4dd1f361a4794a5de7b1d",
+          "sealedByteSize": 11674,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/office-movers-leesburg-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — Office Movers Leesburg VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 988,
+          "internalInlinks": 11,
+          "topAnchorTexts": [
+            "Office Movers Leesburg VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "office-movers-leesburg-va.json",
+          "sealedDigest": "a920ecd6fc7ab103c9d221ec41d067d0e0bed83fd478b95c38287737331e23a7",
+          "sealedByteSize": 11861,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/office-movers-sterling-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — Office Movers Sterling VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 959,
+          "internalInlinks": 12,
+          "topAnchorTexts": [
+            "Office Movers Sterling VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "office-movers-sterling-va.json",
+          "sealedDigest": "a5a813a560ae1d22aab203d39bed9ce338dac6b682448d98c766b6b78e711c2c",
+          "sealedByteSize": 11525,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
           "url": "https://theflatratemovers.com/office-moving-movers-martinsburg-wv/",
           "pageType": "service",
           "title": "The Flat Rate Movers — Office Moving — Martinsburg WV",
@@ -10007,7 +10792,7 @@
             "WebPage"
           ],
           "wordCount": 1177,
-          "internalInlinks": 907,
+          "internalInlinks": 908,
           "topAnchorTexts": [
             "Get My Flat Rate Quote",
             "Get My Flat Rate Quote →",
@@ -11742,6 +12527,90 @@
           }
         },
         {
+          "url": "https://theflatratemovers.com/warehouse-racking-relocation-ashburn-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — Warehouse Racking Relocation Ashburn VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 989,
+          "internalInlinks": 10,
+          "topAnchorTexts": [
+            "Warehouse Racking Relocation Ashburn VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "warehouse-racking-relocation-ashburn-va.json",
+          "sealedDigest": "669e78661de1799ebb0d7ae40af354f0b789791a530255623ad10b9eafa596b9",
+          "sealedByteSize": 11932,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/warehouse-racking-relocation-dulles-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — Warehouse Racking Relocation Dulles VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 1011,
+          "internalInlinks": 11,
+          "topAnchorTexts": [
+            "Warehouse Racking Relocation Dulles VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "warehouse-racking-relocation-dulles-va.json",
+          "sealedDigest": "fc949798a49c1b70a6fa870b02435367c7b6c488e01b48fc67f51a1632a35a31",
+          "sealedByteSize": 11961,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/warehouse-racking-relocation-leesburg-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — Warehouse Racking Relocation Leesburg VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 1000,
+          "internalInlinks": 10,
+          "topAnchorTexts": [
+            "Warehouse Racking Relocation Leesburg VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "warehouse-racking-relocation-leesburg-va.json",
+          "sealedDigest": "1ea681eee611457450b57becbac9bad69a06cf924941b04550a65715a2e959f4",
+          "sealedByteSize": 12148,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
           "url": "https://theflatratemovers.com/warehouse-racking-relocation-potomac-md/",
           "pageType": "service",
           "title": "The Flat Rate Movers — Warehouse Racking Relocation — Potomac MD",
@@ -11770,6 +12639,34 @@
           }
         },
         {
+          "url": "https://theflatratemovers.com/warehouse-racking-relocation-sterling-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — Warehouse Racking Relocation Sterling VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 971,
+          "internalInlinks": 11,
+          "topAnchorTexts": [
+            "Warehouse Racking Relocation Sterling VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "warehouse-racking-relocation-sterling-va.json",
+          "sealedDigest": "4764b5dc1977ad690a2cdffb609361b909607338f55521f48b9d33bf54f8d915",
+          "sealedByteSize": 11812,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
           "url": "https://theflatratemovers.com/warehouse-racking-relocation/",
           "pageType": "service",
           "title": "The Flat Rate Movers — Warehouse Racking Relocation — Winchester VA & Martinsburg WV",
@@ -11783,8 +12680,10 @@
           "internalInlinks": 15,
           "topAnchorTexts": [
             "Warehouse Racking Relocation",
-            "Warehouse Racking Relocation — Potomac MD",
-            "Warehouse Racking Relocation — Winchester VA &amp; Martinsburg WV"
+            "Warehouse Racking Relocation Dulles VA",
+            "Warehouse Racking Relocation Sterling VA",
+            "Warehouse Racking Relocation Ashburn VA",
+            "Warehouse Racking Relocation Leesburg VA"
           ],
           "lastmod": "2026-11-30",
           "perPageJson": "warehouse-racking-relocation.json",
@@ -11798,6 +12697,118 @@
             "source": "Google Search Console URL inspection, indexing pass of 2026-10-31",
             "date": "2026-10-31",
             "era": "post-rebuild"
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/warehouse-relocation-arcola-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — Warehouse Relocation Arcola VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 864,
+          "internalInlinks": 9,
+          "topAnchorTexts": [
+            "Warehouse Relocation Arcola VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "warehouse-relocation-arcola-va.json",
+          "sealedDigest": "872bb6bc2566593085ac464cc88af46ed8df27a3991944d8632214b249ea544e",
+          "sealedByteSize": 11464,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/warehouse-relocation-ashburn-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — Warehouse Relocation Ashburn VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 966,
+          "internalInlinks": 11,
+          "topAnchorTexts": [
+            "Warehouse Relocation Ashburn VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "warehouse-relocation-ashburn-va.json",
+          "sealedDigest": "7b5160d2072c32967eac6b0192cfd687d0cde11e6470717383cca59a9527ddce",
+          "sealedByteSize": 11757,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/warehouse-relocation-dulles-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — Warehouse Relocation Dulles VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 988,
+          "internalInlinks": 12,
+          "topAnchorTexts": [
+            "Warehouse Relocation Dulles VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "warehouse-relocation-dulles-va.json",
+          "sealedDigest": "cf2344913e7b019678ea19087370e7643a792657f114bc4033011a10b29eabbf",
+          "sealedByteSize": 11786,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
+          "url": "https://theflatratemovers.com/warehouse-relocation-leesburg-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — Warehouse Relocation Leesburg VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 977,
+          "internalInlinks": 11,
+          "topAnchorTexts": [
+            "Warehouse Relocation Leesburg VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "warehouse-relocation-leesburg-va.json",
+          "sealedDigest": "e5eee74901470eb0b8e4b47b06ec394ed38c22c15accde585977856cc0412f9d",
+          "sealedByteSize": 11973,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
           }
         },
         {
@@ -11829,6 +12840,34 @@
           }
         },
         {
+          "url": "https://theflatratemovers.com/warehouse-relocation-sterling-va/",
+          "pageType": "service",
+          "title": "The Flat Rate Movers — Warehouse Relocation Sterling VA",
+          "schemaTypes": [
+            "BreadcrumbList",
+            "FAQPage",
+            "Organization",
+            "Place",
+            "Service",
+            "WebPage"
+          ],
+          "wordCount": 948,
+          "internalInlinks": 12,
+          "topAnchorTexts": [
+            "Warehouse Relocation Sterling VA"
+          ],
+          "lastmod": "2026-12-01",
+          "perPageJson": "warehouse-relocation-sterling-va.json",
+          "sealedDigest": "4d2013deaab96cd8c7f5ebed118e88cd0cf368ff48e03d9556f888af42b7cfc4",
+          "sealedByteSize": 11637,
+          "indexation": {
+            "state": "unobserved",
+            "source": "No Search Console inspection verdict on file at generation. Unobserved is recorded as unobserved — never as not-indexed.",
+            "date": null,
+            "era": null
+          }
+        },
+        {
           "url": "https://theflatratemovers.com/warehouse-relocation/",
           "pageType": "service",
           "title": "The Flat Rate Movers — Warehouse Relocation — Winchester VA & Martinsburg WV",
@@ -11843,9 +12882,10 @@
           "internalInlinks": 25,
           "topAnchorTexts": [
             "Warehouse Relocation",
-            "Warehouse Relocation Services",
-            "Warehouse Relocation — Winchester VA &amp; Martinsburg WV",
-            "Warehouse Relocation — Potomac MD"
+            "Warehouse Relocation Dulles VA",
+            "Warehouse Relocation Sterling VA",
+            "Warehouse Relocation Ashburn VA",
+            "Warehouse Relocation Leesburg VA"
           ],
           "lastmod": "2026-11-30",
           "perPageJson": "warehouse-relocation.json",
@@ -12179,7 +13219,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-30",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -12697,7 +13737,7 @@
       "@id": "https://theflatratemovers.com/#dataset-search-index-windows",
       "@type": "Dataset",
       "name": "Engine Windows (Era-Tagged Console Overlay)",
-      "description": "The evidence side, second table: the Search Console performance exports for 2026-07-29 to 2026-10-28 (pre-rebuild era) and 2026-10-04 to 2026-10-31 (transition era) — era-tagged windows, kept and labeled as exactly that. 1322 observed queries were imported; 112 matched live rubric rows and are attached here as evidence to 1615 rows. Of the 181 exported pages, 137 still exist at the same URL and 44 do not. Metrics attach only to the queries that were actually observed, only inside their window, and never as current performance. Pages launched after the window are awaiting observation — unmeasured, never zero-filled.",
+      "description": "The evidence side, second table: the Search Console performance exports for 2026-07-29 to 2026-10-28 (pre-rebuild era) and 2026-10-04 to 2026-10-31 (transition era) — era-tagged windows, kept and labeled as exactly that. 1322 observed queries were imported; 112 matched live rubric rows and are attached here as evidence to 1656 rows. Of the 181 exported pages, 137 still exist at the same URL and 44 do not. Metrics attach only to the queries that were actually observed, only inside their window, and never as current performance. Pages launched after the window are awaiting observation — unmeasured, never zero-filled.",
       "keywords": [
         "search index",
         "query clusters",
@@ -12734,7 +13774,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-30",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -12808,12 +13848,13 @@
           "windowEnd": "2026-10-28",
           "era": "pre-rebuild",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-winchester-va/",
-          "rubricRowsEnriched": 38,
+          "rubricRowsEnriched": 39,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-commercial-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-crating-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-data-center-relocation-navigational-local-place-winchester-va-moving-company-winchester-va",
+            "cluster-dulles-greenway-corridor-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-ffe-logistics-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-final-mile-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-freight-rework-transloading-navigational-local-place-winchester-va-moving-company-winchester-va",
@@ -12859,12 +13900,13 @@
           "windowEnd": "2026-10-28",
           "era": "pre-rebuild",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-winchester-va/",
-          "rubricRowsEnriched": 38,
+          "rubricRowsEnriched": 39,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-commercial-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-crating-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-data-center-relocation-navigational-local-place-winchester-va-moving-company-winchester-va",
+            "cluster-dulles-greenway-corridor-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-ffe-logistics-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-final-mile-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-freight-rework-transloading-navigational-local-place-winchester-va-moving-company-winchester-va",
@@ -12910,12 +13952,13 @@
           "windowEnd": "2026-10-28",
           "era": "pre-rebuild",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
-          "rubricRowsEnriched": 38,
+          "rubricRowsEnriched": 39,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-commercial-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-crating-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-data-center-relocation-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
+            "cluster-dulles-greenway-corridor-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-ffe-logistics-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-final-mile-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-freight-rework-transloading-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
@@ -12961,12 +14004,13 @@
           "windowEnd": "2026-10-28",
           "era": "pre-rebuild",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
-          "rubricRowsEnriched": 38,
+          "rubricRowsEnriched": 39,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-commercial-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-crating-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-data-center-relocation-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
+            "cluster-dulles-greenway-corridor-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-ffe-logistics-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-final-mile-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-freight-rework-transloading-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
@@ -13012,12 +14056,13 @@
           "windowEnd": "2026-10-28",
           "era": "pre-rebuild",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-winchester-va/",
-          "rubricRowsEnriched": 36,
+          "rubricRowsEnriched": 37,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-commercial-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-crating-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-data-center-relocation-navigational-local-place-winchester-va-moving-company-winchester-va",
+            "cluster-dulles-greenway-corridor-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-ffe-logistics-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-final-mile-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-freight-rework-transloading-navigational-local-place-winchester-va-moving-company-winchester-va",
@@ -13095,12 +14140,13 @@
           "windowEnd": "2026-10-28",
           "era": "pre-rebuild",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
-          "rubricRowsEnriched": 36,
+          "rubricRowsEnriched": 37,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-pattern-family-moving-company-martinsburg-wv",
             "cluster-commercial-navigational-local-pattern-family-moving-company-martinsburg-wv",
             "cluster-crating-navigational-local-pattern-family-moving-company-martinsburg-wv",
             "cluster-data-center-relocation-navigational-local-pattern-family-moving-company-martinsburg-wv",
+            "cluster-dulles-greenway-corridor-navigational-local-pattern-family-moving-company-martinsburg-wv",
             "cluster-ffe-logistics-navigational-local-pattern-family-moving-company-martinsburg-wv",
             "cluster-final-mile-navigational-local-pattern-family-moving-company-martinsburg-wv",
             "cluster-freight-rework-transloading-navigational-local-pattern-family-moving-company-martinsburg-wv",
@@ -13178,12 +14224,13 @@
           "windowEnd": "2026-10-28",
           "era": "pre-rebuild",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-winchester-va/",
-          "rubricRowsEnriched": 36,
+          "rubricRowsEnriched": 37,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-commercial-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-crating-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-data-center-relocation-navigational-local-place-winchester-va-moving-company-winchester-va",
+            "cluster-dulles-greenway-corridor-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-ffe-logistics-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-final-mile-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-freight-rework-transloading-navigational-local-place-winchester-va-moving-company-winchester-va",
@@ -13229,12 +14276,13 @@
           "windowEnd": "2026-10-28",
           "era": "pre-rebuild",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
-          "rubricRowsEnriched": 38,
+          "rubricRowsEnriched": 39,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-commercial-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-crating-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-data-center-relocation-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
+            "cluster-dulles-greenway-corridor-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-ffe-logistics-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-final-mile-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-freight-rework-transloading-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
@@ -13312,12 +14360,13 @@
           "windowEnd": "2026-10-28",
           "era": "pre-rebuild",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-winchester-va/",
-          "rubricRowsEnriched": 36,
+          "rubricRowsEnriched": 37,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-commercial-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-crating-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-data-center-relocation-navigational-local-place-winchester-va-moving-company-winchester-va",
+            "cluster-dulles-greenway-corridor-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-ffe-logistics-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-final-mile-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-freight-rework-transloading-navigational-local-place-winchester-va-moving-company-winchester-va",
@@ -13363,12 +14412,13 @@
           "windowEnd": "2026-10-28",
           "era": "pre-rebuild",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-winchester-va/",
-          "rubricRowsEnriched": 36,
+          "rubricRowsEnriched": 37,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-commercial-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-crating-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-data-center-relocation-navigational-local-place-winchester-va-moving-company-winchester-va",
+            "cluster-dulles-greenway-corridor-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-ffe-logistics-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-final-mile-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-freight-rework-transloading-navigational-local-place-winchester-va-moving-company-winchester-va",
@@ -13430,12 +14480,13 @@
           "windowEnd": "2026-10-28",
           "era": "pre-rebuild",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-winchester-va/",
-          "rubricRowsEnriched": 38,
+          "rubricRowsEnriched": 39,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-commercial-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-crating-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-data-center-relocation-navigational-local-place-winchester-va-moving-company-winchester-va",
+            "cluster-dulles-greenway-corridor-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-ffe-logistics-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-final-mile-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-freight-rework-transloading-navigational-local-place-winchester-va-moving-company-winchester-va",
@@ -13481,12 +14532,13 @@
           "windowEnd": "2026-10-28",
           "era": "pre-rebuild",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-winchester-va/",
-          "rubricRowsEnriched": 38,
+          "rubricRowsEnriched": 39,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-commercial-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-crating-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-data-center-relocation-navigational-local-place-winchester-va-moving-company-winchester-va",
+            "cluster-dulles-greenway-corridor-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-ffe-logistics-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-final-mile-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-freight-rework-transloading-navigational-local-place-winchester-va-moving-company-winchester-va",
@@ -13581,12 +14633,13 @@
           "windowEnd": "2026-10-28",
           "era": "pre-rebuild",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-winchester-va/",
-          "rubricRowsEnriched": 38,
+          "rubricRowsEnriched": 39,
           "clusterRefs": [
             "cluster-3pl-support-best-choice-place-winchester-va-moving-company-winchester-va",
             "cluster-commercial-best-choice-place-winchester-va-moving-company-winchester-va",
             "cluster-crating-best-choice-place-winchester-va-moving-company-winchester-va",
             "cluster-data-center-relocation-best-choice-place-winchester-va-moving-company-winchester-va",
+            "cluster-dulles-greenway-corridor-best-choice-place-winchester-va-moving-company-winchester-va",
             "cluster-ffe-logistics-best-choice-place-winchester-va-moving-company-winchester-va",
             "cluster-final-mile-best-choice-place-winchester-va-moving-company-winchester-va",
             "cluster-freight-rework-transloading-best-choice-place-winchester-va-moving-company-winchester-va",
@@ -13648,12 +14701,13 @@
           "windowEnd": "2026-10-28",
           "era": "pre-rebuild",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-winchester-va/",
-          "rubricRowsEnriched": 37,
+          "rubricRowsEnriched": 38,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-commercial-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-crating-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-data-center-relocation-navigational-local-place-winchester-va-moving-company-winchester-va",
+            "cluster-dulles-greenway-corridor-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-ffe-logistics-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-final-mile-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-freight-rework-transloading-navigational-local-place-winchester-va-moving-company-winchester-va",
@@ -13699,12 +14753,13 @@
           "windowEnd": "2026-10-28",
           "era": "pre-rebuild",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
-          "rubricRowsEnriched": 38,
+          "rubricRowsEnriched": 39,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-commercial-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-crating-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-data-center-relocation-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
+            "cluster-dulles-greenway-corridor-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-ffe-logistics-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-final-mile-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-freight-rework-transloading-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
@@ -13798,12 +14853,13 @@
           "windowEnd": "2026-10-28",
           "era": "pre-rebuild",
           "linkedPageUrl": "https://theflatratemovers.com/residential-moving/",
-          "rubricRowsEnriched": 37,
+          "rubricRowsEnriched": 38,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-commercial-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-crating-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-data-center-relocation-navigational-local-place-winchester-va-moving-company-winchester-va",
+            "cluster-dulles-greenway-corridor-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-ffe-logistics-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-final-mile-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-freight-rework-transloading-navigational-local-place-winchester-va-moving-company-winchester-va",
@@ -13882,12 +14938,13 @@
           "windowEnd": "2026-10-28",
           "era": "pre-rebuild",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
-          "rubricRowsEnriched": 36,
+          "rubricRowsEnriched": 37,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-commercial-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-crating-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-data-center-relocation-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
+            "cluster-dulles-greenway-corridor-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-ffe-logistics-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-final-mile-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-freight-rework-transloading-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
@@ -13949,12 +15006,13 @@
           "windowEnd": "2026-10-28",
           "era": "pre-rebuild",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-winchester-va/",
-          "rubricRowsEnriched": 38,
+          "rubricRowsEnriched": 39,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-commercial-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-crating-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-data-center-relocation-navigational-local-place-winchester-va-moving-company-winchester-va",
+            "cluster-dulles-greenway-corridor-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-ffe-logistics-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-final-mile-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-freight-rework-transloading-navigational-local-place-winchester-va-moving-company-winchester-va",
@@ -14112,12 +15170,13 @@
           "windowEnd": "2026-10-28",
           "era": "pre-rebuild",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
-          "rubricRowsEnriched": 38,
+          "rubricRowsEnriched": 39,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-commercial-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-crating-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-data-center-relocation-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
+            "cluster-dulles-greenway-corridor-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-ffe-logistics-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-final-mile-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-freight-rework-transloading-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
@@ -14163,12 +15222,13 @@
           "windowEnd": "2026-10-28",
           "era": "pre-rebuild",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-winchester-va/",
-          "rubricRowsEnriched": 38,
+          "rubricRowsEnriched": 39,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-commercial-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-crating-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-data-center-relocation-navigational-local-place-winchester-va-moving-company-winchester-va",
+            "cluster-dulles-greenway-corridor-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-ffe-logistics-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-final-mile-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-freight-rework-transloading-navigational-local-place-winchester-va-moving-company-winchester-va",
@@ -14214,12 +15274,13 @@
           "windowEnd": "2026-10-28",
           "era": "pre-rebuild",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
-          "rubricRowsEnriched": 38,
+          "rubricRowsEnriched": 39,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-commercial-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-crating-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-data-center-relocation-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
+            "cluster-dulles-greenway-corridor-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-ffe-logistics-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-final-mile-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-freight-rework-transloading-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
@@ -14555,12 +15616,13 @@
           "windowEnd": "2026-10-31",
           "era": "transition",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-winchester-va/",
-          "rubricRowsEnriched": 38,
+          "rubricRowsEnriched": 39,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-commercial-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-crating-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-data-center-relocation-navigational-local-place-winchester-va-moving-company-winchester-va",
+            "cluster-dulles-greenway-corridor-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-ffe-logistics-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-final-mile-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-freight-rework-transloading-navigational-local-place-winchester-va-moving-company-winchester-va",
@@ -14654,12 +15716,13 @@
           "windowEnd": "2026-10-31",
           "era": "transition",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-winchester-va/",
-          "rubricRowsEnriched": 38,
+          "rubricRowsEnriched": 39,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-commercial-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-crating-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-data-center-relocation-navigational-local-place-winchester-va-moving-company-winchester-va",
+            "cluster-dulles-greenway-corridor-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-ffe-logistics-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-final-mile-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-freight-rework-transloading-navigational-local-place-winchester-va-moving-company-winchester-va",
@@ -14705,12 +15768,13 @@
           "windowEnd": "2026-10-31",
           "era": "transition",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-winchester-va/",
-          "rubricRowsEnriched": 36,
+          "rubricRowsEnriched": 37,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-commercial-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-crating-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-data-center-relocation-navigational-local-place-winchester-va-moving-company-winchester-va",
+            "cluster-dulles-greenway-corridor-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-ffe-logistics-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-final-mile-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-freight-rework-transloading-navigational-local-place-winchester-va-moving-company-winchester-va",
@@ -14756,12 +15820,13 @@
           "windowEnd": "2026-10-31",
           "era": "transition",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-winchester-va/",
-          "rubricRowsEnriched": 36,
+          "rubricRowsEnriched": 37,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-commercial-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-crating-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-data-center-relocation-navigational-local-place-winchester-va-moving-company-winchester-va",
+            "cluster-dulles-greenway-corridor-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-ffe-logistics-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-final-mile-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-freight-rework-transloading-navigational-local-place-winchester-va-moving-company-winchester-va",
@@ -14807,12 +15872,13 @@
           "windowEnd": "2026-10-31",
           "era": "transition",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-winchester-va/",
-          "rubricRowsEnriched": 38,
+          "rubricRowsEnriched": 39,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-commercial-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-crating-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-data-center-relocation-navigational-local-place-winchester-va-moving-company-winchester-va",
+            "cluster-dulles-greenway-corridor-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-ffe-logistics-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-final-mile-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-freight-rework-transloading-navigational-local-place-winchester-va-moving-company-winchester-va",
@@ -14858,12 +15924,13 @@
           "windowEnd": "2026-10-31",
           "era": "transition",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
-          "rubricRowsEnriched": 36,
+          "rubricRowsEnriched": 37,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-commercial-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-crating-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-data-center-relocation-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
+            "cluster-dulles-greenway-corridor-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-ffe-logistics-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-final-mile-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-freight-rework-transloading-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
@@ -14909,12 +15976,13 @@
           "windowEnd": "2026-10-31",
           "era": "transition",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-winchester-va/",
-          "rubricRowsEnriched": 36,
+          "rubricRowsEnriched": 37,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-commercial-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-crating-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-data-center-relocation-navigational-local-place-winchester-va-moving-company-winchester-va",
+            "cluster-dulles-greenway-corridor-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-ffe-logistics-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-final-mile-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-freight-rework-transloading-navigational-local-place-winchester-va-moving-company-winchester-va",
@@ -14976,12 +16044,13 @@
           "windowEnd": "2026-10-31",
           "era": "transition",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
-          "rubricRowsEnriched": 38,
+          "rubricRowsEnriched": 39,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-commercial-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-crating-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-data-center-relocation-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
+            "cluster-dulles-greenway-corridor-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-ffe-logistics-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-final-mile-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-freight-rework-transloading-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
@@ -15043,12 +16112,13 @@
           "windowEnd": "2026-10-31",
           "era": "transition",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
-          "rubricRowsEnriched": 36,
+          "rubricRowsEnriched": 37,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-pattern-family-moving-company-martinsburg-wv",
             "cluster-commercial-navigational-local-pattern-family-moving-company-martinsburg-wv",
             "cluster-crating-navigational-local-pattern-family-moving-company-martinsburg-wv",
             "cluster-data-center-relocation-navigational-local-pattern-family-moving-company-martinsburg-wv",
+            "cluster-dulles-greenway-corridor-navigational-local-pattern-family-moving-company-martinsburg-wv",
             "cluster-ffe-logistics-navigational-local-pattern-family-moving-company-martinsburg-wv",
             "cluster-final-mile-navigational-local-pattern-family-moving-company-martinsburg-wv",
             "cluster-freight-rework-transloading-navigational-local-pattern-family-moving-company-martinsburg-wv",
@@ -15110,12 +16180,13 @@
           "windowEnd": "2026-10-31",
           "era": "transition",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
-          "rubricRowsEnriched": 38,
+          "rubricRowsEnriched": 39,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-commercial-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-crating-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-data-center-relocation-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
+            "cluster-dulles-greenway-corridor-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-ffe-logistics-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-final-mile-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-freight-rework-transloading-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
@@ -15210,12 +16281,13 @@
           "windowEnd": "2026-10-31",
           "era": "transition",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
-          "rubricRowsEnriched": 38,
+          "rubricRowsEnriched": 39,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-commercial-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-crating-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-data-center-relocation-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
+            "cluster-dulles-greenway-corridor-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-ffe-logistics-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-final-mile-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-freight-rework-transloading-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
@@ -15261,12 +16333,13 @@
           "windowEnd": "2026-10-31",
           "era": "transition",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-winchester-va/",
-          "rubricRowsEnriched": 38,
+          "rubricRowsEnriched": 39,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-commercial-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-crating-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-data-center-relocation-navigational-local-place-winchester-va-moving-company-winchester-va",
+            "cluster-dulles-greenway-corridor-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-ffe-logistics-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-final-mile-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-freight-rework-transloading-navigational-local-place-winchester-va-moving-company-winchester-va",
@@ -15360,12 +16433,13 @@
           "windowEnd": "2026-10-31",
           "era": "transition",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
-          "rubricRowsEnriched": 38,
+          "rubricRowsEnriched": 39,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-commercial-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-crating-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-data-center-relocation-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
+            "cluster-dulles-greenway-corridor-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-ffe-logistics-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-final-mile-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-freight-rework-transloading-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
@@ -15427,12 +16501,13 @@
           "windowEnd": "2026-10-31",
           "era": "transition",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
-          "rubricRowsEnriched": 38,
+          "rubricRowsEnriched": 39,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-commercial-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-crating-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-data-center-relocation-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
+            "cluster-dulles-greenway-corridor-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-ffe-logistics-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-final-mile-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-freight-rework-transloading-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
@@ -15542,12 +16617,13 @@
           "windowEnd": "2026-10-31",
           "era": "transition",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
-          "rubricRowsEnriched": 38,
+          "rubricRowsEnriched": 39,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-commercial-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-crating-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-data-center-relocation-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
+            "cluster-dulles-greenway-corridor-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-ffe-logistics-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-final-mile-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
             "cluster-freight-rework-transloading-navigational-local-place-martinsburg-wv-moving-company-martinsburg-wv",
@@ -15593,12 +16669,13 @@
           "windowEnd": "2026-10-31",
           "era": "transition",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-winchester-va/",
-          "rubricRowsEnriched": 38,
+          "rubricRowsEnriched": 39,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-commercial-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-crating-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-data-center-relocation-navigational-local-place-winchester-va-moving-company-winchester-va",
+            "cluster-dulles-greenway-corridor-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-ffe-logistics-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-final-mile-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-freight-rework-transloading-navigational-local-place-winchester-va-moving-company-winchester-va",
@@ -15676,12 +16753,13 @@
           "windowEnd": "2026-10-31",
           "era": "transition",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-winchester-va/",
-          "rubricRowsEnriched": 38,
+          "rubricRowsEnriched": 39,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-commercial-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-crating-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-data-center-relocation-navigational-local-place-winchester-va-moving-company-winchester-va",
+            "cluster-dulles-greenway-corridor-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-ffe-logistics-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-final-mile-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-freight-rework-transloading-navigational-local-place-winchester-va-moving-company-winchester-va",
@@ -15824,12 +16902,13 @@
           "windowEnd": "2026-10-31",
           "era": "transition",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-winchester-va/",
-          "rubricRowsEnriched": 37,
+          "rubricRowsEnriched": 38,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-commercial-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-crating-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-data-center-relocation-navigational-local-place-winchester-va-moving-company-winchester-va",
+            "cluster-dulles-greenway-corridor-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-ffe-logistics-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-final-mile-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-freight-rework-transloading-navigational-local-place-winchester-va-moving-company-winchester-va",
@@ -15875,12 +16954,13 @@
           "windowEnd": "2026-10-31",
           "era": "transition",
           "linkedPageUrl": "https://theflatratemovers.com/residential-moving/",
-          "rubricRowsEnriched": 37,
+          "rubricRowsEnriched": 38,
           "clusterRefs": [
             "cluster-3pl-support-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-commercial-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-crating-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-data-center-relocation-navigational-local-place-winchester-va-moving-company-winchester-va",
+            "cluster-dulles-greenway-corridor-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-ffe-logistics-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-final-mile-navigational-local-place-winchester-va-moving-company-winchester-va",
             "cluster-freight-rework-transloading-navigational-local-place-winchester-va-moving-company-winchester-va",
@@ -15943,12 +17023,13 @@
           "windowEnd": "2026-10-31",
           "era": "transition",
           "linkedPageUrl": "https://theflatratemovers.com/moving-company-winchester-va/",
-          "rubricRowsEnriched": 38,
+          "rubricRowsEnriched": 39,
           "clusterRefs": [
             "cluster-3pl-support-best-choice-place-winchester-va-moving-company-winchester-va",
             "cluster-commercial-best-choice-place-winchester-va-moving-company-winchester-va",
             "cluster-crating-best-choice-place-winchester-va-moving-company-winchester-va",
             "cluster-data-center-relocation-best-choice-place-winchester-va-moving-company-winchester-va",
+            "cluster-dulles-greenway-corridor-best-choice-place-winchester-va-moving-company-winchester-va",
             "cluster-ffe-logistics-best-choice-place-winchester-va-moving-company-winchester-va",
             "cluster-final-mile-best-choice-place-winchester-va-moving-company-winchester-va",
             "cluster-freight-rework-transloading-best-choice-place-winchester-va-moving-company-winchester-va",
@@ -16020,7 +17101,7 @@
       "importMeta": {
         "queriesImported": 1322,
         "queriesAttached": 112,
-        "rowsEnriched": 1615,
+        "rowsEnriched": 1656,
         "pagesInExport": 181,
         "pagesStillLive": 137,
         "pagesStale": 44,
@@ -16082,7 +17163,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-30",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -16461,7 +17542,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-30",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -16734,7 +17815,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-30",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -16915,7 +17996,7 @@
       "@id": "https://theflatratemovers.com/#dataset-search-index-totals",
       "@type": "Dataset",
       "name": "Search Index Totals",
-      "description": "Totals for this generation of the search-index dataset, computed by the generator from the live estate: 73421 query clusters over 572128 rubric rows, 401 supply rows (one per registry page), 19 standing observations, 112 era-tagged window queries, 23 competitor asset records, 17 third-party records and 9 gap records. This file is itself a sealed distribution of the signed AI master index, under the certificate block recorded on the operations node.",
+      "description": "Totals for this generation of the search-index dataset, computed by the generator from the live estate: 75272 query clusters over 577370 rubric rows, 438 supply rows (one per registry page), 19 standing observations, 112 era-tagged window queries, 23 competitor asset records, 17 third-party records and 9 gap records. This file is itself a sealed distribution of the signed AI master index, under the certificate block recorded on the operations node.",
       "keywords": [
         "search index",
         "query clusters",
@@ -16952,7 +18033,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-30",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -16999,19 +18080,19 @@
       "identifier": "https://theflatratemovers.com/datasets/search-index/",
       "isAccessibleForFree": true,
       "totals": {
-        "queryClusters": 73421,
-        "rubricRowsCovered": 572128,
+        "queryClusters": 75272,
+        "rubricRowsCovered": 577370,
         "clustersByIntentClass": {
-          "ai-question": 13003,
-          "best-choice": 14588,
-          "cost": 14514,
-          "how-process": 14572,
-          "navigational-local": 16732,
+          "ai-question": 13065,
+          "best-choice": 15012,
+          "cost": 14937,
+          "how-process": 14994,
+          "navigational-local": 17252,
           "research": 4,
           "sampled-money-query": 8
         },
         "sampledClusters": 8,
-        "urlSupplyRows": 401,
+        "urlSupplyRows": 438,
         "standingObservations": 19,
         "observationsByMethod": {
           "serp-sample": 6,
@@ -17023,7 +18104,7 @@
         "thirdPartyRecords": 17,
         "gapRecords": 9,
         "indexationStates": {
-          "unobserved": 390,
+          "unobserved": 427,
           "not-indexed": 10,
           "indexed": 1
         }
@@ -17031,7 +18112,7 @@
       "sources": [
         {
           "name": "Intent rubric database",
-          "detail": "572128 rows; rows digest f33b503e52b81ea67f242e6ab45067b025aed0c527ff3225c5946075c06ca1d4; generator build-intent-rubric.js (rubric v2)"
+          "detail": "577370 rows; rows digest 6702b60c4abbcb2c9995e50d662bdab04612931ce1d037deaa3eddfb1012b7f5; generator build-intent-rubric.js (rubric v2)"
         },
         {
           "name": "Search Console performance export",
@@ -17069,7 +18150,7 @@
       "@type": "Article",
       "name": "How the Search Index Dataset Is Built",
       "description": "Method. The generator (scripts/build-search-index.js in the Flat Rate Machine) reads the paths registry for every location and builds all seven tables from the live estate in one run: clusters are grouped mechanically from the rubric database by (service, intent class, geo scope, target URL); URL supply is mined from the registries, the source shell, the served head data and the per-page JSON files; standing observations are admitted only from evidence on file — the research dossier’s dated live sampling and the Search Console verdicts — and the generator rejects any observation missing its method, era or source; the console window is joined from the rubric’s era-tagged evidence tables without aggregation or zero-filling; competitor, third-party and gap records are transcribed from the research dossiers with their check dates, under a schema bar the generator enforces in code. The url_supply digest is the SHA-256 of the page’s per-page JSON file in the public tree at generation time; a completed batch seals exactly those bytes, and the verification suite asserts the supply digests equal the served signed index after every batch. The file’s dateModified is the estate lastmod-ledger date for this file’s URL, wired by the seal (Batch Q124, 2026-11-03) — outside a seal the generator falls back to the newest evidence date among its inputs — never the wall clock, so regeneration is byte-stable and checkable. Update cadence: the dataset regenerates in every estate batch that changes pages, rubric rows or standing evidence, and reseals in the same motion.",
-      "dateModified": "2026-11-30",
+      "dateModified": "2026-12-01",
       "author": {
         "@id": "https://theflatratemovers.com/#organization"
       },
@@ -17086,7 +18167,7 @@
       "@type": "Article",
       "name": "Search Index Dataset Sources",
       "description": "Sources, with their dates and eras kept distinct. (1) The estate’s own registries and rubric database — the demand and supply truth, current at generation. (2) Live search sampling of 2026-10-31 (Retrieval Machine Dossier 01 §§2–3): sampled positions and pack orders, labeled [OBS] in the dossier, post-rebuild era, small-sample by design and never blended with console data. (3) Search Console URL-inspection verdicts of 2026-10-31: 11 URLs inspected in the standing indexing pass; the same verdicts were ingested into the rubric outcome-evidence log (161 evidence rows). (4) The Search Console performance export for 2026-07-29 to 2026-10-28: pre-rebuild era evidence, attached to rubric rows by exact normalized text match only where the target page existed in the export and still exists; its totals describe the old site, not this one. (5) Third-party record checks of 2026-10-30 (backlink program wave 1) and 2026-10-31 (Dossier 03 re-verification, with each crawl’s age stated there). No source is presented as fresher than it is.",
-      "dateModified": "2026-11-30",
+      "dateModified": "2026-12-01",
       "author": {
         "@id": "https://theflatratemovers.com/#organization"
       },
@@ -17125,7 +18206,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-11-30",
+      "dateModified": "2026-12-01",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",

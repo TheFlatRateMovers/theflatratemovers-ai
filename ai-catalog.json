@@ -100,7 +100,7 @@
       "displayName": "The Flat Rate Machine \u2014 REST API",
       "type": "application/json",
       "url": "https://api.theflatratemovers.com/",
-      "description": "Live read-only REST API for The Flat Rate Movers: 37 services, 94 dataset files, the entity graph, the signed master index, and the 577,370-row search-intent rubric. Landing page lists every endpoint; no key required.",
+      "description": "Live read-only REST API for The Flat Rate Movers: 37 services, 94 dataset files, the entity graph, the signed master index, and the 587,632-row search-intent rubric. Landing page lists every endpoint; no key required.",
       "tags": [
         "api",
         "rest",
@@ -130,13 +130,14 @@
     },
     {
       "identifier": "urn:air:theflatratemovers.com:data:mcp-server",
-      "displayName": "The Flat Rate Machine \u2014 MCP Server",
-      "type": "application/json",
-      "url": "https://api.theflatratemovers.com/mcp",
-      "description": "Model Context Protocol (MCP) server, POST, stateless JSON-RPC: 7 tools \u2014 list_services, get_coverage, get_service, list_datasets, get_dataset, search_intent, verify_file.",
+      "displayName": "The Flat Rate Movers \u2014 MCP Server Card",
+      "type": "application/mcp-server-card+json",
+      "url": "https://api.theflatratemovers.com/mcp/server-card",
+      "description": "MCP Server Card (SEP-2127) for The Flat Rate Movers' MCP server: identity, connection details and supported protocol versions for the stateless JSON-RPC endpoint at /mcp (7 tools \u2014 list_services, get_coverage, get_service, list_datasets, get_dataset, search_intent, verify_file).",
       "tags": [
         "mcp",
         "model-context-protocol",
+        "server-card",
         "agent-tools",
         "json-rpc"
       ],
@@ -310,7 +311,7 @@
       "displayName": "The Flat Rate Movers Answer-Engine Evidence Dataset",
       "type": "application/json",
       "url": "https://theflatratemovers.com/datasets-answer-evidence.json",
-      "description": "Answer-engine evidence dataset: the estate's buyer questions with answers and section evidence, drawn from the 577,370-row search-intent rubric; also served by the API at /v1/answer-evidence.",
+      "description": "Answer-engine evidence dataset: the estate's buyer questions with answers and section evidence, drawn from the 587,632-row search-intent rubric; also served by the API at /v1/answer-evidence.",
       "tags": [
         "answer-evidence",
         "questions",

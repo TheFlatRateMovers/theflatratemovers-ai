@@ -7,7 +7,7 @@
    "name": "Dataset Catalog Registry — Operations",
    "description": "The operations record for the dataset catalog registry of The Flat Rate Movers: what the registry is, the seats it joins, and the gates that verify it. The registry is the dataset-catalog element (Element 4) of the Retrieval Machine, built from Dossier 04 §5: one joined, computed view of every dataset file the company publishes and every catalog that carries it — the company website, the estate API, the GitHub AI repository, two Hugging Face dataset repositories, the Zenodo DOI deposit, and Google Dataset Search — plus the channels deliberately not used, recorded with their reasons. Presence and version-sync states are computed from primary reads at every generation and sealed in the signed master index; nothing in the file is asserted without a dated observation behind it.",
    "inLanguage": "en-US",
-   "dateModified": "2026-12-04",
+   "dateModified": "2026-12-05",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {
@@ -114,7 +114,7 @@
    "name": "Dataset Catalog Registry — Scope Rules",
    "description": "The scope rules of the catalog registry: the join is datasets x seats with exactly one row per dataset per applicable seat; the presence vocabulary (present-verified, absent-observed, present-stale, not-submitted, not-applicable, and unverified-on-read-failure); the sync-computation rule (digests compared, never asserted; an unreadable seat computes stale-unknown); the evidence rule (every present-verified row carries a dated observation with a method); the metadata-completeness encoding in the verify.js DC vocabulary; the DOI discipline (DOIs as data fields only, never as node identifiers); and self-inclusion (the registry joins its own seats with computed states).",
    "inLanguage": "en-US",
-   "dateModified": "2026-12-04",
+   "dateModified": "2026-12-05",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {
@@ -253,7 +253,7 @@
    "name": "Dataset Catalog Registry — The Catalogs",
    "description": "The nine catalog rows: seven channels that carry or can carry the estate’s datasets (the company website, the estate API, the GitHub AI repository, the Hugging Face estate repository, the Hugging Face intent repository, the Zenodo DOI deposit, and Google Dataset Search) and two channels recorded as not pursued by design with their re-entry conditions (Kaggle, data.gov). Each row states the channel kind, its URL, exactly what it distributes, its status and the date it was last observed — including the honest states: the Zenodo deposit is a stale snapshot by design, and the Hugging Face seats’ current read state is recorded as it stands.",
    "inLanguage": "en-US",
-   "dateModified": "2026-12-04",
+   "dateModified": "2026-12-05",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {
@@ -379,7 +379,7 @@
      "name": "GitHub — theflatratemovers-ai (data/)",
      "kind": "public repository mirror",
      "url": "https://github.com/TheFlatRateMovers/theflatratemovers-ai/tree/main/data",
-     "distributionScope": "Every dataset file is mirrored under data/ in the public AI repository at each batch close (push-mirrors glob rule). At this generation the mirror tree (origin/main @ 54c238e) carries 94 of 94 files, 19 blob-current.",
+     "distributionScope": "Every dataset file is mirrored under data/ in the public AI repository at each batch close (push-mirrors glob rule). At this generation the mirror tree (origin/main @ 0c20c77) carries 94 of 94 files, 20 blob-current.",
      "status": "live-current",
      "lastObserved": "2026-12-05"
     },
@@ -464,7 +464,7 @@
    "name": "Dataset Catalog Registry — The Join: Datasets x Catalog Seats",
    "description": "The join itself: 658 rows at this generation — 94 dataset files x 7 seats. Every row names its dataset file and catalog, the presence state with its dated evidence (method, observed date, source), the computed version-sync state, and — on the website and dataset-search seats — the file’s metadata completeness in the DC vocabulary. Read it as the answer to one question per row: is this dataset in this catalog, and is the copy there the current generation?",
    "inLanguage": "en-US",
-   "dateModified": "2026-12-04",
+   "dateModified": "2026-12-05",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {
@@ -599,7 +599,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -607,7 +607,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -705,7 +705,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -713,7 +713,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -811,7 +811,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -819,7 +819,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -917,7 +917,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -925,7 +925,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -1023,7 +1023,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -1031,7 +1031,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -1129,7 +1129,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -1137,7 +1137,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -1235,7 +1235,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -1243,7 +1243,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -1341,7 +1341,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -1349,7 +1349,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -1447,7 +1447,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -1455,7 +1455,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -1553,7 +1553,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -1561,7 +1561,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -1659,7 +1659,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -1667,7 +1667,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -1773,7 +1773,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -1879,7 +1879,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -1977,7 +1977,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -1985,7 +1985,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -2083,7 +2083,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -2091,7 +2091,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -2197,7 +2197,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e) lists data/datasets-catalog-registry.json; the mirror holds the previous sealed generation of this file — the registry trails itself by one generation on mirror seats by construction (see the method node); the post-close blob equality is recorded in the batch record.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77) lists data/datasets-catalog-registry.json; the mirror holds the previous sealed generation of this file — the registry trails itself by one generation on mirror seats by construction (see the method node); the post-close blob equality is recorded in the batch record.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -2295,7 +2295,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -2303,7 +2303,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -2401,7 +2401,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -2409,7 +2409,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -2515,7 +2515,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -2613,7 +2613,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -2621,7 +2621,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -2727,7 +2727,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -2825,7 +2825,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -2833,7 +2833,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -2939,7 +2939,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -3037,7 +3037,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -3045,7 +3045,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -3143,7 +3143,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -3151,7 +3151,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -3249,7 +3249,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -3257,7 +3257,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -3355,7 +3355,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -3363,7 +3363,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -3461,7 +3461,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -3469,7 +3469,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -3567,7 +3567,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -3575,7 +3575,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -3673,7 +3673,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -3681,7 +3681,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -3779,7 +3779,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -3787,7 +3787,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -3885,7 +3885,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -3893,7 +3893,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -3991,7 +3991,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -3999,7 +3999,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -4097,7 +4097,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -4105,7 +4105,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -4203,7 +4203,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -4211,7 +4211,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -4309,7 +4309,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -4317,7 +4317,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -4415,7 +4415,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -4423,7 +4423,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -4521,7 +4521,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -4529,7 +4529,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -4627,7 +4627,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -4635,7 +4635,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -4733,7 +4733,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -4741,7 +4741,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -4839,7 +4839,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -4847,7 +4847,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -4945,7 +4945,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -4953,7 +4953,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -5051,7 +5051,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -5059,7 +5059,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -5165,7 +5165,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -5263,7 +5263,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -5271,7 +5271,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -5377,7 +5377,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -5475,7 +5475,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -5483,7 +5483,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -5581,7 +5581,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -5589,7 +5589,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -5687,7 +5687,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -5695,7 +5695,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -5793,7 +5793,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -5801,7 +5801,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -5899,7 +5899,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -5907,7 +5907,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -6005,7 +6005,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -6013,7 +6013,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -6111,7 +6111,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -6119,7 +6119,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -6217,7 +6217,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -6225,7 +6225,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -6331,7 +6331,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -6429,7 +6429,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -6437,7 +6437,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -6535,7 +6535,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -6543,7 +6543,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -6618,7 +6618,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -6641,7 +6641,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -6649,11 +6649,11 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05"
     },
     {
@@ -6755,7 +6755,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -6853,7 +6853,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -6861,7 +6861,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -6967,7 +6967,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -7073,7 +7073,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -7179,7 +7179,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -7285,7 +7285,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -7391,7 +7391,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -7489,7 +7489,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -7497,7 +7497,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -7603,7 +7603,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -7701,7 +7701,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -7709,7 +7709,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -7815,7 +7815,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -7913,7 +7913,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -7921,7 +7921,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -8019,7 +8019,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -8027,7 +8027,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -8125,7 +8125,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -8133,7 +8133,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -8231,7 +8231,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -8239,7 +8239,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -8337,7 +8337,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -8345,7 +8345,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -8443,7 +8443,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -8451,7 +8451,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -8549,7 +8549,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -8557,7 +8557,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -8655,7 +8655,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -8663,7 +8663,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -8761,7 +8761,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -8769,7 +8769,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -8867,7 +8867,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -8875,7 +8875,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -8973,7 +8973,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -8981,7 +8981,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -9079,7 +9079,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -9087,7 +9087,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -9185,7 +9185,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -9193,7 +9193,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -9299,7 +9299,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -9397,7 +9397,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -9405,7 +9405,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -9503,7 +9503,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -9511,7 +9511,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -9609,7 +9609,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -9617,7 +9617,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -9724,7 +9724,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -9823,7 +9823,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -9831,7 +9831,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -9937,7 +9937,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -10035,7 +10035,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -10043,7 +10043,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -10141,7 +10141,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -10149,7 +10149,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -10247,7 +10247,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -10255,7 +10255,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -10353,7 +10353,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -10361,7 +10361,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -10459,7 +10459,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -10467,7 +10467,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 54c238e, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -10541,7 +10541,7 @@
    "name": "Dataset Catalog Registry — Channel Observations",
    "description": "The observation log behind the join: dated, method-carrying observations of the catalogs — live reads of the website files against the signed index, the API dataset list and bundle manifest, the GitHub mirror tree, the Hugging Face repositories, the Zenodo deposit contents, and the Dataset Search surface audits. The log is append-only in the registry’s observation store (data/catalog-observations.json); each generation of this file republishes the standing rows plus its own run’s seat summaries, including read failures exactly as they occurred.",
    "inLanguage": "en-US",
-   "dateModified": "2026-12-04",
+   "dateModified": "2026-12-05",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {
@@ -17196,6 +17196,12 @@
     },
     {
      "date": "2026-12-05",
+     "catalog_id": "api",
+     "kind": "sync-check",
+     "result": "Generating run 2026-12-05: live /v1/datasets lists 94 of 94 dataset files; 19 digest-current per the refresh-bundle manifest record, 75 stale, 0 absent (published after the last bundle refresh; the batch-close refresh is the remedy)."
+    },
+    {
+     "date": "2026-12-05",
      "catalog_id": "dataset-search",
      "kind": "diagnostic-test",
      "result": "T2 re-validated from primary sources on 2026-12-05 (the 2026-11-01 diagnostic’s primary record file could not be located — only its outcome statement survives in the 2026-11-01 daily log — so the test was RE-RUN, per the prep’s remedy): required Dataset properties per Google’s own dataset documentation (name; description 50–5,000 chars; DataDownload contentUrl) PASS on all three representative landings’ primary Dataset nodes (datasets hub, intent-coverage, gun-safe), and no required-property form difference exists against the Zenodo record page’s embedded Dataset node. Recommended-property deltas only (datePublished, version on landing-primary nodes). T2 ELIMINATED, firm. Full record: batch-catalog-registry-2026-11-03/work/T2-VALIDATION-2026-11-03.md."
@@ -17205,6 +17211,12 @@
      "catalog_id": "github-ai",
      "kind": "sync-check",
      "result": "Generating run 2026-12-05: mirror clone origin/main @ 54c238e (fetch failed (last fetched tree used)) carries 94 of 94 dataset files under data/; 19 blob-current, 75 stale, 0 absent."
+    },
+    {
+     "date": "2026-12-05",
+     "catalog_id": "github-ai",
+     "kind": "sync-check",
+     "result": "Generating run 2026-12-05: mirror clone origin/main @ 0c20c77 (fetch failed (last fetched tree used)) carries 94 of 94 dataset files under data/; 20 blob-current, 74 stale, 0 absent."
     },
     {
      "date": "2026-12-05",
@@ -17220,6 +17232,12 @@
     },
     {
      "date": "2026-12-05",
+     "catalog_id": "website",
+     "kind": "sync-check",
+     "result": "Generating run 2026-12-05: 21 of 94 dataset files byte-identical to the signed master index (SHA-256); the registry file’s own digest joins the index in this batch’s seal."
+    },
+    {
+     "date": "2026-12-05",
      "catalog_id": "zenodo",
      "kind": "sync-check",
      "result": "Generating run 2026-12-05: dataset-line deposit (record 23879049) holds 38 of 94 dataset files; 0 digest-current, 38 stale, 56 absent. Record stats at read: 181 views, 44 downloads."
@@ -17232,7 +17250,7 @@
    "name": "Dataset Catalog Registry — Dataset Search Diagnostic (T-Series)",
    "description": "The ordered diagnostic for the estate’s one absent surface, Google Dataset Search, run under gate CR-5 (a stage is worked only when every earlier stage has a row): T1 (indexing lag on a young rebuilt estate) is open and under cadence observation; T2 (schema nuance) is eliminated, firm — re-validated from primary sources at this registry’s execution after its original record could not be located (gap CR-G1). T3 and T4 carry no rows yet and are not run out of order.",
    "inLanguage": "en-US",
-   "dateModified": "2026-12-04",
+   "dateModified": "2026-12-05",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {
@@ -17359,7 +17377,7 @@
    "name": "Dataset Catalog Registry — Gaps and Designed Solutions",
    "description": "The catalog element’s named gaps, each with its evidence, its impact and its designed solution: C1 the un-isolated Dataset Search absence; C2 mirror staleness on the snapshot and repository seats, with the next-release re-sync as its remedy (never hand-edited sync states); C3 the missing joined view, resolved by this file; C4 Croissant depth beyond the intent dataset; C5 the observation cadence, whose scheduling home is the archive program’s E6-B3 batch; C6 the Kaggle non-pursuit, closed by design; CR-G1 the diagnostic’s unlocatable primary record, resolved at execution by re-running the validation; and CR-G2 the structural unobservability of per-dataset Dataset Search presence.",
    "inLanguage": "en-US",
-   "dateModified": "2026-12-04",
+   "dateModified": "2026-12-05",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {
@@ -17534,7 +17552,7 @@
    "name": "Dataset Catalog Registry — Totals",
    "description": "The registry’s computed totals for this generation: dataset files joined, catalog rows, join rows, the presence and sync counts across all seats and per seat, the metadata-completeness pass counts, and the estate baseline the generation read (signed distributions, dataset files in the index, registered pages) — every figure derived from the join rows and the signed index in the same run, never carried forward from an earlier generation.",
    "inLanguage": "en-US",
-   "dateModified": "2026-12-04",
+   "dateModified": "2026-12-05",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {
@@ -17650,8 +17668,8 @@
      "unverified (read failed)": 95
     },
     "sync": {
-     "current": 132,
-     "stale": 188,
+     "current": 60,
+     "stale": 260,
      "stale-unknown": 95,
      "not-measured (no digest on this seat)": 243
     },
@@ -17661,8 +17679,8 @@
       "absent": 0,
       "na": 0,
       "unverified": 0,
-      "current": 20,
-      "stale": 74,
+      "current": 21,
+      "stale": 73,
       "unknown": 0
      },
      "api": {
@@ -17670,8 +17688,8 @@
       "absent": 0,
       "na": 0,
       "unverified": 0,
-      "current": 93,
-      "stale": 1,
+      "current": 19,
+      "stale": 75,
       "unknown": 0
      },
      "github-ai": {
@@ -17679,8 +17697,8 @@
       "absent": 0,
       "na": 0,
       "unverified": 0,
-      "current": 19,
-      "stale": 75,
+      "current": 20,
+      "stale": 74,
       "unknown": 0
      },
      "huggingface-estate": {
@@ -17740,7 +17758,7 @@
     },
     "baselineAtGeneration": {
      "signedDistributions": 1925,
-     "signedIndexSha256Prefix": "493e9c65",
+     "signedIndexSha256Prefix": "f00e97bb",
      "datasetFilesInIndex": 94,
      "note": "The estate baseline as read by this generation (2026-12-05), before this batch’s own seal adds the registry’s distributions."
     },
@@ -17762,7 +17780,7 @@
    "name": "Dataset Catalog Registry — Method",
    "description": "How this registry is generated and how to read it: the generator (scripts/build-catalog-registry.js, a Flat Rate Machine tool) derives the dataset set from the signed master index, reads every seat from its primary source, computes presence and sync, merges the append-only observation store, and writes this file; verify.js gates CR-1..CR-5 check the join’s completeness, its evidence, its digest backing, its DOI discipline and its diagnostic order at every seal.",
    "inLanguage": "en-US",
-   "dateModified": "2026-12-04",
+   "dateModified": "2026-12-05",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {
@@ -17865,7 +17883,7 @@
    "name": "Dataset Catalog Registry — Sources",
    "description": "The sources this registry stands on: the prep batch’s specification and seed-evidence record (2026-11-02), Dossier 04 §5, the signed master index, the live channel reads of the generation date, the Hugging Face re-sync record and the Zenodo deposit record (both 2026-11-02), the channels build-out record (2026-11-01), and the T2 re-validation record written at this registry’s execution (2026-11-03) after the 2026-11-01 diagnostic’s primary record could not be located.",
    "inLanguage": "en-US",
-   "dateModified": "2026-12-04",
+   "dateModified": "2026-12-05",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {
@@ -17974,7 +17992,7 @@
      "date": "2026-12-05"
     },
     {
-     "name": "Live channel reads at generation: estate API /v1/datasets + bundle-manifest.json; GitHub mirror clone tree (origin/main @ 54c238e); Zenodo record 23879049 + deposit zip",
+     "name": "Live channel reads at generation: estate API /v1/datasets + bundle-manifest.json; GitHub mirror clone tree (origin/main @ 0c20c77); Zenodo record 23879049 + deposit zip",
      "date": "2026-12-05"
     },
     {
@@ -18001,7 +18019,7 @@
    "name": "Dataset Catalog Registry — Boundaries",
    "description": "The registry’s boundaries, stated as plainly as its claims: presence is observed or it is not claimed; the registry creates no account and submits nothing anywhere (owner-step channels stand not-pursued with their re-entry conditions); no third-party listing, indexing or citation is claimed beyond a dated observation in this file; mirror seats are copies whose canonical provenance is the signed master index; and internal research material is never described here — the registry covers published dataset files and public catalogs only.",
    "inLanguage": "en-US",
-   "dateModified": "2026-12-04",
+   "dateModified": "2026-12-05",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {

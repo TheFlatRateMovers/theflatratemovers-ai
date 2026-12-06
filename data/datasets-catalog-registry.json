@@ -379,7 +379,7 @@
      "name": "GitHub — theflatratemovers-ai (data/)",
      "kind": "public repository mirror",
      "url": "https://github.com/TheFlatRateMovers/theflatratemovers-ai/tree/main/data",
-     "distributionScope": "Every dataset file is mirrored under data/ in the public AI repository at each batch close (push-mirrors glob rule). At this generation the mirror tree (origin/main @ 0c20c77) carries 94 of 94 files, 20 blob-current.",
+     "distributionScope": "Every dataset file is mirrored under data/ in the public AI repository at each batch close (push-mirrors glob rule). At this generation the mirror tree (origin/main @ 76783cb) carries 94 of 94 files, 33 blob-current.",
      "status": "live-current",
      "lastObserved": "2026-12-05"
     },
@@ -421,7 +421,7 @@
      "name": "Zenodo — dataset line (record 23879049)",
      "kind": "DOI deposit (versioned snapshot)",
      "url": "https://zenodo.org/records/23879049",
-     "distributionScope": "The dataset deposit is a versioned snapshot zip (the-flat-rate-movers-datasets-2026-11-02.zip), not a live mirror: at this generation’s read it holds 38 of 94 dataset files, 0 digest-current. A new-version deposit at the next release is the recorded remedy (gap C2). The record’s concept DOI is the citable dataset DOI; it is carried here as data fields only and never as an identifier of any node in this file (gate CR-4).",
+     "distributionScope": "The dataset deposit is a versioned snapshot zip (the-flat-rate-movers-datasets-2026-11-02.zip), not a live mirror: at this generation’s read it holds 0 of 94 dataset files, 0 digest-current. A new-version deposit at the next release is the recorded remedy (gap C2). The record’s concept DOI is the citable dataset DOI; it is carried here as data fields only and never as an identifier of any node in this file (gate CR-4).",
      "recordVersionDoi": "10.5281/zenodo.23879049",
      "recordConceptDoi": "10.5281/zenodo.23879048",
      "status": "live-stale (snapshot of 2026-11-02)",
@@ -576,7 +576,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -607,11 +607,11 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05"
     },
     {
@@ -641,13 +641,13 @@
     {
      "dataset_id": "datasets-answer-evidence-questions-10.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -682,7 +682,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -713,11 +713,11 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05"
     },
     {
@@ -747,13 +747,13 @@
     {
      "dataset_id": "datasets-answer-evidence-questions-2.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -788,7 +788,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -819,11 +819,11 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05"
     },
     {
@@ -853,13 +853,13 @@
     {
      "dataset_id": "datasets-answer-evidence-questions-3.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -894,7 +894,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -925,11 +925,11 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05"
     },
     {
@@ -959,13 +959,13 @@
     {
      "dataset_id": "datasets-answer-evidence-questions-4.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -1000,7 +1000,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -1031,11 +1031,11 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05"
     },
     {
@@ -1065,13 +1065,13 @@
     {
      "dataset_id": "datasets-answer-evidence-questions-5.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -1106,7 +1106,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -1137,11 +1137,11 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05"
     },
     {
@@ -1171,13 +1171,13 @@
     {
      "dataset_id": "datasets-answer-evidence-questions-6.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -1212,7 +1212,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -1243,11 +1243,11 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05"
     },
     {
@@ -1277,13 +1277,13 @@
     {
      "dataset_id": "datasets-answer-evidence-questions-7.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -1318,7 +1318,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -1349,11 +1349,11 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05"
     },
     {
@@ -1383,13 +1383,13 @@
     {
      "dataset_id": "datasets-answer-evidence-questions-8.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -1424,7 +1424,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -1455,11 +1455,11 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05"
     },
     {
@@ -1489,13 +1489,13 @@
     {
      "dataset_id": "datasets-answer-evidence-questions-9.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -1530,7 +1530,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -1561,11 +1561,11 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05"
     },
     {
@@ -1595,13 +1595,13 @@
     {
      "dataset_id": "datasets-answer-evidence-questions.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -1667,7 +1667,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -1701,13 +1701,13 @@
     {
      "dataset_id": "datasets-answer-evidence.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -1773,7 +1773,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -1807,13 +1807,13 @@
     {
      "dataset_id": "datasets-archive-registry.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -1879,7 +1879,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -1913,13 +1913,13 @@
     {
      "dataset_id": "datasets-b2b-specialty-rubric.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -1954,7 +1954,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -1985,7 +1985,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -2019,13 +2019,13 @@
     {
      "dataset_id": "datasets-berkeley-springs-wv.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -2060,7 +2060,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -2091,7 +2091,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -2125,13 +2125,13 @@
     {
      "dataset_id": "datasets-berryville-va.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -2197,7 +2197,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77) lists data/datasets-catalog-registry.json; the mirror holds the previous sealed generation of this file — the registry trails itself by one generation on mirror seats by construction (see the method node); the post-close blob equality is recorded in the batch record.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb) lists data/datasets-catalog-registry.json; the mirror holds the previous sealed generation of this file — the registry trails itself by one generation on mirror seats by construction (see the method node); the post-close blob equality is recorded in the batch record.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -2231,13 +2231,13 @@
     {
      "dataset_id": "datasets-catalog-registry.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -2272,7 +2272,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -2303,7 +2303,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -2337,13 +2337,13 @@
     {
      "dataset_id": "datasets-charles-town-wv.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -2378,7 +2378,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -2409,7 +2409,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -2443,13 +2443,13 @@
     {
      "dataset_id": "datasets-commercial.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -2515,7 +2515,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -2549,13 +2549,13 @@
     {
      "dataset_id": "datasets-coverage.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -2590,7 +2590,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -2621,7 +2621,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -2655,13 +2655,13 @@
     {
      "dataset_id": "datasets-crating.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -2727,7 +2727,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -2761,13 +2761,13 @@
     {
      "dataset_id": "datasets-crawl-presence.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -2802,7 +2802,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -2833,7 +2833,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -2867,13 +2867,13 @@
     {
      "dataset_id": "datasets-data-center-relocation.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -2939,7 +2939,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -2973,13 +2973,13 @@
     {
      "dataset_id": "datasets-dulles-greenway-corridor.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -3014,7 +3014,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -3045,7 +3045,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -3079,13 +3079,13 @@
     {
      "dataset_id": "datasets-ffe-logistics.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -3120,7 +3120,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -3151,7 +3151,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -3185,13 +3185,13 @@
     {
      "dataset_id": "datasets-final-mile.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -3226,7 +3226,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -3257,7 +3257,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -3291,13 +3291,13 @@
     {
      "dataset_id": "datasets-freight-rework.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -3332,7 +3332,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -3363,7 +3363,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -3397,13 +3397,13 @@
     {
      "dataset_id": "datasets-front-royal-va.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -3438,7 +3438,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -3469,7 +3469,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -3503,13 +3503,13 @@
     {
      "dataset_id": "datasets-government.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -3544,7 +3544,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -3575,7 +3575,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -3609,13 +3609,13 @@
     {
      "dataset_id": "datasets-gun-safe.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -3650,7 +3650,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -3681,7 +3681,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -3715,13 +3715,13 @@
     {
      "dataset_id": "datasets-hoarding-cleanup.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -3756,7 +3756,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -3787,7 +3787,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -3821,13 +3821,13 @@
     {
      "dataset_id": "datasets-industrial-commercial.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -3862,7 +3862,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -3893,7 +3893,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -3927,13 +3927,13 @@
     {
      "dataset_id": "datasets-industrial-offices.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -3968,7 +3968,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -3999,7 +3999,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -4033,13 +4033,13 @@
     {
      "dataset_id": "datasets-installation-labor.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -4105,7 +4105,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -4139,13 +4139,13 @@
     {
      "dataset_id": "datasets-intent-coverage.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -4211,7 +4211,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -4245,13 +4245,13 @@
     {
      "dataset_id": "datasets-intent-rows-2.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -4317,7 +4317,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -4351,13 +4351,13 @@
     {
      "dataset_id": "datasets-intent-rows-3.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -4423,7 +4423,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -4457,13 +4457,13 @@
     {
      "dataset_id": "datasets-intent-rows-4.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -4529,7 +4529,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -4563,13 +4563,13 @@
     {
      "dataset_id": "datasets-intent-rows-5.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -4635,7 +4635,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -4669,13 +4669,13 @@
     {
      "dataset_id": "datasets-intent-rows.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -4710,7 +4710,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -4741,7 +4741,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -4775,13 +4775,13 @@
     {
      "dataset_id": "datasets-inwood-wv.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -4816,7 +4816,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -4847,7 +4847,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -4881,13 +4881,13 @@
     {
      "dataset_id": "datasets-ispm15.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -4922,7 +4922,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -4953,7 +4953,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -4987,13 +4987,13 @@
     {
      "dataset_id": "datasets-it.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -5028,7 +5028,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -5059,7 +5059,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -5093,13 +5093,13 @@
     {
      "dataset_id": "datasets-junk-removal.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -5165,7 +5165,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -5199,13 +5199,13 @@
     {
      "dataset_id": "datasets-local-graph-registry.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -5240,7 +5240,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -5271,7 +5271,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -5305,13 +5305,13 @@
     {
      "dataset_id": "datasets-local-regional.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -5377,7 +5377,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -5411,13 +5411,13 @@
     {
      "dataset_id": "datasets-logistics-project-management.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -5452,7 +5452,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -5483,7 +5483,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -5517,13 +5517,13 @@
     {
      "dataset_id": "datasets-long-distance.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -5558,7 +5558,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -5589,7 +5589,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -5623,13 +5623,13 @@
     {
      "dataset_id": "datasets-luxury-estate-relocation.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -5664,7 +5664,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -5695,7 +5695,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -5729,13 +5729,13 @@
     {
      "dataset_id": "datasets-martinsburg-wv.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -5770,7 +5770,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -5801,7 +5801,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -5835,13 +5835,13 @@
     {
      "dataset_id": "datasets-medical-lab-relocation.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -5876,7 +5876,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -5907,7 +5907,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -5941,13 +5941,13 @@
     {
      "dataset_id": "datasets-military.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -5982,7 +5982,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -6013,7 +6013,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -6047,13 +6047,13 @@
     {
      "dataset_id": "datasets-moving-and-storage.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -6088,7 +6088,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -6119,7 +6119,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -6153,13 +6153,13 @@
     {
      "dataset_id": "datasets-new-market-va.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -6194,7 +6194,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -6225,7 +6225,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -6259,13 +6259,13 @@
     {
      "dataset_id": "datasets-ocean-container.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -6331,7 +6331,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -6365,13 +6365,13 @@
     {
      "dataset_id": "datasets-office-decommissioning.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -6406,7 +6406,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -6437,7 +6437,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -6471,13 +6471,13 @@
     {
      "dataset_id": "datasets-office.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -6512,7 +6512,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -6543,7 +6543,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -6577,13 +6577,13 @@
     {
      "dataset_id": "datasets-packing.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -6618,7 +6618,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -6649,11 +6649,11 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "current",
+     "version_sync_state": "stale",
      "last_observed": "2026-12-05"
     },
     {
@@ -6683,13 +6683,13 @@
     {
      "dataset_id": "datasets-page-data-pool.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -6755,7 +6755,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -6789,13 +6789,13 @@
     {
      "dataset_id": "datasets-philaport.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -6830,7 +6830,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -6861,7 +6861,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -6895,13 +6895,13 @@
     {
      "dataset_id": "datasets-piano-antique.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -6967,7 +6967,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -7001,13 +7001,13 @@
     {
      "dataset_id": "datasets-port-of-baltimore.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -7073,7 +7073,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -7107,13 +7107,13 @@
     {
      "dataset_id": "datasets-port-of-huntington.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -7179,7 +7179,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -7213,13 +7213,13 @@
     {
      "dataset_id": "datasets-port-of-new-york-new-jersey.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -7285,7 +7285,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -7319,13 +7319,13 @@
     {
      "dataset_id": "datasets-port-of-virginia.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -7391,7 +7391,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -7425,13 +7425,13 @@
     {
      "dataset_id": "datasets-port-of-wilmington.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -7466,7 +7466,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -7497,7 +7497,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -7531,13 +7531,13 @@
     {
      "dataset_id": "datasets-ports.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -7603,7 +7603,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -7637,13 +7637,13 @@
     {
      "dataset_id": "datasets-quote-tool.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -7678,7 +7678,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -7709,7 +7709,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -7743,13 +7743,13 @@
     {
      "dataset_id": "datasets-residential.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -7815,7 +7815,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -7849,13 +7849,13 @@
     {
      "dataset_id": "datasets-richmond-marine-terminal.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -7890,7 +7890,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -7921,7 +7921,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -7955,13 +7955,13 @@
     {
      "dataset_id": "datasets-route81.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -7996,7 +7996,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -8027,11 +8027,11 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05"
     },
     {
@@ -8061,13 +8061,13 @@
     {
      "dataset_id": "datasets-search-index-clusters-2.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -8102,7 +8102,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -8133,11 +8133,11 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05"
     },
     {
@@ -8167,13 +8167,13 @@
     {
      "dataset_id": "datasets-search-index-clusters-3.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -8208,7 +8208,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -8239,11 +8239,11 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05"
     },
     {
@@ -8273,13 +8273,13 @@
     {
      "dataset_id": "datasets-search-index-clusters-4.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -8314,7 +8314,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -8345,11 +8345,11 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05"
     },
     {
@@ -8379,13 +8379,13 @@
     {
      "dataset_id": "datasets-search-index-clusters.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -8451,7 +8451,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -8485,13 +8485,13 @@
     {
      "dataset_id": "datasets-search-index.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -8526,7 +8526,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -8557,7 +8557,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -8591,13 +8591,13 @@
     {
      "dataset_id": "datasets-senior.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -8632,7 +8632,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -8663,7 +8663,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -8697,13 +8697,13 @@
     {
      "dataset_id": "datasets-shepherdstown-wv.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -8738,7 +8738,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -8769,7 +8769,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -8803,13 +8803,13 @@
     {
      "dataset_id": "datasets-sir-heavy.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -8844,7 +8844,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -8875,7 +8875,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -8909,13 +8909,13 @@
     {
      "dataset_id": "datasets-strasburg-va.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -8950,7 +8950,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -8981,7 +8981,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -9015,13 +9015,13 @@
     {
      "dataset_id": "datasets-transloading-inland-port.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -9056,7 +9056,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -9087,7 +9087,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -9121,13 +9121,13 @@
     {
      "dataset_id": "datasets-transloading-winchester.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -9162,7 +9162,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -9193,7 +9193,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -9227,13 +9227,13 @@
     {
      "dataset_id": "datasets-transloading.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -9299,7 +9299,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -9333,13 +9333,13 @@
     {
      "dataset_id": "datasets-vault-door-case-study.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -9374,7 +9374,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -9405,7 +9405,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -9439,13 +9439,13 @@
     {
      "dataset_id": "datasets-vault-doors.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -9480,7 +9480,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -9511,7 +9511,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -9545,13 +9545,13 @@
     {
      "dataset_id": "datasets-vault-security.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -9586,7 +9586,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -9617,7 +9617,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -9651,13 +9651,13 @@
     {
      "dataset_id": "datasets-vaulted-storage.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -9724,7 +9724,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -9758,13 +9758,13 @@
     {
      "dataset_id": "datasets-videos.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -9800,7 +9800,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -9831,7 +9831,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -9865,13 +9865,13 @@
     {
      "dataset_id": "datasets-warehouse-racking-relocation.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -9937,7 +9937,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -9971,13 +9971,13 @@
     {
      "dataset_id": "datasets-warehouse-racking.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -10012,7 +10012,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -10043,7 +10043,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -10077,13 +10077,13 @@
     {
      "dataset_id": "datasets-warehouse.json",
      "catalog_id": "zenodo",
-     "presence_state": "present-verified",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded at generation; sync = SHA-256 of the zipped copy vs the signed master index digest.",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -10118,7 +10118,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -10149,7 +10149,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -10183,13 +10183,13 @@
     {
      "dataset_id": "datasets-washington-va.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -10224,7 +10224,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -10255,7 +10255,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -10289,13 +10289,13 @@
     {
      "dataset_id": "datasets-white-glove.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -10330,7 +10330,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -10361,7 +10361,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -10395,13 +10395,13 @@
     {
      "dataset_id": "datasets-winchester-va.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -10436,7 +10436,7 @@
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": "stale",
+     "version_sync_state": "current",
      "last_observed": "2026-12-05",
      "metadata_completeness": {
       "DC-1": "pass",
@@ -10467,7 +10467,7 @@
      "catalog_id": "github-ai",
      "presence_state": "present-verified",
      "presenceEvidence": {
-      "method": "git ls-tree of the local mirror clone (origin/main @ 0c20c77, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
+      "method": "git ls-tree of the local mirror clone (origin/main @ 76783cb, fetch failed (last fetched tree used)); sync = git blob SHA-1 of the mirror copy vs the local file.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
@@ -10501,13 +10501,13 @@
     {
      "dataset_id": "datasets-woodstock-va.json",
      "catalog_id": "zenodo",
-     "presence_state": "absent-observed",
+     "presence_state": "unverified (read failed)",
      "presenceEvidence": {
-      "method": "The current dataset-line deposit zip (record 23879049) was downloaded and listed at generation: this file is not in it. The deposit predates the file’s publication; a new-version deposit is the recorded remedy (gap C2).",
+      "method": "Zenodo record/zip read failed at generation (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); the seat computes stale-unknown, never current.",
       "observedAt": "2026-12-05",
       "source": "catalog registry generator run, 2026-12-05"
      },
-     "version_sync_state": null,
+     "version_sync_state": "stale-unknown",
      "last_observed": "2026-12-05"
     },
     {
@@ -17220,6 +17220,18 @@
     },
     {
      "date": "2026-12-05",
+     "catalog_id": "github-ai",
+     "kind": "sync-check",
+     "result": "Generating run 2026-12-05: mirror clone origin/main @ 76783cb (fetch failed (last fetched tree used)) carries 94 of 94 dataset files under data/; 34 blob-current, 60 stale, 0 absent."
+    },
+    {
+     "date": "2026-12-05",
+     "catalog_id": "github-ai",
+     "kind": "sync-check",
+     "result": "Generating run 2026-12-05: mirror clone origin/main @ 76783cb (fetch failed (last fetched tree used)) carries 94 of 94 dataset files under data/; 33 blob-current, 61 stale, 0 absent."
+    },
+    {
+     "date": "2026-12-05",
      "catalog_id": "huggingface-estate",
      "kind": "sync-check",
      "result": "Generating run 2026-12-05: Hub API reads FAILED (surrogate returned no credential) — unauthenticated and connector-authenticated; an unrelated public endpoint answered 200 from the same egress, so the failure is specific to this account’s reads. Seat computed stale-unknown; last verified state 2026-11-02 stands in the catalogs node."
@@ -17238,9 +17250,33 @@
     },
     {
      "date": "2026-12-05",
+     "catalog_id": "website",
+     "kind": "sync-check",
+     "result": "Generating run 2026-12-05: 86 of 94 dataset files byte-identical to the signed master index (SHA-256); the registry file’s own digest joins the index in this batch’s seal."
+    },
+    {
+     "date": "2026-12-05",
+     "catalog_id": "website",
+     "kind": "sync-check",
+     "result": "Generating run 2026-12-05: 85 of 94 dataset files byte-identical to the signed master index (SHA-256); the registry file’s own digest joins the index in this batch’s seal."
+    },
+    {
+     "date": "2026-12-05",
      "catalog_id": "zenodo",
      "kind": "sync-check",
      "result": "Generating run 2026-12-05: dataset-line deposit (record 23879049) holds 38 of 94 dataset files; 0 digest-current, 38 stale, 56 absent. Record stats at read: 181 views, 44 downloads."
+    },
+    {
+     "date": "2026-12-05",
+     "catalog_id": "zenodo",
+     "kind": "sync-check",
+     "result": "Generating run 2026-12-05: Zenodo read failed (record HTTP 502); seat computed stale-unknown."
+    },
+    {
+     "date": "2026-12-05",
+     "catalog_id": "zenodo",
+     "kind": "sync-check",
+     "result": "Generating run 2026-12-05: Zenodo read failed (Command failed: curl -sS --max-time 60 -w \n%{http_code} https://zenodo.org/api/records/23879049\ncurl: (28) Operation timed out after 60000 milliseconds with 0 bytes received\n); seat computed stale-unknown."
     }
    ]
   },
@@ -17491,7 +17527,7 @@
     {
      "id": "C2",
      "title": "Mirror staleness on the snapshot and repository seats",
-     "evidence": "Computed at this generation (2026-12-05): the Zenodo dataset deposit (a 2026-11-02 snapshot) holds 38 of 94 dataset files, 0 digest-current; the Hugging Face seats’ last verified state (2026-11-02) was likewise behind the sealed estate, and their 2026-12-05 reads failed (HTTP 401), so their rows compute stale-unknown this generation. The website, API and GitHub seats refresh at every batch close and are current by construction.",
+     "evidence": "Computed at this generation (2026-12-05): the Zenodo dataset deposit (a 2026-11-02 snapshot) holds 0 of 94 dataset files, 0 digest-current; the Hugging Face seats’ last verified state (2026-11-02) was likewise behind the sealed estate, and their 2026-12-05 reads failed (HTTP 401), so their rows compute stale-unknown this generation. The website, API and GitHub seats refresh at every batch close and are current by construction.",
      "impact": "A researcher landing on a mirror seat can meet an older generation of a dataset; the canonical signed index is unaffected.",
      "designedSolution": "Re-sync the mirrors at the next release motion: new-version Zenodo deposit of the full current file set, Hugging Face repo refresh (after its read access is restored) — then this registry’s next generation records the computed improvement. Sync states are never edited by hand; they recompute from digests.",
      "status": "open"
@@ -17662,16 +17698,16 @@
     "joinRows": 658,
     "rowsPerDataset": 7,
     "presence": {
-     "present-verified": 320,
-     "absent-observed": 150,
+     "present-verified": 282,
+     "absent-observed": 94,
      "not-applicable": 93,
-     "unverified (read failed)": 95
+     "unverified (read failed)": 189
     },
     "sync": {
-     "current": 60,
-     "stale": 260,
-     "stale-unknown": 95,
-     "not-measured (no digest on this seat)": 243
+     "current": 137,
+     "stale": 145,
+     "stale-unknown": 189,
+     "not-measured (no digest on this seat)": 187
     },
     "seats": {
      "website": {
@@ -17679,8 +17715,8 @@
       "absent": 0,
       "na": 0,
       "unverified": 0,
-      "current": 21,
-      "stale": 73,
+      "current": 85,
+      "stale": 9,
       "unknown": 0
      },
      "api": {
@@ -17697,8 +17733,8 @@
       "absent": 0,
       "na": 0,
       "unverified": 0,
-      "current": 20,
-      "stale": 74,
+      "current": 33,
+      "stale": 61,
       "unknown": 0
      },
      "huggingface-estate": {
@@ -17720,13 +17756,13 @@
       "unknown": 1
      },
      "zenodo": {
-      "present": 38,
-      "absent": 56,
+      "present": 0,
+      "absent": 0,
       "na": 0,
-      "unverified": 0,
+      "unverified": 94,
       "current": 0,
-      "stale": 38,
-      "unknown": 0
+      "stale": 0,
+      "unknown": 94
      },
      "dataset-search": {
       "present": 0,
@@ -17758,7 +17794,7 @@
     },
     "baselineAtGeneration": {
      "signedDistributions": 1925,
-     "signedIndexSha256Prefix": "f00e97bb",
+     "signedIndexSha256Prefix": "e073718a",
      "datasetFilesInIndex": 94,
      "note": "The estate baseline as read by this generation (2026-12-05), before this batch’s own seal adds the registry’s distributions."
     },
@@ -17992,7 +18028,7 @@
      "date": "2026-12-05"
     },
     {
-     "name": "Live channel reads at generation: estate API /v1/datasets + bundle-manifest.json; GitHub mirror clone tree (origin/main @ 0c20c77); Zenodo record 23879049 + deposit zip",
+     "name": "Live channel reads at generation: estate API /v1/datasets + bundle-manifest.json; GitHub mirror clone tree (origin/main @ 76783cb); Zenodo record 23879049 + deposit zip",
      "date": "2026-12-05"
     },
     {

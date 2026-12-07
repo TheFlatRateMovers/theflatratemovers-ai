@@ -1,391 +1,391 @@
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@id": "https://theflatratemovers.com/#service-junk-removal",
-   "@type": "Service",
-   "areaServed": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@id": "https://theflatratemovers.com/#winchester"
+      "@id": "https://theflatratemovers.com/#service-junk-removal",
+      "@type": "Service",
+      "areaServed": [
+        {
+          "@id": "https://theflatratemovers.com/#winchester"
+        },
+        {
+          "@id": "https://theflatratemovers.com/#martinsburg"
+        }
+      ],
+      "description": "The Flat Rate Movers remove junk and unwanted items from our Winchester VA and Martinsburg WV branches — flat rate in writing, guaranteed, call (540) 422-2153. Furniture, appliances, debris and full cleanouts hauled away — heavy items handled as heavy work. Junk work is priced per job at one flat rate in writing — surveyed, agreed, then hauled, with no meter running. The company has run cleanouts and haul-away work from the same two branches since June 2010.",
+      "name": "Junk Removal",
+      "provider": {
+        "@id": "https://theflatratemovers.com/#organization"
+      },
+      "serviceType": "Junk Removal",
+      "url": "https://theflatratemovers.com/junk-removal/"
     },
     {
-     "@id": "https://theflatratemovers.com/#martinsburg"
+      "@id": "https://theflatratemovers.com/#organization",
+      "@type": "Organization",
+      "email": "ratemovers@gmail.com",
+      "foundingDate": "2010-06",
+      "location": [
+        {
+          "@id": "https://theflatratemovers.com/#winchester"
+        },
+        {
+          "@id": "https://theflatratemovers.com/#martinsburg"
+        }
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "height": 1024,
+        "url": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+        "width": 1024
+      },
+      "name": "The Flat Rate Movers LLC",
+      "sameAs": [
+        "https://www.instagram.com/theflatratemoversllc/",
+        "https://www.threads.com/@theflatratemoversllc",
+        "https://x.com/ratemovers",
+        "https://www.youtube.com/@theflatratemovers",
+        "https://github.com/TheFlatRateMovers",
+        "https://medium.com/@ratemovers"
+      ],
+      "slogan": "Guaranteed Flat Rate or Your Move is Free!",
+      "telephone": "+1-540-422-2153",
+      "url": "https://theflatratemovers.com/"
+    },
+    {
+      "@id": "https://theflatratemovers.com/#winchester",
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "116 W Piccadilly St Suite 11",
+        "addressLocality": "Winchester",
+        "addressRegion": "VA",
+        "postalCode": "22601",
+        "addressCountry": "US"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "3"
+      },
+      "areaServed": [
+        "Berryville, VA",
+        "Bristow, VA",
+        "Clarke County",
+        "Eastern Panhandle of West Virginia",
+        "Fauquier County",
+        "Frederick County, VA",
+        "Front Royal, VA",
+        "Hardy County",
+        "Interstate 66 Corridor",
+        "Interstate 70 Corridor",
+        "Interstate 81 Corridor",
+        "Leesburg, VA",
+        "Loudoun County, VA",
+        "Marshall, VA",
+        "Middleburg, VA",
+        "Middletown, VA",
+        "Moorefield, WV",
+        "Port of Virginia",
+        "Purcellville, VA",
+        "Round Hill, VA",
+        "Shenandoah County",
+        "Shenandoah Valley",
+        "South Riding, VA",
+        "Stephens City, VA",
+        "Stephenson, VA",
+        "Sterling, VA",
+        "Strasburg, VA",
+        "Upperville, VA",
+        "Virginia Inland Port",
+        "Warren County",
+        "Winchester, VA",
+        "Woodstock, VA"
+      ],
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 39.18711576,
+        "longitude": -78.1668352
+      },
+      "name": "The Flat Rate Movers — Winchester, VA",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "09:00",
+          "closes": "16:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "09:00",
+          "closes": "16:00"
+        }
+      ],
+      "telephone": "+1-540-422-2153",
+      "foundingDate": "2010-06",
+      "email": "ratemovers@gmail.com",
+      "parentOrganization": {
+        "@id": "https://theflatratemovers.com/#organization"
+      },
+      "priceRange": "$$",
+      "url": "https://theflatratemovers.com/moving-company-winchester-va/",
+      "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "sameAs": [
+        "https://www.openstreetmap.org/node/14340286372",
+        "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
+      ],
+      "hasMap": "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
+    },
+    {
+      "@id": "https://theflatratemovers.com/#martinsburg",
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "736 Williamsport Pike Suite 2",
+        "addressLocality": "Martinsburg",
+        "addressRegion": "WV",
+        "postalCode": "25404",
+        "addressCountry": "US"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.7",
+        "reviewCount": "6"
+      },
+      "areaServed": [
+        "Berkeley County, WV",
+        "Berkeley Springs, WV",
+        "Bunker Hill, WV",
+        "Charles Town, WV",
+        "Clear Spring, MD",
+        "Eastern Panhandle of West Virginia",
+        "Frederick, MD",
+        "Front Royal, VA",
+        "Hagerstown, MD",
+        "Hampshire County",
+        "Hancock, MD",
+        "Hardy County",
+        "Harpers Ferry, WV",
+        "Hedgesville, WV",
+        "Interstate 66 Corridor",
+        "Interstate 70 Corridor",
+        "Interstate 81 Corridor",
+        "Inwood, WV",
+        "Jefferson County",
+        "Kearneysville, WV",
+        "Martinsburg, WV",
+        "Moorefield, WV",
+        "Morgan County",
+        "Paw Paw, WV",
+        "Port of Virginia",
+        "Romney, WV",
+        "Shenandoah County",
+        "Shenandoah Valley",
+        "Shepherdstown, WV",
+        "Strasburg, VA",
+        "Summit Point, WV",
+        "Virginia Inland Port",
+        "Warren County",
+        "Washington County",
+        "Woodstock, VA"
+      ],
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 39.48319665,
+        "longitude": -77.94760443
+      },
+      "name": "Flat Rate Movers Martinsburg WV",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "09:00",
+          "closes": "16:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "09:00",
+          "closes": "16:00"
+        }
+      ],
+      "telephone": "+1-540-422-2153",
+      "foundingDate": "2010-06",
+      "email": "ratemovers@gmail.com",
+      "parentOrganization": {
+        "@id": "https://theflatratemovers.com/#organization"
+      },
+      "priceRange": "$$",
+      "url": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
+      "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "sameAs": [
+        "https://www.openstreetmap.org/node/14340286373",
+        "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
+      ],
+      "hasMap": "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
+    },
+    {
+      "@id": "https://theflatratemovers.com/junk-removal/#breadcrumbs",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://theflatratemovers.com/",
+          "name": "Home",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://theflatratemovers.com/junk-removal/",
+          "name": "Junk Removal",
+          "position": 2
+        }
+      ]
+    },
+    {
+      "@id": "https://theflatratemovers.com/junk-removal/#faq",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does junk removal include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The lifting, carrying, and loading of non-hazardous items from where they sit, the haul-away, the sorting of the load after pickup — usable goods toward donation, recyclables toward recycling — and lawful disposal of the remainder, ending with a walkthrough of the cleared space."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does junk removal cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each job is priced at one flat rate in writing after a survey of the full scope — there is no rate card and no published hourly price. The industry mostly prices by truck volume, and published guide ranges for that model are in \"Junk removal, explained\" above, labeled as industry figures. Our price for your job is the written flat rate for your job."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is the flat rate set?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We review the full scope of each job — the items, the distance, the manpower, and the equipment — and give a flat rate, as opposed to an hourly rate. Access found at the survey (stairs, long carries, a hot tub to section) is inside the price, not added on the day."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What items do you take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Furniture, appliances, mattresses and box springs, electronics, exercise equipment, hot tubs, yard debris, renovation debris (drywall, lumber, flooring, cabinets, fixtures), bagged household junk, and whole-property cleanout contents from homes, estates, evictions, and businesses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What items can you not take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hazardous and regulated waste: wet paint and solvents, fuels and motor oil, pesticides and household chemicals, pressurized tanks, asbestos-containing material, lead paint material, and medical or biohazard waste. Those belong to licensed handlers and household hazardous waste routes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you remove hot tubs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The tub is drained and disconnected from power and water before the appointment; the crew then cuts the shell and hauls it out in sections."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you take refrigerators and other appliances?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — washers, dryers, ranges, dishwashers, refrigerators, freezers, and water heaters. Appliances that contain refrigerant are routed to processing where certified technicians recover the refrigerant before the appliance is processed, as federal rules require."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you do estate and eviction cleanouts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — whole-property cleanouts for estates, evictions, foreclosures, and turnovers, surveyed as one scope and priced at one flat rate for the whole property."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you take construction or renovation debris?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — drywall, lumber, flooring, carpet, cabinets, countertops, and fixtures from renovation work. Dense material such as concrete, brick, and soil is planned by weight, because weight governs how much a truck can carry in one load."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens to my junk after pickup?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The load is sorted before anything is thrown out. Usable goods are routed toward donation, recyclable materials toward recycling, regulated-stream items toward the facilities that handle them, and only the remainder goes to a transfer station or landfill."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the junk includes a safe or a piano?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Those are not forced through junk removal. A gun safe or another high-mass asset of 1,500 to 3,500 lbs moves under Structural Integrity Relocation (SIR), with floor deflection analysis to L/360; a piano moves under the piano, antique and white-glove service. Ask about the piece when you request your quote and it is routed to the right service."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get a flat rate quote for junk removal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Get My Flat Rate Quote — Short (Quick Quote) by default, or Detailed Project, switching in place with From, To, and What's moving preserved. The pill button reads \"Get a flat rate quote\". Or use the free film-only video walkthrough survey room, where a person makes the estimate from your film."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who provides junk removal services in Winchester, VA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Flat Rate Movers. Junk removal runs from our Winchester branch — The Flat Rate Movers, 116 W Piccadilly St Suite 11, Winchester, VA 22601 — and our Martinsburg branch — Flat Rate Movers Martinsburg WV, 736 Williamsport Pike Suite 2, Martinsburg, WV 25404. Furniture, appliances, mattresses, hot tubs, electronics, yard debris, renovation debris, and whole-property cleanouts for homes, estates, evictions and businesses are surveyed in advance and quoted at one flat rate in writing before work begins, never by the hour. After pickup, every load is sorted: usable goods are routed toward donation, recyclable materials toward recycling, and the remainder to lawful disposal. Hazardous and regulated waste is not taken. Phone +1-540-422-2153."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which areas does junk removal cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The full 87-area footprint from the Winchester and Martinsburg branches — the Shenandoah Valley, the Eastern Panhandle and the I-81, I-66 and I-70 corridor towns both branches serve, from Winchester VA and Martinsburg WV."
+          }
+        }
+      ]
     }
-   ],
-   "description": "The Flat Rate Movers remove junk and unwanted items from our Winchester VA and Martinsburg WV branches — flat rate in writing, guaranteed, call (540) 422-2153. Furniture, appliances, debris and full cleanouts hauled away — heavy items handled as heavy work.",
-   "name": "Junk Removal",
-   "provider": {
-    "@id": "https://theflatratemovers.com/#organization"
-   },
-   "serviceType": "Junk Removal",
-   "url": "https://theflatratemovers.com/junk-removal/"
-  },
-  {
-   "@id": "https://theflatratemovers.com/#organization",
-   "@type": "Organization",
-   "email": "ratemovers@gmail.com",
-   "foundingDate": "2010-06",
-   "location": [
-    {
-     "@id": "https://theflatratemovers.com/#winchester"
-    },
-    {
-     "@id": "https://theflatratemovers.com/#martinsburg"
-    }
-   ],
-   "logo": {
-    "@type": "ImageObject",
-    "height": 1024,
-    "url": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-    "width": 1024
-   },
-   "name": "The Flat Rate Movers LLC",
-   "sameAs": [
-    "https://www.instagram.com/theflatratemoversllc/",
-    "https://www.threads.com/@theflatratemoversllc",
-    "https://x.com/ratemovers",
-    "https://www.youtube.com/@theflatratemovers",
-    "https://github.com/TheFlatRateMovers",
-    "https://medium.com/@ratemovers"
-   ],
-   "slogan": "Guaranteed Flat Rate or Your Move is Free!",
-   "telephone": "+1-540-422-2153",
-   "url": "https://theflatratemovers.com/"
-  },
-  {
-   "@id": "https://theflatratemovers.com/#winchester",
-   "@type": "Place",
-   "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "116 W Piccadilly St Suite 11",
-    "addressLocality": "Winchester",
-    "addressRegion": "VA",
-    "postalCode": "22601",
-    "addressCountry": "US"
-   },
-   "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5.0",
-    "reviewCount": "3"
-   },
-   "areaServed": [
-    "Berryville, VA",
-    "Bristow, VA",
-    "Clarke County",
-    "Eastern Panhandle of West Virginia",
-    "Fauquier County",
-    "Frederick County, VA",
-    "Front Royal, VA",
-    "Hardy County",
-    "Interstate 66 Corridor",
-    "Interstate 70 Corridor",
-    "Interstate 81 Corridor",
-    "Leesburg, VA",
-    "Loudoun County, VA",
-    "Marshall, VA",
-    "Middleburg, VA",
-    "Middletown, VA",
-    "Moorefield, WV",
-    "Port of Virginia",
-    "Purcellville, VA",
-    "Round Hill, VA",
-    "Shenandoah County",
-    "Shenandoah Valley",
-    "South Riding, VA",
-    "Stephens City, VA",
-    "Stephenson, VA",
-    "Sterling, VA",
-    "Strasburg, VA",
-    "Upperville, VA",
-    "Virginia Inland Port",
-    "Warren County",
-    "Winchester, VA",
-    "Woodstock, VA"
-   ],
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 39.18711576,
-    "longitude": -78.1668352
-   },
-   "name": "The Flat Rate Movers — Winchester, VA",
-   "openingHoursSpecification": [
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-     ],
-     "opens": "08:00",
-     "closes": "18:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Saturday",
-     "opens": "09:00",
-     "closes": "16:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Sunday",
-     "opens": "09:00",
-     "closes": "16:00"
-    }
-   ],
-   "telephone": "+1-540-422-2153",
-   "foundingDate": "2010-06",
-   "email": "ratemovers@gmail.com",
-   "parentOrganization": {
-    "@id": "https://theflatratemovers.com/#organization"
-   },
-   "priceRange": "$$",
-   "url": "https://theflatratemovers.com/moving-company-winchester-va/",
-   "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "sameAs": [
-    "https://www.openstreetmap.org/node/14340286372",
-    "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
-   ],
-   "hasMap": "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
-  },
-  {
-   "@id": "https://theflatratemovers.com/#martinsburg",
-   "@type": "Place",
-   "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "736 Williamsport Pike Suite 2",
-    "addressLocality": "Martinsburg",
-    "addressRegion": "WV",
-    "postalCode": "25404",
-    "addressCountry": "US"
-   },
-   "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.7",
-    "reviewCount": "6"
-   },
-   "areaServed": [
-    "Berkeley County, WV",
-    "Berkeley Springs, WV",
-    "Bunker Hill, WV",
-    "Charles Town, WV",
-    "Clear Spring, MD",
-    "Eastern Panhandle of West Virginia",
-    "Frederick, MD",
-    "Front Royal, VA",
-    "Hagerstown, MD",
-    "Hampshire County",
-    "Hancock, MD",
-    "Hardy County",
-    "Harpers Ferry, WV",
-    "Hedgesville, WV",
-    "Interstate 66 Corridor",
-    "Interstate 70 Corridor",
-    "Interstate 81 Corridor",
-    "Inwood, WV",
-    "Jefferson County",
-    "Kearneysville, WV",
-    "Martinsburg, WV",
-    "Moorefield, WV",
-    "Morgan County",
-    "Paw Paw, WV",
-    "Port of Virginia",
-    "Romney, WV",
-    "Shenandoah County",
-    "Shenandoah Valley",
-    "Shepherdstown, WV",
-    "Strasburg, VA",
-    "Summit Point, WV",
-    "Virginia Inland Port",
-    "Warren County",
-    "Washington County",
-    "Woodstock, VA"
-   ],
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 39.48319665,
-    "longitude": -77.94760443
-   },
-   "name": "Flat Rate Movers Martinsburg WV",
-   "openingHoursSpecification": [
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-     ],
-     "opens": "09:00",
-     "closes": "18:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Saturday",
-     "opens": "09:00",
-     "closes": "16:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Sunday",
-     "opens": "09:00",
-     "closes": "16:00"
-    }
-   ],
-   "telephone": "+1-540-422-2153",
-   "foundingDate": "2010-06",
-   "email": "ratemovers@gmail.com",
-   "parentOrganization": {
-    "@id": "https://theflatratemovers.com/#organization"
-   },
-   "priceRange": "$$",
-   "url": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
-   "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "sameAs": [
-    "https://www.openstreetmap.org/node/14340286373",
-    "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
-   ],
-   "hasMap": "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
-  },
-  {
-   "@id": "https://theflatratemovers.com/junk-removal/#breadcrumbs",
-   "@type": "BreadcrumbList",
-   "itemListElement": [
-    {
-     "@type": "ListItem",
-     "item": "https://theflatratemovers.com/",
-     "name": "Home",
-     "position": 1
-    },
-    {
-     "@type": "ListItem",
-     "item": "https://theflatratemovers.com/junk-removal/",
-     "name": "Junk Removal",
-     "position": 2
-    }
-   ]
-  },
-  {
-   "@id": "https://theflatratemovers.com/junk-removal/#faq",
-   "@type": "FAQPage",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "What does junk removal include?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The lifting, carrying, and loading of non-hazardous items from where they sit, the haul-away, the sorting of the load after pickup — usable goods toward donation, recyclables toward recycling — and lawful disposal of the remainder, ending with a walkthrough of the cleared space."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How much does junk removal cost?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Each job is priced at one flat rate in writing after a survey of the full scope — there is no rate card and no published hourly price. The industry mostly prices by truck volume, and published guide ranges for that model are in \"Junk removal, explained\" above, labeled as industry figures. Our price for your job is the written flat rate for your job."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How is the flat rate set?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "We review the full scope of each job — the items, the distance, the manpower, and the equipment — and give a flat rate, as opposed to an hourly rate. Access found at the survey (stairs, long carries, a hot tub to section) is inside the price, not added on the day."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "What items do you take?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Furniture, appliances, mattresses and box springs, electronics, exercise equipment, hot tubs, yard debris, renovation debris (drywall, lumber, flooring, cabinets, fixtures), bagged household junk, and whole-property cleanout contents from homes, estates, evictions, and businesses."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "What items can you not take?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Hazardous and regulated waste: wet paint and solvents, fuels and motor oil, pesticides and household chemicals, pressurized tanks, asbestos-containing material, lead paint material, and medical or biohazard waste. Those belong to licensed handlers and household hazardous waste routes."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Do you remove hot tubs?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes. The tub is drained and disconnected from power and water before the appointment; the crew then cuts the shell and hauls it out in sections."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Do you take refrigerators and other appliances?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes — washers, dryers, ranges, dishwashers, refrigerators, freezers, and water heaters. Appliances that contain refrigerant are routed to processing where certified technicians recover the refrigerant before the appliance is processed, as federal rules require."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Do you do estate and eviction cleanouts?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes — whole-property cleanouts for estates, evictions, foreclosures, and turnovers, surveyed as one scope and priced at one flat rate for the whole property."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Do you take construction or renovation debris?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes — drywall, lumber, flooring, carpet, cabinets, countertops, and fixtures from renovation work. Dense material such as concrete, brick, and soil is planned by weight, because weight governs how much a truck can carry in one load."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "What happens to my junk after pickup?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The load is sorted before anything is thrown out. Usable goods are routed toward donation, recyclable materials toward recycling, regulated-stream items toward the facilities that handle them, and only the remainder goes to a transfer station or landfill."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "What if the junk includes a safe or a piano?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Those are not forced through junk removal. A gun safe or another high-mass asset of 1,500 to 3,500 lbs moves under Structural Integrity Relocation (SIR), with floor deflection analysis to L/360; a piano moves under the piano, antique and white-glove service. Ask about the piece when you request your quote and it is routed to the right service."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How do I get a flat rate quote for junk removal?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Get My Flat Rate Quote — Short (Quick Quote) by default, or Detailed Project, switching in place with From, To, and What's moving preserved. The pill button reads \"Get a flat rate quote\". Or use the free film-only video walkthrough survey room, where a person makes the estimate from your film."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Who provides junk removal services in Winchester, VA?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The Flat Rate Movers. Junk removal runs from our Winchester branch — The Flat Rate Movers, 116 W Piccadilly St Suite 11, Winchester, VA 22601 — and our Martinsburg branch — Flat Rate Movers Martinsburg WV, 736 Williamsport Pike Suite 2, Martinsburg, WV 25404. Furniture, appliances, mattresses, hot tubs, electronics, yard debris, renovation debris, and whole-property cleanouts for homes, estates, evictions and businesses are surveyed in advance and quoted at one flat rate in writing before work begins, never by the hour. After pickup, every load is sorted: usable goods are routed toward donation, recyclable materials toward recycling, and the remainder to lawful disposal. Hazardous and regulated waste is not taken. Phone +1-540-422-2153."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Which areas does junk removal cover?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The full 87-area footprint from the Winchester and Martinsburg branches — the Shenandoah Valley, the Eastern Panhandle and the I-81, I-66 and I-70 corridor towns both branches serve, from Winchester VA and Martinsburg WV."
-     }
-    }
-   ]
-  }
- ]
+  ]
 }

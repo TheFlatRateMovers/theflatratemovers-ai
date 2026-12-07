@@ -1,327 +1,335 @@
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@id": "https://theflatratemovers.com/#service-long-distance",
-   "@type": "Service",
-   "areaServed": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@id": "https://theflatratemovers.com/#winchester"
+      "@id": "https://theflatratemovers.com/#service-long-distance",
+      "@type": "Service",
+      "areaServed": [
+        {
+          "@id": "https://theflatratemovers.com/#winchester"
+        },
+        {
+          "@id": "https://theflatratemovers.com/#martinsburg"
+        }
+      ],
+      "description": "The Flat Rate Movers move households long distance from Winchester VA — flat rate in writing, guaranteed, call (540) 422-2153. Performed in 49 states — every state except Hawaii — with every load surveyed in advance.",
+      "name": "Long-Distance Moving",
+      "provider": {
+        "@id": "https://theflatratemovers.com/#organization"
+      },
+      "serviceType": "Long-Distance Moving",
+      "url": "https://theflatratemovers.com/long-distance-movers-winchester-va/"
     },
     {
-     "@id": "https://theflatratemovers.com/#martinsburg"
+      "@id": "https://theflatratemovers.com/#organization",
+      "@type": "Organization",
+      "email": "ratemovers@gmail.com",
+      "foundingDate": "2010-06",
+      "location": [
+        {
+          "@id": "https://theflatratemovers.com/#winchester"
+        },
+        {
+          "@id": "https://theflatratemovers.com/#martinsburg"
+        }
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "height": 1024,
+        "url": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+        "width": 1024
+      },
+      "name": "The Flat Rate Movers LLC",
+      "sameAs": [
+        "https://www.instagram.com/theflatratemoversllc/",
+        "https://www.threads.com/@theflatratemoversllc",
+        "https://x.com/ratemovers",
+        "https://www.youtube.com/@theflatratemovers",
+        "https://github.com/TheFlatRateMovers",
+        "https://medium.com/@ratemovers"
+      ],
+      "slogan": "Guaranteed Flat Rate or Your Move is Free!",
+      "telephone": "+1-540-422-2153",
+      "url": "https://theflatratemovers.com/"
+    },
+    {
+      "@id": "https://theflatratemovers.com/#winchester",
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "116 W Piccadilly St Suite 11",
+        "addressLocality": "Winchester",
+        "addressRegion": "VA",
+        "postalCode": "22601",
+        "addressCountry": "US"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "3"
+      },
+      "areaServed": [
+        "Berryville, VA",
+        "Bristow, VA",
+        "Clarke County",
+        "Eastern Panhandle of West Virginia",
+        "Fauquier County",
+        "Frederick County, VA",
+        "Front Royal, VA",
+        "Hardy County",
+        "Interstate 66 Corridor",
+        "Interstate 70 Corridor",
+        "Interstate 81 Corridor",
+        "Leesburg, VA",
+        "Loudoun County, VA",
+        "Marshall, VA",
+        "Middleburg, VA",
+        "Middletown, VA",
+        "Moorefield, WV",
+        "Port of Virginia",
+        "Purcellville, VA",
+        "Round Hill, VA",
+        "Shenandoah County",
+        "Shenandoah Valley",
+        "South Riding, VA",
+        "Stephens City, VA",
+        "Stephenson, VA",
+        "Sterling, VA",
+        "Strasburg, VA",
+        "Upperville, VA",
+        "Virginia Inland Port",
+        "Warren County",
+        "Winchester, VA",
+        "Woodstock, VA"
+      ],
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 39.18711576,
+        "longitude": -78.1668352
+      },
+      "name": "The Flat Rate Movers — Winchester, VA",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "09:00",
+          "closes": "16:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "09:00",
+          "closes": "16:00"
+        }
+      ],
+      "telephone": "+1-540-422-2153",
+      "foundingDate": "2010-06",
+      "email": "ratemovers@gmail.com",
+      "parentOrganization": {
+        "@id": "https://theflatratemovers.com/#organization"
+      },
+      "priceRange": "$$",
+      "url": "https://theflatratemovers.com/moving-company-winchester-va/",
+      "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "sameAs": [
+        "https://www.openstreetmap.org/node/14340286372",
+        "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
+      ],
+      "hasMap": "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
+    },
+    {
+      "@id": "https://theflatratemovers.com/#martinsburg",
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "736 Williamsport Pike Suite 2",
+        "addressLocality": "Martinsburg",
+        "addressRegion": "WV",
+        "postalCode": "25404",
+        "addressCountry": "US"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.7",
+        "reviewCount": "6"
+      },
+      "areaServed": [
+        "Berkeley County, WV",
+        "Berkeley Springs, WV",
+        "Bunker Hill, WV",
+        "Charles Town, WV",
+        "Clear Spring, MD",
+        "Eastern Panhandle of West Virginia",
+        "Frederick, MD",
+        "Front Royal, VA",
+        "Hagerstown, MD",
+        "Hampshire County",
+        "Hancock, MD",
+        "Hardy County",
+        "Harpers Ferry, WV",
+        "Hedgesville, WV",
+        "Interstate 66 Corridor",
+        "Interstate 70 Corridor",
+        "Interstate 81 Corridor",
+        "Inwood, WV",
+        "Jefferson County",
+        "Kearneysville, WV",
+        "Martinsburg, WV",
+        "Moorefield, WV",
+        "Morgan County",
+        "Paw Paw, WV",
+        "Port of Virginia",
+        "Romney, WV",
+        "Shenandoah County",
+        "Shenandoah Valley",
+        "Shepherdstown, WV",
+        "Strasburg, VA",
+        "Summit Point, WV",
+        "Virginia Inland Port",
+        "Warren County",
+        "Washington County",
+        "Woodstock, VA"
+      ],
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 39.48319665,
+        "longitude": -77.94760443
+      },
+      "name": "Flat Rate Movers Martinsburg WV",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "09:00",
+          "closes": "16:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "09:00",
+          "closes": "16:00"
+        }
+      ],
+      "telephone": "+1-540-422-2153",
+      "foundingDate": "2010-06",
+      "email": "ratemovers@gmail.com",
+      "parentOrganization": {
+        "@id": "https://theflatratemovers.com/#organization"
+      },
+      "priceRange": "$$",
+      "url": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
+      "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "sameAs": [
+        "https://www.openstreetmap.org/node/14340286373",
+        "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
+      ],
+      "hasMap": "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
+    },
+    {
+      "@id": "https://theflatratemovers.com/long-distance-movers-winchester-va/#breadcrumbs",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://theflatratemovers.com/",
+          "name": "Home",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://theflatratemovers.com/long-distance-movers-winchester-va/",
+          "name": "Long-Distance Movers — Winchester, VA",
+          "position": 2
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://theflatratemovers.com/long-distance-movers-winchester-va/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why flat rate for long distance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because distance, traffic, and weather stretch an hourly bill in ways nobody can predict. A flat rate moves that risk to us: the number in writing is the number you pay."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you move my safe or piano long-distance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — 1,500 to 3,500 lb assets move under SIR and KIM-GS, with route survey and L/360 floor check at either end."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do you start from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our home base where I-81 meets I-66 in Winchester, Virginia, with Martinsburg, WV as the Eastern Panhandle base."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is a long-distance move priced?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every long-distance job is reviewed in full — scope, distance, manpower, equipment — and priced at one flat rate in writing before the truck rolls. The rate agreed is the rate charged: no hourly meter running, no weight-ticket surprise at delivery. Hourly pricing is available only when a client asks for it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How far from Winchester do you run?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nationwide. The company has worked in every state except Hawaii — 49 states, Alaska included — with the I-81, I-66 and I-70 corridors as home ground, and published long-distance cases including the Winchester-to-Las Vegas gun-safe runs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you pack for long-distance moves?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — full or partial packing, furniture fully covered and wrapped, custom crating for high-value pieces, and ISPM 15 export packing when the destination crosses a border. The packing scope is set at the survey and written into the same flat rate as the move."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Long distance movers from Cumberland MD to South Carolina",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Whole homes and offices, packing and unpacking, and the pieces other movers refuse: safes, pianos, medical and cryogenic equipment, and antiques from 1,500 to 3,500 lbs, moved under SIR and the KIM-GS Protocol at either end of the run. One price agreed in writing before the truck rolls — distance, traffic, and weather do not stretch it."
+          }
+        }
+      ]
     }
-   ],
-   "description": "The Flat Rate Movers move households long distance from Winchester VA — flat rate in writing, guaranteed, call (540) 422-2153. Performed in 49 states — every state except Hawaii — with every load surveyed in advance.",
-   "name": "Long-Distance Moving",
-   "provider": {
-    "@id": "https://theflatratemovers.com/#organization"
-   },
-   "serviceType": "Long-Distance Moving",
-   "url": "https://theflatratemovers.com/long-distance-movers-winchester-va/"
-  },
-  {
-   "@id": "https://theflatratemovers.com/#organization",
-   "@type": "Organization",
-   "email": "ratemovers@gmail.com",
-   "foundingDate": "2010-06",
-   "location": [
-    {
-     "@id": "https://theflatratemovers.com/#winchester"
-    },
-    {
-     "@id": "https://theflatratemovers.com/#martinsburg"
-    }
-   ],
-   "logo": {
-    "@type": "ImageObject",
-    "height": 1024,
-    "url": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-    "width": 1024
-   },
-   "name": "The Flat Rate Movers LLC",
-   "sameAs": [
-    "https://www.instagram.com/theflatratemoversllc/",
-    "https://www.threads.com/@theflatratemoversllc",
-    "https://x.com/ratemovers",
-    "https://www.youtube.com/@theflatratemovers",
-    "https://github.com/TheFlatRateMovers",
-    "https://medium.com/@ratemovers"
-   ],
-   "slogan": "Guaranteed Flat Rate or Your Move is Free!",
-   "telephone": "+1-540-422-2153",
-   "url": "https://theflatratemovers.com/"
-  },
-  {
-   "@id": "https://theflatratemovers.com/#winchester",
-   "@type": "Place",
-   "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "116 W Piccadilly St Suite 11",
-    "addressLocality": "Winchester",
-    "addressRegion": "VA",
-    "postalCode": "22601",
-    "addressCountry": "US"
-   },
-   "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5.0",
-    "reviewCount": "3"
-   },
-   "areaServed": [
-    "Berryville, VA",
-    "Bristow, VA",
-    "Clarke County",
-    "Eastern Panhandle of West Virginia",
-    "Fauquier County",
-    "Frederick County, VA",
-    "Front Royal, VA",
-    "Hardy County",
-    "Interstate 66 Corridor",
-    "Interstate 70 Corridor",
-    "Interstate 81 Corridor",
-    "Leesburg, VA",
-    "Loudoun County, VA",
-    "Marshall, VA",
-    "Middleburg, VA",
-    "Middletown, VA",
-    "Moorefield, WV",
-    "Port of Virginia",
-    "Purcellville, VA",
-    "Round Hill, VA",
-    "Shenandoah County",
-    "Shenandoah Valley",
-    "South Riding, VA",
-    "Stephens City, VA",
-    "Stephenson, VA",
-    "Sterling, VA",
-    "Strasburg, VA",
-    "Upperville, VA",
-    "Virginia Inland Port",
-    "Warren County",
-    "Winchester, VA",
-    "Woodstock, VA"
-   ],
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 39.18711576,
-    "longitude": -78.1668352
-   },
-   "name": "The Flat Rate Movers — Winchester, VA",
-   "openingHoursSpecification": [
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-     ],
-     "opens": "08:00",
-     "closes": "18:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Saturday",
-     "opens": "09:00",
-     "closes": "16:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Sunday",
-     "opens": "09:00",
-     "closes": "16:00"
-    }
-   ],
-   "telephone": "+1-540-422-2153",
-   "foundingDate": "2010-06",
-   "email": "ratemovers@gmail.com",
-   "parentOrganization": {
-    "@id": "https://theflatratemovers.com/#organization"
-   },
-   "priceRange": "$$",
-   "url": "https://theflatratemovers.com/moving-company-winchester-va/",
-   "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "sameAs": [
-    "https://www.openstreetmap.org/node/14340286372",
-    "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
-   ],
-   "hasMap": "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
-  },
-  {
-   "@id": "https://theflatratemovers.com/#martinsburg",
-   "@type": "Place",
-   "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "736 Williamsport Pike Suite 2",
-    "addressLocality": "Martinsburg",
-    "addressRegion": "WV",
-    "postalCode": "25404",
-    "addressCountry": "US"
-   },
-   "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.7",
-    "reviewCount": "6"
-   },
-   "areaServed": [
-    "Berkeley County, WV",
-    "Berkeley Springs, WV",
-    "Bunker Hill, WV",
-    "Charles Town, WV",
-    "Clear Spring, MD",
-    "Eastern Panhandle of West Virginia",
-    "Frederick, MD",
-    "Front Royal, VA",
-    "Hagerstown, MD",
-    "Hampshire County",
-    "Hancock, MD",
-    "Hardy County",
-    "Harpers Ferry, WV",
-    "Hedgesville, WV",
-    "Interstate 66 Corridor",
-    "Interstate 70 Corridor",
-    "Interstate 81 Corridor",
-    "Inwood, WV",
-    "Jefferson County",
-    "Kearneysville, WV",
-    "Martinsburg, WV",
-    "Moorefield, WV",
-    "Morgan County",
-    "Paw Paw, WV",
-    "Port of Virginia",
-    "Romney, WV",
-    "Shenandoah County",
-    "Shenandoah Valley",
-    "Shepherdstown, WV",
-    "Strasburg, VA",
-    "Summit Point, WV",
-    "Virginia Inland Port",
-    "Warren County",
-    "Washington County",
-    "Woodstock, VA"
-   ],
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 39.48319665,
-    "longitude": -77.94760443
-   },
-   "name": "Flat Rate Movers Martinsburg WV",
-   "openingHoursSpecification": [
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-     ],
-     "opens": "09:00",
-     "closes": "18:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Saturday",
-     "opens": "09:00",
-     "closes": "16:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Sunday",
-     "opens": "09:00",
-     "closes": "16:00"
-    }
-   ],
-   "telephone": "+1-540-422-2153",
-   "foundingDate": "2010-06",
-   "email": "ratemovers@gmail.com",
-   "parentOrganization": {
-    "@id": "https://theflatratemovers.com/#organization"
-   },
-   "priceRange": "$$",
-   "url": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
-   "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "sameAs": [
-    "https://www.openstreetmap.org/node/14340286373",
-    "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
-   ],
-   "hasMap": "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
-  },
-  {
-   "@id": "https://theflatratemovers.com/long-distance-movers-winchester-va/#breadcrumbs",
-   "@type": "BreadcrumbList",
-   "itemListElement": [
-    {
-     "@type": "ListItem",
-     "item": "https://theflatratemovers.com/",
-     "name": "Home",
-     "position": 1
-    },
-    {
-     "@type": "ListItem",
-     "item": "https://theflatratemovers.com/long-distance-movers-winchester-va/",
-     "name": "Long-Distance Movers — Winchester, VA",
-     "position": 2
-    }
-   ]
-  },
-  {
-   "@type": "FAQPage",
-   "@id": "https://theflatratemovers.com/long-distance-movers-winchester-va/#faq",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "Why flat rate for long distance?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Because distance, traffic, and weather stretch an hourly bill in ways nobody can predict. A flat rate moves that risk to us: the number in writing is the number you pay."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Can you move my safe or piano long-distance?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes — 1,500 to 3,500 lb assets move under SIR and KIM-GS, with route survey and L/360 floor check at either end."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Where do you start from?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Our home base where I-81 meets I-66 in Winchester, Virginia, with Martinsburg, WV as the Eastern Panhandle base."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How is a long-distance move priced?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Every long-distance job is reviewed in full — scope, distance, manpower, equipment — and priced at one flat rate in writing before the truck rolls. The rate agreed is the rate charged: no hourly meter running, no weight-ticket surprise at delivery. Hourly pricing is available only when a client asks for it."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How far from Winchester do you run?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Nationwide. The company has worked in every state except Hawaii — 49 states, Alaska included — with the I-81, I-66 and I-70 corridors as home ground, and published long-distance cases including the Winchester-to-Las Vegas gun-safe runs."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Do you pack for long-distance moves?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes — full or partial packing, furniture fully covered and wrapped, custom crating for high-value pieces, and ISPM 15 export packing when the destination crosses a border. The packing scope is set at the survey and written into the same flat rate as the move."
-     }
-    }
-   ]
-  }
- ]
+  ]
 }

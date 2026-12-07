@@ -1,354 +1,354 @@
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@id": "https://theflatratemovers.com/#service-packing",
-   "@type": "Service",
-   "name": "Packing and Unpacking",
-   "serviceType": "Packing and Unpacking",
-   "description": "The Flat Rate Movers pack homes and businesses from our Winchester VA and Martinsburg WV branches — flat rate in writing, guaranteed, call (540) 422-2153. Full and partial packing, materials named at the step where they are used, custom crates for high-value pieces and ISPM 15 export packing when a load crosses a border.",
-   "provider": {
-    "@id": "https://theflatratemovers.com/#organization"
-   },
-   "url": "https://theflatratemovers.com/packing/",
-   "areaServed": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@id": "https://theflatratemovers.com/#winchester"
+      "@id": "https://theflatratemovers.com/#service-packing",
+      "@type": "Service",
+      "name": "Packing and Unpacking",
+      "serviceType": "Packing and Unpacking",
+      "description": "The Flat Rate Movers pack homes and businesses from our Winchester VA and Martinsburg WV branches — flat rate in writing, guaranteed, call (540) 422-2153. Full and partial packing, materials named at the step where they are used, custom crates for high-value pieces and ISPM 15 export packing when a load crosses a border. Packing is priced per job inside the same written flat rate as the move it belongs to — surveyed first, never guessed from a list. The company has packed homes and businesses from the same two branches since June 2010.",
+      "provider": {
+        "@id": "https://theflatratemovers.com/#organization"
+      },
+      "url": "https://theflatratemovers.com/packing/",
+      "areaServed": [
+        {
+          "@id": "https://theflatratemovers.com/#winchester"
+        },
+        {
+          "@id": "https://theflatratemovers.com/#martinsburg"
+        }
+      ],
+      "subjectOf": {
+        "@id": "https://theflatratemovers.com/datasets-packing.json"
+      }
     },
     {
-     "@id": "https://theflatratemovers.com/#martinsburg"
+      "@id": "https://theflatratemovers.com/#organization",
+      "@type": "Organization",
+      "email": "ratemovers@gmail.com",
+      "foundingDate": "2010-06",
+      "location": [
+        {
+          "@id": "https://theflatratemovers.com/#winchester"
+        },
+        {
+          "@id": "https://theflatratemovers.com/#martinsburg"
+        }
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "height": 1024,
+        "url": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+        "width": 1024
+      },
+      "name": "The Flat Rate Movers LLC",
+      "sameAs": [
+        "https://www.instagram.com/theflatratemoversllc/",
+        "https://www.threads.com/@theflatratemoversllc",
+        "https://x.com/ratemovers",
+        "https://www.youtube.com/@theflatratemovers",
+        "https://github.com/TheFlatRateMovers",
+        "https://medium.com/@ratemovers"
+      ],
+      "slogan": "Guaranteed Flat Rate or Your Move is Free!",
+      "telephone": "+1-540-422-2153",
+      "url": "https://theflatratemovers.com/"
+    },
+    {
+      "@id": "https://theflatratemovers.com/#winchester",
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "116 W Piccadilly St Suite 11",
+        "addressLocality": "Winchester",
+        "addressRegion": "VA",
+        "postalCode": "22601",
+        "addressCountry": "US"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "3"
+      },
+      "areaServed": [
+        "Berryville, VA",
+        "Bristow, VA",
+        "Clarke County",
+        "Eastern Panhandle of West Virginia",
+        "Fauquier County",
+        "Frederick County, VA",
+        "Front Royal, VA",
+        "Hardy County",
+        "Interstate 66 Corridor",
+        "Interstate 70 Corridor",
+        "Interstate 81 Corridor",
+        "Leesburg, VA",
+        "Loudoun County, VA",
+        "Marshall, VA",
+        "Middleburg, VA",
+        "Middletown, VA",
+        "Moorefield, WV",
+        "Port of Virginia",
+        "Purcellville, VA",
+        "Round Hill, VA",
+        "Shenandoah County",
+        "Shenandoah Valley",
+        "South Riding, VA",
+        "Stephens City, VA",
+        "Stephenson, VA",
+        "Sterling, VA",
+        "Strasburg, VA",
+        "Upperville, VA",
+        "Virginia Inland Port",
+        "Warren County",
+        "Winchester, VA",
+        "Woodstock, VA"
+      ],
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 39.18711576,
+        "longitude": -78.1668352
+      },
+      "name": "The Flat Rate Movers — Winchester, VA",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "09:00",
+          "closes": "16:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "09:00",
+          "closes": "16:00"
+        }
+      ],
+      "telephone": "+1-540-422-2153",
+      "foundingDate": "2010-06",
+      "email": "ratemovers@gmail.com",
+      "parentOrganization": {
+        "@id": "https://theflatratemovers.com/#organization"
+      },
+      "priceRange": "$$",
+      "url": "https://theflatratemovers.com/moving-company-winchester-va/",
+      "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "sameAs": [
+        "https://www.openstreetmap.org/node/14340286372",
+        "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
+      ],
+      "hasMap": "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
+    },
+    {
+      "@id": "https://theflatratemovers.com/#martinsburg",
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "736 Williamsport Pike Suite 2",
+        "addressLocality": "Martinsburg",
+        "addressRegion": "WV",
+        "postalCode": "25404",
+        "addressCountry": "US"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.7",
+        "reviewCount": "6"
+      },
+      "areaServed": [
+        "Berkeley County, WV",
+        "Berkeley Springs, WV",
+        "Bunker Hill, WV",
+        "Charles Town, WV",
+        "Clear Spring, MD",
+        "Eastern Panhandle of West Virginia",
+        "Frederick, MD",
+        "Front Royal, VA",
+        "Hagerstown, MD",
+        "Hampshire County",
+        "Hancock, MD",
+        "Hardy County",
+        "Harpers Ferry, WV",
+        "Hedgesville, WV",
+        "Interstate 66 Corridor",
+        "Interstate 70 Corridor",
+        "Interstate 81 Corridor",
+        "Inwood, WV",
+        "Jefferson County",
+        "Kearneysville, WV",
+        "Martinsburg, WV",
+        "Moorefield, WV",
+        "Morgan County",
+        "Paw Paw, WV",
+        "Port of Virginia",
+        "Romney, WV",
+        "Shenandoah County",
+        "Shenandoah Valley",
+        "Shepherdstown, WV",
+        "Strasburg, VA",
+        "Summit Point, WV",
+        "Virginia Inland Port",
+        "Warren County",
+        "Washington County",
+        "Woodstock, VA"
+      ],
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 39.48319665,
+        "longitude": -77.94760443
+      },
+      "name": "Flat Rate Movers Martinsburg WV",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "09:00",
+          "closes": "16:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "09:00",
+          "closes": "16:00"
+        }
+      ],
+      "telephone": "+1-540-422-2153",
+      "foundingDate": "2010-06",
+      "email": "ratemovers@gmail.com",
+      "parentOrganization": {
+        "@id": "https://theflatratemovers.com/#organization"
+      },
+      "priceRange": "$$",
+      "url": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
+      "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "sameAs": [
+        "https://www.openstreetmap.org/node/14340286373",
+        "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
+      ],
+      "hasMap": "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
+    },
+    {
+      "@id": "https://theflatratemovers.com/packing/#breadcrumbs",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://theflatratemovers.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Packing and Unpacking",
+          "item": "https://theflatratemovers.com/packing/"
+        }
+      ]
+    },
+    {
+      "@id": "https://theflatratemovers.com/packing/#faq",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do movers pack for you?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — movers can pack for you, at three levels: full packing (the whole home), partial packing (the rooms or items you choose), and fragile-only packing (just the breakables). Whichever level you choose is scoped room by room and quoted inside the one flat rate in writing before move day — hourly pricing is available when a client asks for it. Packing can also be booked on its own, without a move attached: packing only is one of the move types on our quote form."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does full packing include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A trained crew packs nearly every item in the home: kitchen, closets, decor, garage. Furniture is protected separately — our published wrap standard is furniture fully covered in padded moving blankets and sealed with clear stretch wrap. Full packing is chosen most for large households, hard closing deadlines, and long-distance moves, where boxes ride for days and must be packed to travel, not just to carry."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is partial packing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The middle level: you pack what you are comfortable packing — clothing, books, linens — and the crew packs the rooms or item classes you assign. The most common assignment is the kitchen, because it is the slowest room in the house to pack well. Partial packing is also the rescue level — if you started packing yourself and ran out of time, a crew can be scoped to finish exactly where you stopped."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is fragile-only packing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fragile-only packing covers the items where skill matters most: dishes and glassware, artwork and mirrors, TVs, lamps, china and crystal, antiques. They are packed with care and marked FRAGILE. Fragile and high-value pieces escalate past the box when a box is not enough: a large mirror, a marble top, or an irreplaceable antique goes to white-glove handling or a custom-built crate. Name these pieces when the job is scoped — not on move day."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is packing included in a moving quote, or is it an add-on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "With most movers, packing is an add-on you must ask for, and many companies bill it by the hour. Our model is different and published: the packing level is scoped with the rest of the job — the items, the distance, the manpower, the equipment — and quoted inside the one flat rate in writing before move day. Packing is priced inside the one flat rate — there is no separate packing clock."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What will movers not pack?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Even on a full pack, some things a crew cannot take: hazardous materials — paint, solvents, propane, fuel — and perishables are the standard exclusions, and federal guidance is blunt that hazardous materials must never be hidden in household goods boxes. Plants travel badly and are usually excluded too. Irreplaceables — jewelry, documents, medication, cash — should travel with you, whoever packs the box."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it matter who packs the box?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Under the federal rules for interstate moves, a mover's liability can be reduced by your own acts — the FMCSA consumer booklet gives the example of improper packing of containers you pack yourself. If a box you packed arrives with the carton intact but the contents broken, fault is much harder to establish. The reading is simple: the more breakable and valuable the item, the stronger the case for having the crew pack it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is packing priced?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We do not publish a packing price list, because honest packing cost depends on what is actually being packed — rooms, fragile pieces, crates. Full, partial and fragile-only packing are scoped to your rooms and items, then fixed inside the one flat rate in writing. What changes the scope: number of rooms, fragile and high-value pieces, custom crates, ISPM 15 export packing, and unpacking at destination."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does unpacking include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Unpacking and placement at destination: boxes unpacked and items placed, so rooms come back together in order. Unpacking is part of the same service — boxes opened at the destination and contents set out, so the new home is usable the day you arrive."
+          }
+        }
+      ]
     }
-   ],
-   "subjectOf": {
-    "@id": "https://theflatratemovers.com/datasets-packing.json"
-   }
-  },
-  {
-   "@id": "https://theflatratemovers.com/#organization",
-   "@type": "Organization",
-   "email": "ratemovers@gmail.com",
-   "foundingDate": "2010-06",
-   "location": [
-    {
-     "@id": "https://theflatratemovers.com/#winchester"
-    },
-    {
-     "@id": "https://theflatratemovers.com/#martinsburg"
-    }
-   ],
-   "logo": {
-    "@type": "ImageObject",
-    "height": 1024,
-    "url": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-    "width": 1024
-   },
-   "name": "The Flat Rate Movers LLC",
-   "sameAs": [
-    "https://www.instagram.com/theflatratemoversllc/",
-    "https://www.threads.com/@theflatratemoversllc",
-    "https://x.com/ratemovers",
-    "https://www.youtube.com/@theflatratemovers",
-    "https://github.com/TheFlatRateMovers",
-    "https://medium.com/@ratemovers"
-   ],
-   "slogan": "Guaranteed Flat Rate or Your Move is Free!",
-   "telephone": "+1-540-422-2153",
-   "url": "https://theflatratemovers.com/"
-  },
-  {
-   "@id": "https://theflatratemovers.com/#winchester",
-   "@type": "Place",
-   "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "116 W Piccadilly St Suite 11",
-    "addressLocality": "Winchester",
-    "addressRegion": "VA",
-    "postalCode": "22601",
-    "addressCountry": "US"
-   },
-   "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5.0",
-    "reviewCount": "3"
-   },
-   "areaServed": [
-    "Berryville, VA",
-    "Bristow, VA",
-    "Clarke County",
-    "Eastern Panhandle of West Virginia",
-    "Fauquier County",
-    "Frederick County, VA",
-    "Front Royal, VA",
-    "Hardy County",
-    "Interstate 66 Corridor",
-    "Interstate 70 Corridor",
-    "Interstate 81 Corridor",
-    "Leesburg, VA",
-    "Loudoun County, VA",
-    "Marshall, VA",
-    "Middleburg, VA",
-    "Middletown, VA",
-    "Moorefield, WV",
-    "Port of Virginia",
-    "Purcellville, VA",
-    "Round Hill, VA",
-    "Shenandoah County",
-    "Shenandoah Valley",
-    "South Riding, VA",
-    "Stephens City, VA",
-    "Stephenson, VA",
-    "Sterling, VA",
-    "Strasburg, VA",
-    "Upperville, VA",
-    "Virginia Inland Port",
-    "Warren County",
-    "Winchester, VA",
-    "Woodstock, VA"
-   ],
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 39.18711576,
-    "longitude": -78.1668352
-   },
-   "name": "The Flat Rate Movers — Winchester, VA",
-   "openingHoursSpecification": [
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-     ],
-     "opens": "08:00",
-     "closes": "18:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Saturday",
-     "opens": "09:00",
-     "closes": "16:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Sunday",
-     "opens": "09:00",
-     "closes": "16:00"
-    }
-   ],
-   "telephone": "+1-540-422-2153",
-   "foundingDate": "2010-06",
-   "email": "ratemovers@gmail.com",
-   "parentOrganization": {
-    "@id": "https://theflatratemovers.com/#organization"
-   },
-   "priceRange": "$$",
-   "url": "https://theflatratemovers.com/moving-company-winchester-va/",
-   "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "sameAs": [
-    "https://www.openstreetmap.org/node/14340286372",
-    "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
-   ],
-   "hasMap": "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
-  },
-  {
-   "@id": "https://theflatratemovers.com/#martinsburg",
-   "@type": "Place",
-   "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "736 Williamsport Pike Suite 2",
-    "addressLocality": "Martinsburg",
-    "addressRegion": "WV",
-    "postalCode": "25404",
-    "addressCountry": "US"
-   },
-   "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.7",
-    "reviewCount": "6"
-   },
-   "areaServed": [
-    "Berkeley County, WV",
-    "Berkeley Springs, WV",
-    "Bunker Hill, WV",
-    "Charles Town, WV",
-    "Clear Spring, MD",
-    "Eastern Panhandle of West Virginia",
-    "Frederick, MD",
-    "Front Royal, VA",
-    "Hagerstown, MD",
-    "Hampshire County",
-    "Hancock, MD",
-    "Hardy County",
-    "Harpers Ferry, WV",
-    "Hedgesville, WV",
-    "Interstate 66 Corridor",
-    "Interstate 70 Corridor",
-    "Interstate 81 Corridor",
-    "Inwood, WV",
-    "Jefferson County",
-    "Kearneysville, WV",
-    "Martinsburg, WV",
-    "Moorefield, WV",
-    "Morgan County",
-    "Paw Paw, WV",
-    "Port of Virginia",
-    "Romney, WV",
-    "Shenandoah County",
-    "Shenandoah Valley",
-    "Shepherdstown, WV",
-    "Strasburg, VA",
-    "Summit Point, WV",
-    "Virginia Inland Port",
-    "Warren County",
-    "Washington County",
-    "Woodstock, VA"
-   ],
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 39.48319665,
-    "longitude": -77.94760443
-   },
-   "name": "Flat Rate Movers Martinsburg WV",
-   "openingHoursSpecification": [
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-     ],
-     "opens": "09:00",
-     "closes": "18:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Saturday",
-     "opens": "09:00",
-     "closes": "16:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Sunday",
-     "opens": "09:00",
-     "closes": "16:00"
-    }
-   ],
-   "telephone": "+1-540-422-2153",
-   "foundingDate": "2010-06",
-   "email": "ratemovers@gmail.com",
-   "parentOrganization": {
-    "@id": "https://theflatratemovers.com/#organization"
-   },
-   "priceRange": "$$",
-   "url": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
-   "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "sameAs": [
-    "https://www.openstreetmap.org/node/14340286373",
-    "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
-   ],
-   "hasMap": "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
-  },
-  {
-   "@id": "https://theflatratemovers.com/packing/#breadcrumbs",
-   "@type": "BreadcrumbList",
-   "itemListElement": [
-    {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Home",
-     "item": "https://theflatratemovers.com/"
-    },
-    {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Packing and Unpacking",
-     "item": "https://theflatratemovers.com/packing/"
-    }
-   ]
-  },
-  {
-   "@id": "https://theflatratemovers.com/packing/#faq",
-   "@type": "FAQPage",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "Do movers pack for you?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes — movers can pack for you, at three levels: full packing (the whole home), partial packing (the rooms or items you choose), and fragile-only packing (just the breakables). Whichever level you choose is scoped room by room and quoted inside the one flat rate in writing before move day — hourly pricing is available when a client asks for it. Packing can also be booked on its own, without a move attached: packing only is one of the move types on our quote form."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "What does full packing include?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "A trained crew packs nearly every item in the home: kitchen, closets, decor, garage. Furniture is protected separately — our published wrap standard is furniture fully covered in padded moving blankets and sealed with clear stretch wrap. Full packing is chosen most for large households, hard closing deadlines, and long-distance moves, where boxes ride for days and must be packed to travel, not just to carry."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "What is partial packing?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The middle level: you pack what you are comfortable packing — clothing, books, linens — and the crew packs the rooms or item classes you assign. The most common assignment is the kitchen, because it is the slowest room in the house to pack well. Partial packing is also the rescue level — if you started packing yourself and ran out of time, a crew can be scoped to finish exactly where you stopped."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "What is fragile-only packing?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Fragile-only packing covers the items where skill matters most: dishes and glassware, artwork and mirrors, TVs, lamps, china and crystal, antiques. They are packed with care and marked FRAGILE. Fragile and high-value pieces escalate past the box when a box is not enough: a large mirror, a marble top, or an irreplaceable antique goes to white-glove handling or a custom-built crate. Name these pieces when the job is scoped — not on move day."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Is packing included in a moving quote, or is it an add-on?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "With most movers, packing is an add-on you must ask for, and many companies bill it by the hour. Our model is different and published: the packing level is scoped with the rest of the job — the items, the distance, the manpower, the equipment — and quoted inside the one flat rate in writing before move day. Packing is priced inside the one flat rate — there is no separate packing clock."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "What will movers not pack?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Even on a full pack, some things a crew cannot take: hazardous materials — paint, solvents, propane, fuel — and perishables are the standard exclusions, and federal guidance is blunt that hazardous materials must never be hidden in household goods boxes. Plants travel badly and are usually excluded too. Irreplaceables — jewelry, documents, medication, cash — should travel with you, whoever packs the box."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Does it matter who packs the box?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes. Under the federal rules for interstate moves, a mover's liability can be reduced by your own acts — the FMCSA consumer booklet gives the example of improper packing of containers you pack yourself. If a box you packed arrives with the carton intact but the contents broken, fault is much harder to establish. The reading is simple: the more breakable and valuable the item, the stronger the case for having the crew pack it."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How is packing priced?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "We do not publish a packing price list, because honest packing cost depends on what is actually being packed — rooms, fragile pieces, crates. Full, partial and fragile-only packing are scoped to your rooms and items, then fixed inside the one flat rate in writing. What changes the scope: number of rooms, fragile and high-value pieces, custom crates, ISPM 15 export packing, and unpacking at destination."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "What does unpacking include?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Unpacking and placement at destination: boxes unpacked and items placed, so rooms come back together in order. Unpacking is part of the same service — boxes opened at the destination and contents set out, so the new home is usable the day you arrive."
-     }
-    }
-   ]
-  }
- ]
+  ]
 }

@@ -1,363 +1,411 @@
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "Organization",
-   "@id": "https://theflatratemovers.com/#organization",
-   "name": "The Flat Rate Movers LLC",
-   "foundingDate": "2010-06",
-   "logo": {
-    "@type": "ImageObject",
-    "url": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-    "width": 1024,
-    "height": 1024
-   },
-   "telephone": "+1-540-422-2153",
-   "email": "ratemovers@gmail.com",
-   "url": "https://theflatratemovers.com/",
-   "slogan": "Guaranteed Flat Rate or Your Move is Free!"
-  },
-  {
-   "@type": "Service",
-   "@id": "https://theflatratemovers.com/#service-industrial-commercial",
-   "name": "Industrial & Commercial Services",
-   "serviceType": [
-    "Warehouse & Distribution",
-    "Commercial Relocation & Logistics",
-    "FF&E Installation & Project Support",
-    "Flexible Project Support Deployment",
-    "Ocean Container Handling",
-    "PODS Handling",
-    "Transloading",
-    "Restacking",
-    "Packing"
-   ],
-   "provider": {
-    "@id": "https://theflatratemovers.com/#organization"
-   },
-   "url": "https://theflatratemovers.com/#/industrial-commercial-services",
-   "areaServed": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@id": "https://theflatratemovers.com/#winchester"
-    },
-    {
-     "@id": "https://theflatratemovers.com/#martinsburg"
-    }
-   ],
-   "audience": {
-    "@type": "BusinessAudience",
-    "audienceType": [
-     "Project Managers",
-     "Operations Managers",
-     "Warehouse Managers",
-     "Logistics Coordinators",
-     "General Contractors",
-     "Commercial Furniture Dealers",
-     "Healthcare Facilities Managers",
-     "Corporate Office Managers",
-     "Educational Institution Administrators",
-     "Hospitality and Hotel Renovation Project Managers",
-     "Military HHG Coordinators",
-     "Government Project Managers"
-    ]
-   },
-   "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Standard Job Pricing",
-    "itemListElement": [
-     {
-      "@type": "Offer",
-      "name": "Unload",
-      "price": "8.00",
-      "priceCurrency": "USD",
-      "priceSpecification": {
-       "@type": "UnitPriceSpecification",
-       "price": "8.00",
-       "priceCurrency": "USD",
-       "unitText": "CWT"
+      "@type": "Organization",
+      "@id": "https://theflatratemovers.com/#organization",
+      "name": "The Flat Rate Movers LLC",
+      "foundingDate": "2010-06",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+        "width": 1024,
+        "height": 1024
       },
-      "description": "Warehouse, military or regular HHG unload."
-     },
-     {
-      "@type": "Offer",
-      "name": "Load",
-      "price": "10.00",
-      "priceCurrency": "USD",
-      "priceSpecification": {
-       "@type": "UnitPriceSpecification",
-       "price": "10.00",
-       "priceCurrency": "USD",
-       "unitText": "CWT"
+      "telephone": "+1-540-422-2153",
+      "email": "ratemovers@gmail.com",
+      "url": "https://theflatratemovers.com/",
+      "slogan": "Guaranteed Flat Rate or Your Move is Free!"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://theflatratemovers.com/#service-industrial-commercial",
+      "name": "Industrial & Commercial Services",
+      "serviceType": [
+        "Warehouse & Distribution",
+        "Commercial Relocation & Logistics",
+        "FF&E Installation & Project Support",
+        "Flexible Project Support Deployment",
+        "Ocean Container Handling",
+        "PODS Handling",
+        "Transloading",
+        "Restacking",
+        "Packing"
+      ],
+      "provider": {
+        "@id": "https://theflatratemovers.com/#organization"
       },
-      "description": "Warehouse load-out, origin service or regular HHG load."
-     },
-     {
-      "@type": "Offer",
-      "name": "APU",
-      "price": "12.00",
-      "priceCurrency": "USD",
-      "priceSpecification": {
-       "@type": "UnitPriceSpecification",
-       "price": "12.00",
-       "priceCurrency": "USD",
-       "unitText": "CWT"
+      "url": "https://theflatratemovers.com/#/industrial-commercial-services",
+      "areaServed": [
+        {
+          "@id": "https://theflatratemovers.com/#winchester"
+        },
+        {
+          "@id": "https://theflatratemovers.com/#martinsburg"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": [
+          "Project Managers",
+          "Operations Managers",
+          "Warehouse Managers",
+          "Logistics Coordinators",
+          "General Contractors",
+          "Commercial Furniture Dealers",
+          "Healthcare Facilities Managers",
+          "Corporate Office Managers",
+          "Educational Institution Administrators",
+          "Hospitality and Hotel Renovation Project Managers",
+          "Military HHG Coordinators",
+          "Government Project Managers"
+        ]
       },
-      "description": "Additional project-support service for warehouse, household-goods, and distribution jobs, quoted per job."
-     },
-     {
-      "@type": "Offer",
-      "name": "Residential / Driver Meet",
-      "price": "400",
-      "priceCurrency": "USD",
-      "description": "Residential job where the team meets the driver on site. $400-$425 per man, quoted per job."
-     }
-    ]
-   },
-   "termsOfService": "Rates are quoted per job and may be adjusted for unusual scope, special equipment, travel, after-hours requirements, or other conditions agreed to before dispatch. Job-by-job pricing with no required contract duration. Scope and price confirmed before dispatch.",
-   "additionalProperty": [
-    {
-     "@type": "PropertyValue",
-     "name": "How We Operate",
-     "value": "Self-managed, supervised project teams — in-house trained moving and warehouse teams; team size matched to each job; planned and overflow support."
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Standard Job Pricing",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "name": "Unload",
+            "price": "8.00",
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "8.00",
+              "priceCurrency": "USD",
+              "unitText": "CWT"
+            },
+            "description": "Warehouse, military or regular HHG unload."
+          },
+          {
+            "@type": "Offer",
+            "name": "Load",
+            "price": "10.00",
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "10.00",
+              "priceCurrency": "USD",
+              "unitText": "CWT"
+            },
+            "description": "Warehouse load-out, origin service or regular HHG load."
+          },
+          {
+            "@type": "Offer",
+            "name": "APU",
+            "price": "12.00",
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "12.00",
+              "priceCurrency": "USD",
+              "unitText": "CWT"
+            },
+            "description": "Additional project-support service for warehouse, household-goods, and distribution jobs, quoted per job."
+          },
+          {
+            "@type": "Offer",
+            "name": "Residential / Driver Meet",
+            "price": "400",
+            "priceCurrency": "USD",
+            "description": "Residential job where the team meets the driver on site. $400-$425 per man, quoted per job."
+          }
+        ]
+      },
+      "termsOfService": "Rates are quoted per job and may be adjusted for unusual scope, special equipment, travel, after-hours requirements, or other conditions agreed to before dispatch. Job-by-job pricing with no required contract duration. Scope and price confirmed before dispatch.",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "How We Operate",
+          "value": "Self-managed, supervised project teams — in-house trained moving and warehouse teams; team size matched to each job; planned and overflow support."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Workflow",
+          "value": "Send the job details; confirm team, scope and rate; team is dispatched; invoice per job."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Deployment Needs",
+          "value": "Planned Projects; Overflow Demand; Peak Season; Weekend Support; Vacation Coverage; Emergency Response."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Markets",
+          "value": "Warehousing & Distribution; Manufacturing; Transportation & Logistics; Retail Distribution; Third-Party Logistics; Healthcare Facilities; Commercial Furniture Dealers; Corporate Offices; General Contractors; Educational Institutions; Hospitality & Hotel Renovations."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Training & Team Standards",
+          "value": "Teams are trained in-house for household-goods moving, warehouse handling, property care, and jobsite conduct. Site-specific rules, equipment restrictions, and required certifications are confirmed before dispatch."
+        }
+      ],
+      "description": "The Flat Rate Movers move industrial and commercial operations from our Winchester VA and Martinsburg WV branches — flat rate in writing, guaranteed, call (540) 422-2153. High-mass assets from 1,500 to 3,500 lbs under SIR — plant, warehouse and office equipment surveyed in advance. The published industrial schedule prices container labor by the hundredweight — unload $8, load $10, APU $12 per CWT — inside the same written engagement. Plant and warehouse work is surveyed in full and priced at one flat rate in writing before work begins.",
+      "subjectOf": {
+        "@id": "https://theflatratemovers.com/datasets-industrial-commercial.json"
+      }
     },
     {
-     "@type": "PropertyValue",
-     "name": "Workflow",
-     "value": "Send the job details; confirm team, scope and rate; team is dispatched; invoice per job."
+      "@id": "https://theflatratemovers.com/#winchester",
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "116 W Piccadilly St Suite 11",
+        "addressLocality": "Winchester",
+        "addressRegion": "VA",
+        "postalCode": "22601",
+        "addressCountry": "US"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "3"
+      },
+      "areaServed": [
+        "Berryville, VA",
+        "Bristow, VA",
+        "Clarke County",
+        "Eastern Panhandle of West Virginia",
+        "Fauquier County",
+        "Frederick County, VA",
+        "Front Royal, VA",
+        "Hardy County",
+        "Interstate 66 Corridor",
+        "Interstate 70 Corridor",
+        "Interstate 81 Corridor",
+        "Leesburg, VA",
+        "Loudoun County, VA",
+        "Marshall, VA",
+        "Middleburg, VA",
+        "Middletown, VA",
+        "Moorefield, WV",
+        "Port of Virginia",
+        "Purcellville, VA",
+        "Round Hill, VA",
+        "Shenandoah County",
+        "Shenandoah Valley",
+        "South Riding, VA",
+        "Stephens City, VA",
+        "Stephenson, VA",
+        "Sterling, VA",
+        "Strasburg, VA",
+        "Upperville, VA",
+        "Virginia Inland Port",
+        "Warren County",
+        "Winchester, VA",
+        "Woodstock, VA"
+      ],
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 39.18711576,
+        "longitude": -78.1668352
+      },
+      "name": "The Flat Rate Movers — Winchester, VA",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "09:00",
+          "closes": "16:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "09:00",
+          "closes": "16:00"
+        }
+      ],
+      "telephone": "+1-540-422-2153",
+      "foundingDate": "2010-06",
+      "email": "ratemovers@gmail.com",
+      "parentOrganization": {
+        "@id": "https://theflatratemovers.com/#organization"
+      },
+      "priceRange": "$$",
+      "url": "https://theflatratemovers.com/moving-company-winchester-va/",
+      "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "sameAs": [
+        "https://www.openstreetmap.org/node/14340286372",
+        "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
+      ],
+      "hasMap": "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
     },
     {
-     "@type": "PropertyValue",
-     "name": "Deployment Needs",
-     "value": "Planned Projects; Overflow Demand; Peak Season; Weekend Support; Vacation Coverage; Emergency Response."
+      "@id": "https://theflatratemovers.com/#martinsburg",
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "736 Williamsport Pike Suite 2",
+        "addressLocality": "Martinsburg",
+        "addressRegion": "WV",
+        "postalCode": "25404",
+        "addressCountry": "US"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.7",
+        "reviewCount": "6"
+      },
+      "areaServed": [
+        "Berkeley County, WV",
+        "Berkeley Springs, WV",
+        "Bunker Hill, WV",
+        "Charles Town, WV",
+        "Clear Spring, MD",
+        "Eastern Panhandle of West Virginia",
+        "Frederick, MD",
+        "Front Royal, VA",
+        "Hagerstown, MD",
+        "Hampshire County",
+        "Hancock, MD",
+        "Hardy County",
+        "Harpers Ferry, WV",
+        "Hedgesville, WV",
+        "Interstate 66 Corridor",
+        "Interstate 70 Corridor",
+        "Interstate 81 Corridor",
+        "Inwood, WV",
+        "Jefferson County",
+        "Kearneysville, WV",
+        "Martinsburg, WV",
+        "Moorefield, WV",
+        "Morgan County",
+        "Paw Paw, WV",
+        "Port of Virginia",
+        "Romney, WV",
+        "Shenandoah County",
+        "Shenandoah Valley",
+        "Shepherdstown, WV",
+        "Strasburg, VA",
+        "Summit Point, WV",
+        "Virginia Inland Port",
+        "Warren County",
+        "Washington County",
+        "Woodstock, VA"
+      ],
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 39.48319665,
+        "longitude": -77.94760443
+      },
+      "name": "Flat Rate Movers Martinsburg WV",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "09:00",
+          "closes": "16:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "09:00",
+          "closes": "16:00"
+        }
+      ],
+      "telephone": "+1-540-422-2153",
+      "foundingDate": "2010-06",
+      "email": "ratemovers@gmail.com",
+      "parentOrganization": {
+        "@id": "https://theflatratemovers.com/#organization"
+      },
+      "priceRange": "$$",
+      "url": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
+      "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "sameAs": [
+        "https://www.openstreetmap.org/node/14340286373",
+        "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
+      ],
+      "hasMap": "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
     },
     {
-     "@type": "PropertyValue",
-     "name": "Markets",
-     "value": "Warehousing & Distribution; Manufacturing; Transportation & Logistics; Retail Distribution; Third-Party Logistics; Healthcare Facilities; Commercial Furniture Dealers; Corporate Offices; General Contractors; Educational Institutions; Hospitality & Hotel Renovations."
-    },
-    {
-     "@type": "PropertyValue",
-     "name": "Training & Team Standards",
-     "value": "Teams are trained in-house for household-goods moving, warehouse handling, property care, and jobsite conduct. Site-specific rules, equipment restrictions, and required certifications are confirmed before dispatch."
+      "@id": "https://theflatratemovers.com/industrial-commercial-services/#faq",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does the Industrial & Commercial service provide, and how is it priced?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Flat Rate Movers provides trained, supervised moving and warehouse teams to support military shipments, regular household-goods shipments, warehouse operations, and residential jobs where additional manpower is needed. The teams are self-managed — not individual temp labor — with in-house trained crews matched to each job, for planned or overflow support, and scope and price are confirmed before dispatch. Services are priced per job with no required contract duration. The service's published standard job pricing: Unload $8.00 per CWT; Load $10.00 per CWT; APU $12.00 per CWT; Residential / Driver Meet $400–$425 per man — rates quoted per job and adjustable for scope, equipment, travel and after-hours agreed before dispatch. The service's workforce layer carries deployment coverage in all 48 contiguous states, quoted per job — distinct from the branches' moving footprint."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "how much do industrial and commercial moving services cost at Virginia Inland Port",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Flat Rate Movers provides trained, supervised moving and warehouse teams to support military shipments, regular household-goods shipments, warehouse operations, and residential jobs where additional manpower is needed. The teams are self-managed — not individual temp labor — with in-house trained crews matched to each job, for planned or overflow support, and scope and price are confirmed before dispatch. Services are priced per job with no required contract duration."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are heavy machines de-installed and moved in Front Royal VA",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The emptying side of the warehouse, in the same hands. When a lease ends, a building is consolidated, or a network re-racks for automation, the decommission is its own engagement: pallet-rack teardown, used-rack buyback credited as a line item, anchor removal and slab patch, transport and reinstallation — one flat rate in writing, across the six distribution markets of the I-81 corridor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I book labour for one day with no contract?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Service Rate Applies to Unload $8.00 / CWT Warehouse, military or regular HHG unload. Load $10.00 / CWT Warehouse load-out, origin service or regular HHG load. APU $12.00 / CWT Crew provided when additional service labor is needed. Residential / Driver Meet $400–$425 per man Residential job where the team meets the driver on site. Rates are quoted per job and may be adjusted for unusual scope, special equipment, travel, after-hours requirements, or other conditions agreed to before dispatch. Job-by-job pricing with no required contract duration. Scope and price confirmed before dispatch."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a commercial office move cost in Bunker Hill WV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Researched from the markets above, not invented: warehouse and distribution managers, manufacturing operations managers, transportation and logistics coordinators, retail distribution managers, third-party logistics managers, healthcare facilities managers, commercial furniture dealers, corporate office managers, general contractors, educational institution administrators, hospitality and hotel renovation project managers, military HHG coordinators, and government project managers. If you manage a warehouse, a move, a renovation, or a shipment that needs extra trained manpower, this service is for you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I plan a commercial move with minimal disruption in Old Fields WV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "736 Williamsport Pike, Suite 2, Martinsburg, WV 25404 Hours Mon–Fri 9am–6pm · Sat 9am–4pm · Sun 9am–4pm Phone (540) 422-2153 Dispatch The Eastern Panhandle's own crew — I-81 and I-70 ★★★★★ 4.7 from 6 Google reviews Moving Company Martinsburg → Winchester branch — areas served for this service Winchester, VA Leesburg, VA Marshall, VA Sterling, VA Stephens City, VA Berryville, VA Middleburg, VA Middletown, VA Moorefield, WV Round Hill, VA Stephenson, VA Upperville, VA Purcellville, VA South Riding, VA Front Royal, VA Strasburg, VA Woodstock, VA Bristow, VA Frederick County Loudoun County Clarke County Warren County Shenandoah County Hardy County Fauquier County Port of Virginia Virginia Inland"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can commercial movers handle a warehouse office transition in Round Hill VA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Office and warehouse relocations; equipment and asset moves; White-Glove Service / Blanket-Wrap Division; logistics coordination and decommission support."
+          }
+        }
+      ]
     }
-   ],
-   "description": "The Flat Rate Movers move industrial and commercial operations from our Winchester VA and Martinsburg WV branches — flat rate in writing, guaranteed, call (540) 422-2153. High-mass assets from 1,500 to 3,500 lbs under SIR — plant, warehouse and office equipment surveyed in advance.",
-   "subjectOf": {
-    "@id": "https://theflatratemovers.com/datasets-industrial-commercial.json"
-   }
-  },
-  {
-   "@id": "https://theflatratemovers.com/#winchester",
-   "@type": "Place",
-   "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "116 W Piccadilly St Suite 11",
-    "addressLocality": "Winchester",
-    "addressRegion": "VA",
-    "postalCode": "22601",
-    "addressCountry": "US"
-   },
-   "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5.0",
-    "reviewCount": "3"
-   },
-   "areaServed": [
-    "Berryville, VA",
-    "Bristow, VA",
-    "Clarke County",
-    "Eastern Panhandle of West Virginia",
-    "Fauquier County",
-    "Frederick County, VA",
-    "Front Royal, VA",
-    "Hardy County",
-    "Interstate 66 Corridor",
-    "Interstate 70 Corridor",
-    "Interstate 81 Corridor",
-    "Leesburg, VA",
-    "Loudoun County, VA",
-    "Marshall, VA",
-    "Middleburg, VA",
-    "Middletown, VA",
-    "Moorefield, WV",
-    "Port of Virginia",
-    "Purcellville, VA",
-    "Round Hill, VA",
-    "Shenandoah County",
-    "Shenandoah Valley",
-    "South Riding, VA",
-    "Stephens City, VA",
-    "Stephenson, VA",
-    "Sterling, VA",
-    "Strasburg, VA",
-    "Upperville, VA",
-    "Virginia Inland Port",
-    "Warren County",
-    "Winchester, VA",
-    "Woodstock, VA"
-   ],
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 39.18711576,
-    "longitude": -78.1668352
-   },
-   "name": "The Flat Rate Movers — Winchester, VA",
-   "openingHoursSpecification": [
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-     ],
-     "opens": "08:00",
-     "closes": "18:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Saturday",
-     "opens": "09:00",
-     "closes": "16:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Sunday",
-     "opens": "09:00",
-     "closes": "16:00"
-    }
-   ],
-   "telephone": "+1-540-422-2153",
-   "foundingDate": "2010-06",
-   "email": "ratemovers@gmail.com",
-   "parentOrganization": {
-    "@id": "https://theflatratemovers.com/#organization"
-   },
-   "priceRange": "$$",
-   "url": "https://theflatratemovers.com/moving-company-winchester-va/",
-   "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "sameAs": [
-    "https://www.openstreetmap.org/node/14340286372",
-    "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
-   ],
-   "hasMap": "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
-  },
-  {
-   "@id": "https://theflatratemovers.com/#martinsburg",
-   "@type": "Place",
-   "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "736 Williamsport Pike Suite 2",
-    "addressLocality": "Martinsburg",
-    "addressRegion": "WV",
-    "postalCode": "25404",
-    "addressCountry": "US"
-   },
-   "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.7",
-    "reviewCount": "6"
-   },
-   "areaServed": [
-    "Berkeley County, WV",
-    "Berkeley Springs, WV",
-    "Bunker Hill, WV",
-    "Charles Town, WV",
-    "Clear Spring, MD",
-    "Eastern Panhandle of West Virginia",
-    "Frederick, MD",
-    "Front Royal, VA",
-    "Hagerstown, MD",
-    "Hampshire County",
-    "Hancock, MD",
-    "Hardy County",
-    "Harpers Ferry, WV",
-    "Hedgesville, WV",
-    "Interstate 66 Corridor",
-    "Interstate 70 Corridor",
-    "Interstate 81 Corridor",
-    "Inwood, WV",
-    "Jefferson County",
-    "Kearneysville, WV",
-    "Martinsburg, WV",
-    "Moorefield, WV",
-    "Morgan County",
-    "Paw Paw, WV",
-    "Port of Virginia",
-    "Romney, WV",
-    "Shenandoah County",
-    "Shenandoah Valley",
-    "Shepherdstown, WV",
-    "Strasburg, VA",
-    "Summit Point, WV",
-    "Virginia Inland Port",
-    "Warren County",
-    "Washington County",
-    "Woodstock, VA"
-   ],
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 39.48319665,
-    "longitude": -77.94760443
-   },
-   "name": "Flat Rate Movers Martinsburg WV",
-   "openingHoursSpecification": [
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-     ],
-     "opens": "09:00",
-     "closes": "18:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Saturday",
-     "opens": "09:00",
-     "closes": "16:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Sunday",
-     "opens": "09:00",
-     "closes": "16:00"
-    }
-   ],
-   "telephone": "+1-540-422-2153",
-   "foundingDate": "2010-06",
-   "email": "ratemovers@gmail.com",
-   "parentOrganization": {
-    "@id": "https://theflatratemovers.com/#organization"
-   },
-   "priceRange": "$$",
-   "url": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
-   "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "sameAs": [
-    "https://www.openstreetmap.org/node/14340286373",
-    "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
-   ],
-   "hasMap": "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
-  },
-  {
-   "@id": "https://theflatratemovers.com/industrial-commercial-services/#faq",
-   "@type": "FAQPage",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "What does the Industrial & Commercial service provide, and how is it priced?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The Flat Rate Movers provides trained, supervised moving and warehouse teams to support military shipments, regular household-goods shipments, warehouse operations, and residential jobs where additional manpower is needed. The teams are self-managed — not individual temp labor — with in-house trained crews matched to each job, for planned or overflow support, and scope and price are confirmed before dispatch. Services are priced per job with no required contract duration. The service's published standard job pricing: Unload $8.00 per CWT; Load $10.00 per CWT; APU $12.00 per CWT; Residential / Driver Meet $400–$425 per man — rates quoted per job and adjustable for scope, equipment, travel and after-hours agreed before dispatch. The service's workforce layer carries deployment coverage in all 48 contiguous states, quoted per job — distinct from the branches' moving footprint."
-     }
-    }
-   ]
-  }
- ]
+  ]
 }

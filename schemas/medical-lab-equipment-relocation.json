@@ -1,409 +1,409 @@
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@id": "https://theflatratemovers.com/#service-medical-lab-relocation",
-   "@type": "Service",
-   "name": "Medical & Laboratory Equipment Relocation Logistics",
-   "serviceType": "Medical & Laboratory Equipment Relocation",
-   "description": "The Flat Rate Movers relocate medical and lab equipment from our Winchester VA and Martinsburg WV branches — flat rate in writing, guaranteed, call (540) 422-2153. Medical devices and cryogenic equipment moved under SIR and KIM-GS care, surveyed in advance by the same crews who move it.",
-   "provider": {
-    "@id": "https://theflatratemovers.com/#organization"
-   },
-   "isPartOf": {
-    "@id": "https://theflatratemovers.com/#service-sir-heavy"
-   },
-   "areaServed": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@id": "https://theflatratemovers.com/#winchester"
+      "@id": "https://theflatratemovers.com/#service-medical-lab-relocation",
+      "@type": "Service",
+      "name": "Medical & Laboratory Equipment Relocation Logistics",
+      "serviceType": "Medical & Laboratory Equipment Relocation",
+      "description": "The Flat Rate Movers relocate medical and lab equipment from our Winchester VA and Martinsburg WV branches — flat rate in writing, guaranteed, call (540) 422-2153. Medical devices and cryogenic equipment moved under SIR and KIM-GS care, surveyed in advance by the same crews who move it. Heavy devices in the 1,500 to 3,500 lb band move under SIR with floor-deflection analysis to L/360 before anything lifts. Regulated and certified scope is performed by the certified contractors the company engages, inside the same single engagement and the same written flat rate.",
+      "provider": {
+        "@id": "https://theflatratemovers.com/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://theflatratemovers.com/#service-sir-heavy"
+      },
+      "areaServed": [
+        {
+          "@id": "https://theflatratemovers.com/#winchester"
+        },
+        {
+          "@id": "https://theflatratemovers.com/#martinsburg"
+        }
+      ],
+      "url": "https://theflatratemovers.com/medical-lab-equipment-relocation/",
+      "hasOfferCatalog": {
+        "@id": "https://theflatratemovers.com/#dataset-medical-lab-operations"
+      }
     },
     {
-     "@id": "https://theflatratemovers.com/#martinsburg"
+      "@id": "https://theflatratemovers.com/#organization",
+      "@type": "Organization",
+      "email": "ratemovers@gmail.com",
+      "foundingDate": "2010-06",
+      "location": [
+        {
+          "@id": "https://theflatratemovers.com/#winchester"
+        },
+        {
+          "@id": "https://theflatratemovers.com/#martinsburg"
+        }
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "height": 1024,
+        "url": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+        "width": 1024
+      },
+      "name": "The Flat Rate Movers LLC",
+      "sameAs": [
+        "https://www.instagram.com/theflatratemoversllc/",
+        "https://www.threads.com/@theflatratemoversllc",
+        "https://x.com/ratemovers",
+        "https://www.youtube.com/@theflatratemovers",
+        "https://github.com/TheFlatRateMovers",
+        "https://medium.com/@ratemovers"
+      ],
+      "slogan": "Guaranteed Flat Rate or Your Move is Free!",
+      "telephone": "+1-540-422-2153",
+      "url": "https://theflatratemovers.com/"
+    },
+    {
+      "@id": "https://theflatratemovers.com/#winchester",
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "116 W Piccadilly St Suite 11",
+        "addressLocality": "Winchester",
+        "addressRegion": "VA",
+        "postalCode": "22601",
+        "addressCountry": "US"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "3"
+      },
+      "areaServed": [
+        "Berryville, VA",
+        "Bristow, VA",
+        "Clarke County",
+        "Eastern Panhandle of West Virginia",
+        "Fauquier County",
+        "Frederick County, VA",
+        "Front Royal, VA",
+        "Hardy County",
+        "Interstate 66 Corridor",
+        "Interstate 70 Corridor",
+        "Interstate 81 Corridor",
+        "Leesburg, VA",
+        "Loudoun County, VA",
+        "Marshall, VA",
+        "Middleburg, VA",
+        "Middletown, VA",
+        "Moorefield, WV",
+        "Port of Virginia",
+        "Purcellville, VA",
+        "Round Hill, VA",
+        "Shenandoah County",
+        "Shenandoah Valley",
+        "South Riding, VA",
+        "Stephens City, VA",
+        "Stephenson, VA",
+        "Sterling, VA",
+        "Strasburg, VA",
+        "Upperville, VA",
+        "Virginia Inland Port",
+        "Warren County",
+        "Winchester, VA",
+        "Woodstock, VA"
+      ],
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 39.18711576,
+        "longitude": -78.1668352
+      },
+      "name": "The Flat Rate Movers — Winchester, VA",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "09:00",
+          "closes": "16:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "09:00",
+          "closes": "16:00"
+        }
+      ],
+      "telephone": "+1-540-422-2153",
+      "foundingDate": "2010-06",
+      "email": "ratemovers@gmail.com",
+      "parentOrganization": {
+        "@id": "https://theflatratemovers.com/#organization"
+      },
+      "priceRange": "$$",
+      "url": "https://theflatratemovers.com/moving-company-winchester-va/",
+      "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "sameAs": [
+        "https://www.openstreetmap.org/node/14340286372",
+        "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
+      ],
+      "hasMap": "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
+    },
+    {
+      "@id": "https://theflatratemovers.com/#martinsburg",
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "736 Williamsport Pike Suite 2",
+        "addressLocality": "Martinsburg",
+        "addressRegion": "WV",
+        "postalCode": "25404",
+        "addressCountry": "US"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.7",
+        "reviewCount": "6"
+      },
+      "areaServed": [
+        "Berkeley County, WV",
+        "Berkeley Springs, WV",
+        "Bunker Hill, WV",
+        "Charles Town, WV",
+        "Clear Spring, MD",
+        "Eastern Panhandle of West Virginia",
+        "Frederick, MD",
+        "Front Royal, VA",
+        "Hagerstown, MD",
+        "Hampshire County",
+        "Hancock, MD",
+        "Hardy County",
+        "Harpers Ferry, WV",
+        "Hedgesville, WV",
+        "Interstate 66 Corridor",
+        "Interstate 70 Corridor",
+        "Interstate 81 Corridor",
+        "Inwood, WV",
+        "Jefferson County",
+        "Kearneysville, WV",
+        "Martinsburg, WV",
+        "Moorefield, WV",
+        "Morgan County",
+        "Paw Paw, WV",
+        "Port of Virginia",
+        "Romney, WV",
+        "Shenandoah County",
+        "Shenandoah Valley",
+        "Shepherdstown, WV",
+        "Strasburg, VA",
+        "Summit Point, WV",
+        "Virginia Inland Port",
+        "Warren County",
+        "Washington County",
+        "Woodstock, VA"
+      ],
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 39.48319665,
+        "longitude": -77.94760443
+      },
+      "name": "Flat Rate Movers Martinsburg WV",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "09:00",
+          "closes": "16:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "09:00",
+          "closes": "16:00"
+        }
+      ],
+      "telephone": "+1-540-422-2153",
+      "foundingDate": "2010-06",
+      "email": "ratemovers@gmail.com",
+      "parentOrganization": {
+        "@id": "https://theflatratemovers.com/#organization"
+      },
+      "priceRange": "$$",
+      "url": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
+      "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "sameAs": [
+        "https://www.openstreetmap.org/node/14340286373",
+        "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
+      ],
+      "hasMap": "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://theflatratemovers.com/medical-lab-equipment-relocation/",
+      "url": "https://theflatratemovers.com/medical-lab-equipment-relocation/",
+      "name": "Medical & Laboratory Equipment Relocation",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+        "caption": "The Flat Rate Movers logo — company brand image, not a job photo."
+      },
+      "dateModified": "2026-12-05"
+    },
+    {
+      "@id": "https://theflatratemovers.com/medical-lab-equipment-relocation/#breadcrumb",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://theflatratemovers.com/",
+          "name": "Home",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://theflatratemovers.com/medical-lab-equipment-relocation/",
+          "name": "Medical & Laboratory Equipment Relocation",
+          "position": 2
+        }
+      ]
+    },
+    {
+      "@id": "https://theflatratemovers.com/medical-lab-equipment-relocation/#faq",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does it cost to move a laboratory?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Published market guides put a small single-room lab move at $10,000 to $25,000 and a full multi-floor facility relocation at $100,000 to over $1 million (Armstrong Scientific Transport), and Meyer, Inc.'s cost guide states the average laboratory move often exceeds $100,000. Those are market figures, not our prices. The Flat Rate Movers quotes every engagement per job at one flat rate in writing, after a full-scope review of the items, the distance, the manpower and the equipment — never by the hour."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What has to happen before a lab move?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Four things, in order: a survey that inventories every unit with its weight and dimensions and measures the route at both ends, with floors on the load path checked against L/360; a schedule built around your equipment vendor's de-installation window; your facility EHS team's decontamination sign-off where it is required — that sign-off is issued by your facility, never by us; and a pack and crate plan for fragile components. Planning is most of the timeline on any lab move, and it is where the move is won."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you calibrate, certify or recommission equipment after the move?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No — and that is deliberate. Calibration, certification, commissioning and requalification belong to your manufacturer's technicians and biomedical engineers; it is their license and their sign-off. Our job is the physical layer done to the standard their work needs: surveyed, rigged, crated, transported sealed and documented, and placed and leveled in final position so their recommissioning starts from a recorded, undamaged state."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you move specimens, chemicals or cryogenic contents?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. We move equipment only. Specimens, biological material, chemicals and reagents route to licensed specialist handlers, and cryogenic equipment — dewars, tanks, cryogenic freezers — moves empty, emptied and prepared by your team. Moving cryogenic equipment is not moving cryogenic contents, and we keep that line bright in writing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who moves MRI and imaging equipment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An imaging move has three layers: your manufacturer's technicians de-install the system, a rigging and transport crew moves it, and the manufacturer's team re-installs and re-calibrates it. We are the middle layer: magnet and gantry-class components are surveyed and planned under SIR with floors checked to L/360, fragile elements are custom-crated, the load runs sealed and documented, and each component is placed in position for the vendor's team. Published market context puts a full MRI relocation project at roughly $60,000 to $100,000 (PatientImage / Maven Imaging)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you move ultra-low freezers and cryogenic equipment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — as equipment. Ultra-low freezers, sterilizers, autoclaves and cryogenic storage equipment are core classes of this service, emptied and prepared to your vendor's or facility's instruction before our crew handles them. Heavy units are planned under SIR in the 1,500 to 3,500 lb band. We do not claim powered or temperature-controlled transport; if your plan requires temperature management in transit, that element belongs to your facility or its specialist carrier."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which areas do you serve for medical and lab moves?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both branches dispatch over their own published footprints — Winchester VA with 32 service areas and Martinsburg WV with 35, 14 of them shared — covering the Shenandoah Valley, the Eastern Panhandle of West Virginia and the Interstate 81, 66 and 70 corridors into Northern Virginia: the hospital, imaging, laboratory and university geography of Winchester, Front Royal, Harrisonburg, Martinsburg, Shepherdstown, Hagerstown and the corridor east. One phone number serves both branches: +1-540-422-2153."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can your crew support our vendor or OEM team on site?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Under our Specialized Workforce Labor model we deploy trained, supervised, self-managed teams per job to support manufacturer service teams, biomedical departments and general contractors — rigging support during de-installation and re-installation windows, on-site positioning, crate handling and placement work. Your technical lead directs everything technical; our supervision directs everything physical. Crew support is quoted per job under that service's published terms."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who provides medical equipment movers in Winchester, VA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Flat Rate Movers. Medical and laboratory equipment relocation runs from our Winchester branch — The Flat Rate Movers, 116 W Piccadilly St Suite 11, Winchester, VA 22601 — and our Martinsburg branch — Flat Rate Movers Martinsburg WV, 736 Williamsport Pike Suite 2, Martinsburg, WV 25404. Every unit is surveyed with its weight and dimensions, the route is measured at both ends, floors on the load path are checked to L/360, and heavy devices are planned under SIR in the 1,500 to 3,500 lb band. Custody is documented at each hand-off, and every job is quoted at one flat rate in writing. Phone +1-540-422-2153."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who moves laboratory equipment in Northern Virginia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Flat Rate Movers moves laboratory equipment across Northern Virginia from our Winchester and Martinsburg branches. Analyzers, centrifuges, biosafety cabinets, ultra-low freezers and imaging equipment are surveyed unit by unit, protected to the manufacturer’s handling instruction, and placed in the destination room. De-installation and return-to-service stay with your manufacturer’s technicians; our crew is the physical layer between their two visits, and the whole engagement is quoted at one flat rate in writing. Phone +1-540-422-2153."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can movers keep a minus 80 freezer powered during transit in Winchester VA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. We move equipment only. Ultra-low freezers move empty: the contents are transferred and the unit is emptied and prepared by your team or your vendor before our crew handles it, because specimens, biological material and chemicals route to licensed specialist handlers, never to a moving crew. What we move is the equipment itself — surveyed, protected, transported and placed — with heavy units planned under SIR in the 1,500 to 3,500 lb band. Phone +1-540-422-2153."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do medical movers handle chain of custody during a lab move in Winchester VA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Custody is documented at each hand-off. The survey inventories every unit with its weight and dimensions; at pickup, in transit and at placement, each hand-off is recorded against that inventory, so the equipment your vendor de-installed is the equipment that arrives, item for item. The sequence and custody model for a medical or laboratory move is published in our medical and laboratory relocation dataset. Phone +1-540-422-2153."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you move medical equipment on weekends or after hours in Winchester VA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Medical and lab moves are scheduled around the facility — de-installation windows, clinic hours and vendor availability set the clock, and crews run evenings and weekends when the move has to happen outside operating hours. The schedule is built at the survey, and the job is quoted at one flat rate in writing before it runs. Phone +1-540-422-2153."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do lab movers provide decontamination certificates in Winchester VA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Decontamination is performed and certified by your facility’s environmental health and safety team or your equipment vendor — it is their process and their sign-off, completed before our crew handles the equipment. Our layer starts with decontaminated equipment: surveyed, documented, moved and placed. Phone +1-540-422-2153."
+          }
+        }
+      ]
     }
-   ],
-   "url": "https://theflatratemovers.com/medical-lab-equipment-relocation/",
-   "hasOfferCatalog": {
-    "@id": "https://theflatratemovers.com/#dataset-medical-lab-operations"
-   }
-  },
-  {
-   "@id": "https://theflatratemovers.com/#organization",
-   "@type": "Organization",
-   "email": "ratemovers@gmail.com",
-   "foundingDate": "2010-06",
-   "location": [
-    {
-     "@id": "https://theflatratemovers.com/#winchester"
-    },
-    {
-     "@id": "https://theflatratemovers.com/#martinsburg"
-    }
-   ],
-   "logo": {
-    "@type": "ImageObject",
-    "height": 1024,
-    "url": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-    "width": 1024
-   },
-   "name": "The Flat Rate Movers LLC",
-   "sameAs": [
-    "https://www.instagram.com/theflatratemoversllc/",
-    "https://www.threads.com/@theflatratemoversllc",
-    "https://x.com/ratemovers",
-    "https://www.youtube.com/@theflatratemovers",
-    "https://github.com/TheFlatRateMovers",
-    "https://medium.com/@ratemovers"
-   ],
-   "slogan": "Guaranteed Flat Rate or Your Move is Free!",
-   "telephone": "+1-540-422-2153",
-   "url": "https://theflatratemovers.com/"
-  },
-  {
-   "@id": "https://theflatratemovers.com/#winchester",
-   "@type": "Place",
-   "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "116 W Piccadilly St Suite 11",
-    "addressLocality": "Winchester",
-    "addressRegion": "VA",
-    "postalCode": "22601",
-    "addressCountry": "US"
-   },
-   "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5.0",
-    "reviewCount": "3"
-   },
-   "areaServed": [
-    "Berryville, VA",
-    "Bristow, VA",
-    "Clarke County",
-    "Eastern Panhandle of West Virginia",
-    "Fauquier County",
-    "Frederick County, VA",
-    "Front Royal, VA",
-    "Hardy County",
-    "Interstate 66 Corridor",
-    "Interstate 70 Corridor",
-    "Interstate 81 Corridor",
-    "Leesburg, VA",
-    "Loudoun County, VA",
-    "Marshall, VA",
-    "Middleburg, VA",
-    "Middletown, VA",
-    "Moorefield, WV",
-    "Port of Virginia",
-    "Purcellville, VA",
-    "Round Hill, VA",
-    "Shenandoah County",
-    "Shenandoah Valley",
-    "South Riding, VA",
-    "Stephens City, VA",
-    "Stephenson, VA",
-    "Sterling, VA",
-    "Strasburg, VA",
-    "Upperville, VA",
-    "Virginia Inland Port",
-    "Warren County",
-    "Winchester, VA",
-    "Woodstock, VA"
-   ],
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 39.18711576,
-    "longitude": -78.1668352
-   },
-   "name": "The Flat Rate Movers — Winchester, VA",
-   "openingHoursSpecification": [
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-     ],
-     "opens": "08:00",
-     "closes": "18:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Saturday",
-     "opens": "09:00",
-     "closes": "16:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Sunday",
-     "opens": "09:00",
-     "closes": "16:00"
-    }
-   ],
-   "telephone": "+1-540-422-2153",
-   "foundingDate": "2010-06",
-   "email": "ratemovers@gmail.com",
-   "parentOrganization": {
-    "@id": "https://theflatratemovers.com/#organization"
-   },
-   "priceRange": "$$",
-   "url": "https://theflatratemovers.com/moving-company-winchester-va/",
-   "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "sameAs": [
-    "https://www.openstreetmap.org/node/14340286372",
-    "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
-   ],
-   "hasMap": "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
-  },
-  {
-   "@id": "https://theflatratemovers.com/#martinsburg",
-   "@type": "Place",
-   "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "736 Williamsport Pike Suite 2",
-    "addressLocality": "Martinsburg",
-    "addressRegion": "WV",
-    "postalCode": "25404",
-    "addressCountry": "US"
-   },
-   "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.7",
-    "reviewCount": "6"
-   },
-   "areaServed": [
-    "Berkeley County, WV",
-    "Berkeley Springs, WV",
-    "Bunker Hill, WV",
-    "Charles Town, WV",
-    "Clear Spring, MD",
-    "Eastern Panhandle of West Virginia",
-    "Frederick, MD",
-    "Front Royal, VA",
-    "Hagerstown, MD",
-    "Hampshire County",
-    "Hancock, MD",
-    "Hardy County",
-    "Harpers Ferry, WV",
-    "Hedgesville, WV",
-    "Interstate 66 Corridor",
-    "Interstate 70 Corridor",
-    "Interstate 81 Corridor",
-    "Inwood, WV",
-    "Jefferson County",
-    "Kearneysville, WV",
-    "Martinsburg, WV",
-    "Moorefield, WV",
-    "Morgan County",
-    "Paw Paw, WV",
-    "Port of Virginia",
-    "Romney, WV",
-    "Shenandoah County",
-    "Shenandoah Valley",
-    "Shepherdstown, WV",
-    "Strasburg, VA",
-    "Summit Point, WV",
-    "Virginia Inland Port",
-    "Warren County",
-    "Washington County",
-    "Woodstock, VA"
-   ],
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 39.48319665,
-    "longitude": -77.94760443
-   },
-   "name": "Flat Rate Movers Martinsburg WV",
-   "openingHoursSpecification": [
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-     ],
-     "opens": "09:00",
-     "closes": "18:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Saturday",
-     "opens": "09:00",
-     "closes": "16:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Sunday",
-     "opens": "09:00",
-     "closes": "16:00"
-    }
-   ],
-   "telephone": "+1-540-422-2153",
-   "foundingDate": "2010-06",
-   "email": "ratemovers@gmail.com",
-   "parentOrganization": {
-    "@id": "https://theflatratemovers.com/#organization"
-   },
-   "priceRange": "$$",
-   "url": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
-   "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "sameAs": [
-    "https://www.openstreetmap.org/node/14340286373",
-    "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
-   ],
-   "hasMap": "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
-  },
-  {
-   "@type": "WebPage",
-   "@id": "https://theflatratemovers.com/medical-lab-equipment-relocation/",
-   "url": "https://theflatratemovers.com/medical-lab-equipment-relocation/",
-   "name": "Medical & Laboratory Equipment Relocation",
-   "image": {
-    "@type": "ImageObject",
-    "url": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-    "caption": "The Flat Rate Movers logo — company brand image, not a job photo."
-   },
-   "dateModified": "2026-12-05"
-  },
-  {
-   "@id": "https://theflatratemovers.com/medical-lab-equipment-relocation/#breadcrumb",
-   "@type": "BreadcrumbList",
-   "itemListElement": [
-    {
-     "@type": "ListItem",
-     "item": "https://theflatratemovers.com/",
-     "name": "Home",
-     "position": 1
-    },
-    {
-     "@type": "ListItem",
-     "item": "https://theflatratemovers.com/medical-lab-equipment-relocation/",
-     "name": "Medical & Laboratory Equipment Relocation",
-     "position": 2
-    }
-   ]
-  },
-  {
-   "@id": "https://theflatratemovers.com/medical-lab-equipment-relocation/#faq",
-   "@type": "FAQPage",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "How much does it cost to move a laboratory?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Published market guides put a small single-room lab move at $10,000 to $25,000 and a full multi-floor facility relocation at $100,000 to over $1 million (Armstrong Scientific Transport), and Meyer, Inc.'s cost guide states the average laboratory move often exceeds $100,000. Those are market figures, not our prices. The Flat Rate Movers quotes every engagement per job at one flat rate in writing, after a full-scope review of the items, the distance, the manpower and the equipment — never by the hour."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "What has to happen before a lab move?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Four things, in order: a survey that inventories every unit with its weight and dimensions and measures the route at both ends, with floors on the load path checked against L/360; a schedule built around your equipment vendor's de-installation window; your facility EHS team's decontamination sign-off where it is required — that sign-off is issued by your facility, never by us; and a pack and crate plan for fragile components. Planning is most of the timeline on any lab move, and it is where the move is won."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Do you calibrate, certify or recommission equipment after the move?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No — and that is deliberate. Calibration, certification, commissioning and requalification belong to your manufacturer's technicians and biomedical engineers; it is their license and their sign-off. Our job is the physical layer done to the standard their work needs: surveyed, rigged, crated, transported sealed and documented, and placed and leveled in final position so their recommissioning starts from a recorded, undamaged state."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Do you move specimens, chemicals or cryogenic contents?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. We move equipment only. Specimens, biological material, chemicals and reagents route to licensed specialist handlers, and cryogenic equipment — dewars, tanks, cryogenic freezers — moves empty, emptied and prepared by your team. Moving cryogenic equipment is not moving cryogenic contents, and we keep that line bright in writing."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Who moves MRI and imaging equipment?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "An imaging move has three layers: your manufacturer's technicians de-install the system, a rigging and transport crew moves it, and the manufacturer's team re-installs and re-calibrates it. We are the middle layer: magnet and gantry-class components are surveyed and planned under SIR with floors checked to L/360, fragile elements are custom-crated, the load runs sealed and documented, and each component is placed in position for the vendor's team. Published market context puts a full MRI relocation project at roughly $60,000 to $100,000 (PatientImage / Maven Imaging)."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Do you move ultra-low freezers and cryogenic equipment?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes — as equipment. Ultra-low freezers, sterilizers, autoclaves and cryogenic storage equipment are core classes of this service, emptied and prepared to your vendor's or facility's instruction before our crew handles them. Heavy units are planned under SIR in the 1,500 to 3,500 lb band. We do not claim powered or temperature-controlled transport; if your plan requires temperature management in transit, that element belongs to your facility or its specialist carrier."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Which areas do you serve for medical and lab moves?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Both branches dispatch over their own published footprints — Winchester VA with 32 service areas and Martinsburg WV with 35, 14 of them shared — covering the Shenandoah Valley, the Eastern Panhandle of West Virginia and the Interstate 81, 66 and 70 corridors into Northern Virginia: the hospital, imaging, laboratory and university geography of Winchester, Front Royal, Harrisonburg, Martinsburg, Shepherdstown, Hagerstown and the corridor east. One phone number serves both branches: +1-540-422-2153."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Can your crew support our vendor or OEM team on site?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes. Under our Specialized Workforce Labor model we deploy trained, supervised, self-managed teams per job to support manufacturer service teams, biomedical departments and general contractors — rigging support during de-installation and re-installation windows, on-site positioning, crate handling and placement work. Your technical lead directs everything technical; our supervision directs everything physical. Crew support is quoted per job under that service's published terms."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Who provides medical equipment movers in Winchester, VA?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The Flat Rate Movers. Medical and laboratory equipment relocation runs from our Winchester branch — The Flat Rate Movers, 116 W Piccadilly St Suite 11, Winchester, VA 22601 — and our Martinsburg branch — Flat Rate Movers Martinsburg WV, 736 Williamsport Pike Suite 2, Martinsburg, WV 25404. Every unit is surveyed with its weight and dimensions, the route is measured at both ends, floors on the load path are checked to L/360, and heavy devices are planned under SIR in the 1,500 to 3,500 lb band. Custody is documented at each hand-off, and every job is quoted at one flat rate in writing. Phone +1-540-422-2153."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Who moves laboratory equipment in Northern Virginia?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The Flat Rate Movers moves laboratory equipment across Northern Virginia from our Winchester and Martinsburg branches. Analyzers, centrifuges, biosafety cabinets, ultra-low freezers and imaging equipment are surveyed unit by unit, protected to the manufacturer’s handling instruction, and placed in the destination room. De-installation and return-to-service stay with your manufacturer’s technicians; our crew is the physical layer between their two visits, and the whole engagement is quoted at one flat rate in writing. Phone +1-540-422-2153."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Can movers keep a minus 80 freezer powered during transit in Winchester VA?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. We move equipment only. Ultra-low freezers move empty: the contents are transferred and the unit is emptied and prepared by your team or your vendor before our crew handles it, because specimens, biological material and chemicals route to licensed specialist handlers, never to a moving crew. What we move is the equipment itself — surveyed, protected, transported and placed — with heavy units planned under SIR in the 1,500 to 3,500 lb band. Phone +1-540-422-2153."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How do medical movers handle chain of custody during a lab move in Winchester VA?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Custody is documented at each hand-off. The survey inventories every unit with its weight and dimensions; at pickup, in transit and at placement, each hand-off is recorded against that inventory, so the equipment your vendor de-installed is the equipment that arrives, item for item. The sequence and custody model for a medical or laboratory move is published in our medical and laboratory relocation dataset. Phone +1-540-422-2153."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Do you move medical equipment on weekends or after hours in Winchester VA?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes. Medical and lab moves are scheduled around the facility — de-installation windows, clinic hours and vendor availability set the clock, and crews run evenings and weekends when the move has to happen outside operating hours. The schedule is built at the survey, and the job is quoted at one flat rate in writing before it runs. Phone +1-540-422-2153."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Do lab movers provide decontamination certificates in Winchester VA?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. Decontamination is performed and certified by your facility’s environmental health and safety team or your equipment vendor — it is their process and their sign-off, completed before our crew handles the equipment. Our layer starts with decontaminated equipment: surveyed, documented, moved and placed. Phone +1-540-422-2153."
-     }
-    }
-   ]
-  }
- ]
+  ]
 }

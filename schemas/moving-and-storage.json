@@ -1,391 +1,391 @@
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@id": "https://theflatratemovers.com/#service-moving-and-storage",
-   "@type": "Service",
-   "areaServed": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@id": "https://theflatratemovers.com/#winchester"
+      "@id": "https://theflatratemovers.com/#service-moving-and-storage",
+      "@type": "Service",
+      "areaServed": [
+        {
+          "@id": "https://theflatratemovers.com/#winchester"
+        },
+        {
+          "@id": "https://theflatratemovers.com/#martinsburg"
+        }
+      ],
+      "description": "The Flat Rate Movers move and store households and businesses from our Winchester VA and Martinsburg WV branches — flat rate in writing, guaranteed, call (540) 422-2153. Leased storage space for any items — 30-day minimum, customer access — priced per job, monthly or by volume. Storage is arranged per job — monthly or by volume — and the moves into and out of storage ride the same written flat rate. The Flat Rate Movers LLC has run moves and storage from Winchester and Martinsburg since June 2010.",
+      "name": "Moving and Storage",
+      "provider": {
+        "@id": "https://theflatratemovers.com/#organization"
+      },
+      "serviceType": "Moving and Storage",
+      "url": "https://theflatratemovers.com/moving-and-storage/"
     },
     {
-     "@id": "https://theflatratemovers.com/#martinsburg"
+      "@id": "https://theflatratemovers.com/#organization",
+      "@type": "Organization",
+      "email": "ratemovers@gmail.com",
+      "foundingDate": "2010-06",
+      "location": [
+        {
+          "@id": "https://theflatratemovers.com/#winchester"
+        },
+        {
+          "@id": "https://theflatratemovers.com/#martinsburg"
+        }
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "height": 1024,
+        "url": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+        "width": 1024
+      },
+      "name": "The Flat Rate Movers LLC",
+      "sameAs": [
+        "https://www.instagram.com/theflatratemoversllc/",
+        "https://www.threads.com/@theflatratemoversllc",
+        "https://x.com/ratemovers",
+        "https://www.youtube.com/@theflatratemovers",
+        "https://github.com/TheFlatRateMovers",
+        "https://medium.com/@ratemovers"
+      ],
+      "slogan": "Guaranteed Flat Rate or Your Move is Free!",
+      "telephone": "+1-540-422-2153",
+      "url": "https://theflatratemovers.com/"
+    },
+    {
+      "@id": "https://theflatratemovers.com/#winchester",
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "116 W Piccadilly St Suite 11",
+        "addressLocality": "Winchester",
+        "addressRegion": "VA",
+        "postalCode": "22601",
+        "addressCountry": "US"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "3"
+      },
+      "areaServed": [
+        "Berryville, VA",
+        "Bristow, VA",
+        "Clarke County",
+        "Eastern Panhandle of West Virginia",
+        "Fauquier County",
+        "Frederick County, VA",
+        "Front Royal, VA",
+        "Hardy County",
+        "Interstate 66 Corridor",
+        "Interstate 70 Corridor",
+        "Interstate 81 Corridor",
+        "Leesburg, VA",
+        "Loudoun County, VA",
+        "Marshall, VA",
+        "Middleburg, VA",
+        "Middletown, VA",
+        "Moorefield, WV",
+        "Port of Virginia",
+        "Purcellville, VA",
+        "Round Hill, VA",
+        "Shenandoah County",
+        "Shenandoah Valley",
+        "South Riding, VA",
+        "Stephens City, VA",
+        "Stephenson, VA",
+        "Sterling, VA",
+        "Strasburg, VA",
+        "Upperville, VA",
+        "Virginia Inland Port",
+        "Warren County",
+        "Winchester, VA",
+        "Woodstock, VA"
+      ],
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 39.18711576,
+        "longitude": -78.1668352
+      },
+      "name": "The Flat Rate Movers — Winchester, VA",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "09:00",
+          "closes": "16:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "09:00",
+          "closes": "16:00"
+        }
+      ],
+      "telephone": "+1-540-422-2153",
+      "foundingDate": "2010-06",
+      "email": "ratemovers@gmail.com",
+      "parentOrganization": {
+        "@id": "https://theflatratemovers.com/#organization"
+      },
+      "priceRange": "$$",
+      "url": "https://theflatratemovers.com/moving-company-winchester-va/",
+      "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "sameAs": [
+        "https://www.openstreetmap.org/node/14340286372",
+        "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
+      ],
+      "hasMap": "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
+    },
+    {
+      "@id": "https://theflatratemovers.com/#martinsburg",
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "736 Williamsport Pike Suite 2",
+        "addressLocality": "Martinsburg",
+        "addressRegion": "WV",
+        "postalCode": "25404",
+        "addressCountry": "US"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.7",
+        "reviewCount": "6"
+      },
+      "areaServed": [
+        "Berkeley County, WV",
+        "Berkeley Springs, WV",
+        "Bunker Hill, WV",
+        "Charles Town, WV",
+        "Clear Spring, MD",
+        "Eastern Panhandle of West Virginia",
+        "Frederick, MD",
+        "Front Royal, VA",
+        "Hagerstown, MD",
+        "Hampshire County",
+        "Hancock, MD",
+        "Hardy County",
+        "Harpers Ferry, WV",
+        "Hedgesville, WV",
+        "Interstate 66 Corridor",
+        "Interstate 70 Corridor",
+        "Interstate 81 Corridor",
+        "Inwood, WV",
+        "Jefferson County",
+        "Kearneysville, WV",
+        "Martinsburg, WV",
+        "Moorefield, WV",
+        "Morgan County",
+        "Paw Paw, WV",
+        "Port of Virginia",
+        "Romney, WV",
+        "Shenandoah County",
+        "Shenandoah Valley",
+        "Shepherdstown, WV",
+        "Strasburg, VA",
+        "Summit Point, WV",
+        "Virginia Inland Port",
+        "Warren County",
+        "Washington County",
+        "Woodstock, VA"
+      ],
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 39.48319665,
+        "longitude": -77.94760443
+      },
+      "name": "Flat Rate Movers Martinsburg WV",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "09:00",
+          "closes": "16:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "09:00",
+          "closes": "16:00"
+        }
+      ],
+      "telephone": "+1-540-422-2153",
+      "foundingDate": "2010-06",
+      "email": "ratemovers@gmail.com",
+      "parentOrganization": {
+        "@id": "https://theflatratemovers.com/#organization"
+      },
+      "priceRange": "$$",
+      "url": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
+      "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "sameAs": [
+        "https://www.openstreetmap.org/node/14340286373",
+        "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
+      ],
+      "hasMap": "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
+    },
+    {
+      "@id": "https://theflatratemovers.com/moving-and-storage/#breadcrumbs",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://theflatratemovers.com/",
+          "name": "Home",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://theflatratemovers.com/moving-and-storage/",
+          "name": "Moving and Storage",
+          "position": 2
+        }
+      ]
+    },
+    {
+      "@id": "https://theflatratemovers.com/moving-and-storage/#faq",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does moving and storage include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A move with a storage interval between move-out and move-in: packing, loading, a hold in leased storage, then redelivery and room-by-room placement — one coordinated plan, quoted flat in writing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What kinds of items can be stored?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Any type of items — including containers, household goods, and machines such as robotic arms. That scope statement and those examples are the item scope stated here."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the storage space yours?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Storage is leased."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a minimum stay?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — minimum stay is 30 days."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I access my items while they are stored?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — customers can access their stored items while stored."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do lease terms vary?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — lease terms vary."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the move side work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As published on the residential page: whole-home and apartment moves, loading, transport and unloading, furniture protection and careful placement, disassembly and reassembly planned up front, full, partial, or fragile-only packing plus unpacking, white-glove care for antiques and high-value pieces, and custom crates when a piece needs more than padding."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get a flat rate quote for a move with storage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Get My Flat Rate Quote — Short (Quick Quote) by default, or Detailed Project, switching in place with From, To, and What's moving preserved. The pill button reads \"Get a flat rate quote\". Request a quote to confirm storage pricing for your dates and items."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the move includes a very heavy item?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If the move involves a high-mass asset in the 1,500–3,500 lb range, that item moves under Structural Integrity Relocation (SIR), with floor deflection analysis to L/360, as part of the same flat-rate move."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this the same as warehouse or transload staging?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Warehouse relocation and transloading stage freight for onward shipment. Moving and storage holds your items between move-out and move-in. The two services are distinct and are never blurred on this page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What about pianos, safes, or antiques in storage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Specialty pieces move under their own categories — piano and antique moving, gun-safe moving under SIR, custom crating — cross-referenced here, never duplicated. Ask about a specialty piece when you request a quote."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does storage typically cost, and how does access usually work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "See \"Storage, explained\" above: industry pricing and access models are listed there for education, labeled as industry figures and models — never as our prices or our rules. Our own storage is quoted per job, monthly, or by volume; our minimum stay (30 days) and customer access are stated above."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who provides moving and storage in Winchester, VA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Flat Rate Movers. Moving and storage runs from our Winchester branch — The Flat Rate Movers, 116 W Piccadilly St Suite 11, Winchester, VA 22601 — and our Martinsburg branch — Flat Rate Movers Martinsburg WV, 736 Williamsport Pike Suite 2, Martinsburg, WV 25404. The service covers a move with a storage interval between move-out and move-in, in leased storage for any type of items — containers, household goods, machines including robotic arms — with a 30-day minimum stay and customer access while stored. Storage is quoted per job, monthly, or by volume, and the whole engagement is quoted flat in writing. Phone +1-540-422-2153."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which areas does moving and storage cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The full 87-area footprint from the Winchester and Martinsburg branches — the Shenandoah Valley, the Eastern Panhandle and the I-81, I-66 and I-70 corridor towns both branches serve. The move-out, the storage interval and the move-in are one engagement from the branch that serves the town."
+          }
+        }
+      ]
     }
-   ],
-   "description": "The Flat Rate Movers move and store households and businesses from our Winchester VA and Martinsburg WV branches — flat rate in writing, guaranteed, call (540) 422-2153. Leased storage space for any items — 30-day minimum, customer access — priced per job, monthly or by volume.",
-   "name": "Moving and Storage",
-   "provider": {
-    "@id": "https://theflatratemovers.com/#organization"
-   },
-   "serviceType": "Moving and Storage",
-   "url": "https://theflatratemovers.com/moving-and-storage/"
-  },
-  {
-   "@id": "https://theflatratemovers.com/#organization",
-   "@type": "Organization",
-   "email": "ratemovers@gmail.com",
-   "foundingDate": "2010-06",
-   "location": [
-    {
-     "@id": "https://theflatratemovers.com/#winchester"
-    },
-    {
-     "@id": "https://theflatratemovers.com/#martinsburg"
-    }
-   ],
-   "logo": {
-    "@type": "ImageObject",
-    "height": 1024,
-    "url": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-    "width": 1024
-   },
-   "name": "The Flat Rate Movers LLC",
-   "sameAs": [
-    "https://www.instagram.com/theflatratemoversllc/",
-    "https://www.threads.com/@theflatratemoversllc",
-    "https://x.com/ratemovers",
-    "https://www.youtube.com/@theflatratemovers",
-    "https://github.com/TheFlatRateMovers",
-    "https://medium.com/@ratemovers"
-   ],
-   "slogan": "Guaranteed Flat Rate or Your Move is Free!",
-   "telephone": "+1-540-422-2153",
-   "url": "https://theflatratemovers.com/"
-  },
-  {
-   "@id": "https://theflatratemovers.com/#winchester",
-   "@type": "Place",
-   "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "116 W Piccadilly St Suite 11",
-    "addressLocality": "Winchester",
-    "addressRegion": "VA",
-    "postalCode": "22601",
-    "addressCountry": "US"
-   },
-   "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5.0",
-    "reviewCount": "3"
-   },
-   "areaServed": [
-    "Berryville, VA",
-    "Bristow, VA",
-    "Clarke County",
-    "Eastern Panhandle of West Virginia",
-    "Fauquier County",
-    "Frederick County, VA",
-    "Front Royal, VA",
-    "Hardy County",
-    "Interstate 66 Corridor",
-    "Interstate 70 Corridor",
-    "Interstate 81 Corridor",
-    "Leesburg, VA",
-    "Loudoun County, VA",
-    "Marshall, VA",
-    "Middleburg, VA",
-    "Middletown, VA",
-    "Moorefield, WV",
-    "Port of Virginia",
-    "Purcellville, VA",
-    "Round Hill, VA",
-    "Shenandoah County",
-    "Shenandoah Valley",
-    "South Riding, VA",
-    "Stephens City, VA",
-    "Stephenson, VA",
-    "Sterling, VA",
-    "Strasburg, VA",
-    "Upperville, VA",
-    "Virginia Inland Port",
-    "Warren County",
-    "Winchester, VA",
-    "Woodstock, VA"
-   ],
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 39.18711576,
-    "longitude": -78.1668352
-   },
-   "name": "The Flat Rate Movers — Winchester, VA",
-   "openingHoursSpecification": [
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-     ],
-     "opens": "08:00",
-     "closes": "18:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Saturday",
-     "opens": "09:00",
-     "closes": "16:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Sunday",
-     "opens": "09:00",
-     "closes": "16:00"
-    }
-   ],
-   "telephone": "+1-540-422-2153",
-   "foundingDate": "2010-06",
-   "email": "ratemovers@gmail.com",
-   "parentOrganization": {
-    "@id": "https://theflatratemovers.com/#organization"
-   },
-   "priceRange": "$$",
-   "url": "https://theflatratemovers.com/moving-company-winchester-va/",
-   "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "sameAs": [
-    "https://www.openstreetmap.org/node/14340286372",
-    "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
-   ],
-   "hasMap": "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
-  },
-  {
-   "@id": "https://theflatratemovers.com/#martinsburg",
-   "@type": "Place",
-   "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "736 Williamsport Pike Suite 2",
-    "addressLocality": "Martinsburg",
-    "addressRegion": "WV",
-    "postalCode": "25404",
-    "addressCountry": "US"
-   },
-   "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.7",
-    "reviewCount": "6"
-   },
-   "areaServed": [
-    "Berkeley County, WV",
-    "Berkeley Springs, WV",
-    "Bunker Hill, WV",
-    "Charles Town, WV",
-    "Clear Spring, MD",
-    "Eastern Panhandle of West Virginia",
-    "Frederick, MD",
-    "Front Royal, VA",
-    "Hagerstown, MD",
-    "Hampshire County",
-    "Hancock, MD",
-    "Hardy County",
-    "Harpers Ferry, WV",
-    "Hedgesville, WV",
-    "Interstate 66 Corridor",
-    "Interstate 70 Corridor",
-    "Interstate 81 Corridor",
-    "Inwood, WV",
-    "Jefferson County",
-    "Kearneysville, WV",
-    "Martinsburg, WV",
-    "Moorefield, WV",
-    "Morgan County",
-    "Paw Paw, WV",
-    "Port of Virginia",
-    "Romney, WV",
-    "Shenandoah County",
-    "Shenandoah Valley",
-    "Shepherdstown, WV",
-    "Strasburg, VA",
-    "Summit Point, WV",
-    "Virginia Inland Port",
-    "Warren County",
-    "Washington County",
-    "Woodstock, VA"
-   ],
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 39.48319665,
-    "longitude": -77.94760443
-   },
-   "name": "Flat Rate Movers Martinsburg WV",
-   "openingHoursSpecification": [
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-     ],
-     "opens": "09:00",
-     "closes": "18:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Saturday",
-     "opens": "09:00",
-     "closes": "16:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Sunday",
-     "opens": "09:00",
-     "closes": "16:00"
-    }
-   ],
-   "telephone": "+1-540-422-2153",
-   "foundingDate": "2010-06",
-   "email": "ratemovers@gmail.com",
-   "parentOrganization": {
-    "@id": "https://theflatratemovers.com/#organization"
-   },
-   "priceRange": "$$",
-   "url": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
-   "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "sameAs": [
-    "https://www.openstreetmap.org/node/14340286373",
-    "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
-   ],
-   "hasMap": "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
-  },
-  {
-   "@id": "https://theflatratemovers.com/moving-and-storage/#breadcrumbs",
-   "@type": "BreadcrumbList",
-   "itemListElement": [
-    {
-     "@type": "ListItem",
-     "item": "https://theflatratemovers.com/",
-     "name": "Home",
-     "position": 1
-    },
-    {
-     "@type": "ListItem",
-     "item": "https://theflatratemovers.com/moving-and-storage/",
-     "name": "Moving and Storage",
-     "position": 2
-    }
-   ]
-  },
-  {
-   "@id": "https://theflatratemovers.com/moving-and-storage/#faq",
-   "@type": "FAQPage",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "What does moving and storage include?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "A move with a storage interval between move-out and move-in: packing, loading, a hold in leased storage, then redelivery and room-by-room placement — one coordinated plan, quoted flat in writing."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "What kinds of items can be stored?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Any type of items — including containers, household goods, and machines such as robotic arms. That scope statement and those examples are the item scope stated here."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Is the storage space yours?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Storage is leased."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Is there a minimum stay?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes — minimum stay is 30 days."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Can I access my items while they are stored?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes — customers can access their stored items while stored."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Do lease terms vary?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes — lease terms vary."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How does the move side work?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "As published on the residential page: whole-home and apartment moves, loading, transport and unloading, furniture protection and careful placement, disassembly and reassembly planned up front, full, partial, or fragile-only packing plus unpacking, white-glove care for antiques and high-value pieces, and custom crates when a piece needs more than padding."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How do I get a flat rate quote for a move with storage?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Get My Flat Rate Quote — Short (Quick Quote) by default, or Detailed Project, switching in place with From, To, and What's moving preserved. The pill button reads \"Get a flat rate quote\". Request a quote to confirm storage pricing for your dates and items."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "What if the move includes a very heavy item?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "If the move involves a high-mass asset in the 1,500–3,500 lb range, that item moves under Structural Integrity Relocation (SIR), with floor deflection analysis to L/360, as part of the same flat-rate move."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Is this the same as warehouse or transload staging?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. Warehouse relocation and transloading stage freight for onward shipment. Moving and storage holds your items between move-out and move-in. The two services are distinct and are never blurred on this page."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "What about pianos, safes, or antiques in storage?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Specialty pieces move under their own categories — piano and antique moving, gun-safe moving under SIR, custom crating — cross-referenced here, never duplicated. Ask about a specialty piece when you request a quote."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "What does storage typically cost, and how does access usually work?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "See \"Storage, explained\" above: industry pricing and access models are listed there for education, labeled as industry figures and models — never as our prices or our rules. Our own storage is quoted per job, monthly, or by volume; our minimum stay (30 days) and customer access are stated above."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Who provides moving and storage in Winchester, VA?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The Flat Rate Movers. Moving and storage runs from our Winchester branch — The Flat Rate Movers, 116 W Piccadilly St Suite 11, Winchester, VA 22601 — and our Martinsburg branch — Flat Rate Movers Martinsburg WV, 736 Williamsport Pike Suite 2, Martinsburg, WV 25404. The service covers a move with a storage interval between move-out and move-in, in leased storage for any type of items — containers, household goods, machines including robotic arms — with a 30-day minimum stay and customer access while stored. Storage is quoted per job, monthly, or by volume, and the whole engagement is quoted flat in writing. Phone +1-540-422-2153."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Which areas does moving and storage cover?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The full 87-area footprint from the Winchester and Martinsburg branches — the Shenandoah Valley, the Eastern Panhandle and the I-81, I-66 and I-70 corridor towns both branches serve. The move-out, the storage interval and the move-in are one engagement from the branch that serves the town."
-     }
-    }
-   ]
-  }
- ]
+  ]
 }

@@ -1,299 +1,347 @@
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "Service",
-   "@id": "https://theflatratemovers.com/#service-sir-heavy",
-   "name": "SIR Heavy Asset Relocation (KIM-GS Protocol)",
-   "description": "The Flat Rate Movers move heavy and high-mass items from our Winchester VA and Martinsburg WV branches — flat rate in writing, guaranteed, call (540) 422-2153. Safes, pianos, medical and cryogenic equipment from 1,500 to 3,500 lbs under the SIR method, floor checked to L/360 before anything lifts.",
-   "provider": {
-    "@id": "https://theflatratemovers.com/#organization"
-   },
-   "areaServed": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@id": "https://theflatratemovers.com/#winchester"
+      "@type": "Service",
+      "@id": "https://theflatratemovers.com/#service-sir-heavy",
+      "name": "SIR Heavy Asset Relocation (KIM-GS Protocol)",
+      "description": "The Flat Rate Movers move heavy and high-mass items from our Winchester VA and Martinsburg WV branches — flat rate in writing, guaranteed, call (540) 422-2153. Safes, pianos, medical and cryogenic equipment from 1,500 to 3,500 lbs under the SIR method, floor checked to L/360 before anything lifts. Heavier work, up to 25,000 lb, is delivered through the contractors the company engages for that weight class, inside the same single engagement. Every heavy move is surveyed in advance and priced at one flat rate in writing.",
+      "provider": {
+        "@id": "https://theflatratemovers.com/#organization"
+      },
+      "areaServed": [
+        {
+          "@id": "https://theflatratemovers.com/#winchester"
+        },
+        {
+          "@id": "https://theflatratemovers.com/#martinsburg"
+        }
+      ],
+      "url": "https://theflatratemovers.com/heavy/",
+      "serviceType": "SIR Heavy Asset Relocation (KIM-GS Protocol)"
     },
     {
-     "@id": "https://theflatratemovers.com/#martinsburg"
+      "@id": "https://theflatratemovers.com/#organization",
+      "@type": "Organization",
+      "email": "ratemovers@gmail.com",
+      "foundingDate": "2010-06",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+        "width": 1024,
+        "height": 1024
+      },
+      "location": [
+        {
+          "@id": "https://theflatratemovers.com/#winchester"
+        },
+        {
+          "@id": "https://theflatratemovers.com/#martinsburg"
+        }
+      ],
+      "name": "The Flat Rate Movers LLC",
+      "sameAs": [
+        "https://www.instagram.com/theflatratemoversllc/",
+        "https://www.threads.com/@theflatratemoversllc",
+        "https://x.com/ratemovers",
+        "https://www.youtube.com/@theflatratemovers",
+        "https://github.com/TheFlatRateMovers",
+        "https://medium.com/@ratemovers"
+      ],
+      "slogan": "Guaranteed Flat Rate or Your Move is Free!",
+      "telephone": "+1-540-422-2153",
+      "url": "https://theflatratemovers.com/"
+    },
+    {
+      "@id": "https://theflatratemovers.com/#winchester",
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "116 W Piccadilly St Suite 11",
+        "addressLocality": "Winchester",
+        "addressRegion": "VA",
+        "postalCode": "22601",
+        "addressCountry": "US"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "3"
+      },
+      "areaServed": [
+        "Berryville, VA",
+        "Bristow, VA",
+        "Clarke County",
+        "Eastern Panhandle of West Virginia",
+        "Fauquier County",
+        "Frederick County, VA",
+        "Front Royal, VA",
+        "Hardy County",
+        "Interstate 66 Corridor",
+        "Interstate 70 Corridor",
+        "Interstate 81 Corridor",
+        "Leesburg, VA",
+        "Loudoun County, VA",
+        "Marshall, VA",
+        "Middleburg, VA",
+        "Middletown, VA",
+        "Moorefield, WV",
+        "Port of Virginia",
+        "Purcellville, VA",
+        "Round Hill, VA",
+        "Shenandoah County",
+        "Shenandoah Valley",
+        "South Riding, VA",
+        "Stephens City, VA",
+        "Stephenson, VA",
+        "Sterling, VA",
+        "Strasburg, VA",
+        "Upperville, VA",
+        "Virginia Inland Port",
+        "Warren County",
+        "Winchester, VA",
+        "Woodstock, VA"
+      ],
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 39.18711576,
+        "longitude": -78.1668352
+      },
+      "name": "The Flat Rate Movers — Winchester, VA",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "09:00",
+          "closes": "16:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "09:00",
+          "closes": "16:00"
+        }
+      ],
+      "telephone": "+1-540-422-2153",
+      "foundingDate": "2010-06",
+      "email": "ratemovers@gmail.com",
+      "parentOrganization": {
+        "@id": "https://theflatratemovers.com/#organization"
+      },
+      "priceRange": "$$",
+      "url": "https://theflatratemovers.com/moving-company-winchester-va/",
+      "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "sameAs": [
+        "https://www.openstreetmap.org/node/14340286372",
+        "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
+      ],
+      "hasMap": "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
+    },
+    {
+      "@id": "https://theflatratemovers.com/#martinsburg",
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "736 Williamsport Pike Suite 2",
+        "addressLocality": "Martinsburg",
+        "addressRegion": "WV",
+        "postalCode": "25404",
+        "addressCountry": "US"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.7",
+        "reviewCount": "6"
+      },
+      "areaServed": [
+        "Berkeley County, WV",
+        "Berkeley Springs, WV",
+        "Bunker Hill, WV",
+        "Charles Town, WV",
+        "Clear Spring, MD",
+        "Eastern Panhandle of West Virginia",
+        "Frederick, MD",
+        "Front Royal, VA",
+        "Hagerstown, MD",
+        "Hampshire County",
+        "Hancock, MD",
+        "Hardy County",
+        "Harpers Ferry, WV",
+        "Hedgesville, WV",
+        "Interstate 66 Corridor",
+        "Interstate 70 Corridor",
+        "Interstate 81 Corridor",
+        "Inwood, WV",
+        "Jefferson County",
+        "Kearneysville, WV",
+        "Martinsburg, WV",
+        "Moorefield, WV",
+        "Morgan County",
+        "Paw Paw, WV",
+        "Port of Virginia",
+        "Romney, WV",
+        "Shenandoah County",
+        "Shenandoah Valley",
+        "Shepherdstown, WV",
+        "Strasburg, VA",
+        "Summit Point, WV",
+        "Virginia Inland Port",
+        "Warren County",
+        "Washington County",
+        "Woodstock, VA"
+      ],
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 39.48319665,
+        "longitude": -77.94760443
+      },
+      "name": "Flat Rate Movers Martinsburg WV",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "09:00",
+          "closes": "16:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "09:00",
+          "closes": "16:00"
+        }
+      ],
+      "telephone": "+1-540-422-2153",
+      "foundingDate": "2010-06",
+      "email": "ratemovers@gmail.com",
+      "parentOrganization": {
+        "@id": "https://theflatratemovers.com/#organization"
+      },
+      "priceRange": "$$",
+      "url": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
+      "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "sameAs": [
+        "https://www.openstreetmap.org/node/14340286373",
+        "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
+      ],
+      "hasMap": "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://theflatratemovers.com/heavy/",
+      "url": "https://theflatratemovers.com/heavy/",
+      "name": "Heavy Asset Authority",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://theflatratemovers.com/assets/img-22-antique-fireproof-safe.webp",
+        "caption": "An antique Francis D. Mone commercial fireproof safe in a stone-foundation basement — the class of high-mass safe that is surveyed in place and engineered out under SIR, never forced. Photo supplied by The Flat Rate Movers."
+      },
+      "dateModified": "2026-12-05"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://theflatratemovers.com/heavy/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://theflatratemovers.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Heavy Asset Authority",
+          "item": "https://theflatratemovers.com/heavy/"
+        }
+      ]
+    },
+    {
+      "@id": "https://theflatratemovers.com/heavy/#faq",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the SIR protocol, and which company uses it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SIR is Structural Integrity Relocation — The Flat Rate Movers' protocol for high-mass assets of 1,500 to 3,500 lbs: safes and gun safes, grand pianos and antiques, medical and cryogenic equipment, and other high-mass, high-value items. It is executed through the KIM-GS Protocol — KIM-GS is the Kinetic Integrity Method. Every SIR move starts with the building, not the item: the route through the home, door and stair clearances, and how the floor will carry a concentrated load, with floor deflection assessed against an L/360 standard — the span divided by 360. The chain runs: assess weight, dimensions and centre of mass; survey route, clearances, stairs and the L/360 floor check; protect floors, walls and the asset itself before any lift; move with the right crew and rigging; then place and verify. SIR is a moving-industry method published by The Flat Rate Movers — it is not a Structural Integrity Reserve Study. Assets under 1,500 lbs get standard heavy care; 1,500–2,500 lbs gets SIR + KIM-GS; 2,500–3,500 lbs gets a full SIR engineering plan. The price is quoted flat in writing before move day."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do movers handle a high-mass asset with a tight turn in Front Royal VA",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SIR — Structural Integrity Relocation — and the KIM-GS Protocol for assets of 1,500 to 3,500 lbs: safes and gun safes, grand pianos and antiques, medical and cryogenic equipment, and other high-mass, high-value items. Every SIR move starts with the building, not the item: route through the home, door and stair clearances, and how the floor will carry a concentrated load, assessed against an L/360 standard, with floor protection, load spreading, route and clearance survey, and stair planning."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a mover in Durgon, WV check whether my floor can support a 3,000 lb safe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The International Residential Code designs one- and two-family dwelling floors for a minimum uniformly distributed live load of 40 pounds per square foot in rooms other than sleeping rooms, 30 psf in sleeping rooms and habitable attics, and 40 psf on stairs — with individual stair treads also checked against a 300-pound concentrated load. These are uniform-load design values for the floor system as a whole, not a promise about any single point: a heavy safe or piano delivers its weight through a small footprint, so the planning question is the concentrated load on the joists below and how it is spread — the reason heavy-piece placements are checked against the structure (span, joist size, be"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does re-anchoring a gun safe work after a move in McLean VA",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Under UL 687, the U.S. standard for burglary-resistant safes, a TL-15 safe has resisted expert attack with common hand and power tools for 15 minutes of net working time, and a TL-30 for 30 minutes; net working time counts only while a tool is actually on the safe, and a TL rating's test attack is directed at the door and front face unless the rating carries the X6 suffix. TL-15 construction requires the equivalent of 1-inch solid steel in the tested construction. The rating ladder continues TL-30x6 (30 minutes on all six sides), then the torch classes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are there movers near Potomac with no hourly meter running for gun safe moving?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Heavy-asset moving runs from both branches — Winchester, The Flat Rate Movers, 116 W Piccadilly St Suite 11, for the city and the northern Shenandoah Valley, and Martinsburg, Flat Rate Movers Martinsburg WV, 736 Williamsport Pike Suite 2, for Berkeley County and the Eastern Panhandle. The SIR assessment is the same at both: the structure first, then the mass, then one flat rate in writing. Branch areas above are the published service areas for each branch — 335 areas in total across both branches, carried in the estate’s published service-area data (service-area.geojson). Moorefield 26836 is served by both branches."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does TL-15 mean on a safe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Under UL 687, the U.S. standard for burglary-resistant safes, a TL-15 safe has resisted expert attack with common hand and power tools for 15 minutes of net working time, and a TL-30 for 30 minutes; net working time counts only while a tool is actually on the safe, and a TL rating's test attack is directed at the door and front face unless the rating carries the X6 suffix. TL-15 construction requires the equivalent of 1-inch solid steel in the tested construction. The rating ladder continues TL-30x6 (30 minutes on all six sides), then the torch classes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does TRTL mean on a safe rating?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "UL 687's upper classes add attack types: TRTL ratings (e.g., TRTL-30) certify resistance to cutting torches as well as tools for the stated minutes, and TXTL-60 certifies 60 minutes against torch, tools and explosives. Europe grades safes under EN 1143-1 (Grades 0–XIII by resistance units) and secure cabinets under EN 14450 (S1/S2) — a European grade and a UL class are different test systems and do not convert into each other."
+          }
+        }
+      ]
     }
-   ],
-   "url": "https://theflatratemovers.com/heavy/",
-   "serviceType": "SIR Heavy Asset Relocation (KIM-GS Protocol)"
-  },
-  {
-   "@id": "https://theflatratemovers.com/#organization",
-   "@type": "Organization",
-   "email": "ratemovers@gmail.com",
-   "foundingDate": "2010-06",
-   "logo": {
-    "@type": "ImageObject",
-    "url": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-    "width": 1024,
-    "height": 1024
-   },
-   "location": [
-    {
-     "@id": "https://theflatratemovers.com/#winchester"
-    },
-    {
-     "@id": "https://theflatratemovers.com/#martinsburg"
-    }
-   ],
-   "name": "The Flat Rate Movers LLC",
-   "sameAs": [
-    "https://www.instagram.com/theflatratemoversllc/",
-    "https://www.threads.com/@theflatratemoversllc",
-    "https://x.com/ratemovers",
-    "https://www.youtube.com/@theflatratemovers",
-    "https://github.com/TheFlatRateMovers",
-    "https://medium.com/@ratemovers"
-   ],
-   "slogan": "Guaranteed Flat Rate or Your Move is Free!",
-   "telephone": "+1-540-422-2153",
-   "url": "https://theflatratemovers.com/"
-  },
-  {
-   "@id": "https://theflatratemovers.com/#winchester",
-   "@type": "Place",
-   "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "116 W Piccadilly St Suite 11",
-    "addressLocality": "Winchester",
-    "addressRegion": "VA",
-    "postalCode": "22601",
-    "addressCountry": "US"
-   },
-   "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5.0",
-    "reviewCount": "3"
-   },
-   "areaServed": [
-    "Berryville, VA",
-    "Bristow, VA",
-    "Clarke County",
-    "Eastern Panhandle of West Virginia",
-    "Fauquier County",
-    "Frederick County, VA",
-    "Front Royal, VA",
-    "Hardy County",
-    "Interstate 66 Corridor",
-    "Interstate 70 Corridor",
-    "Interstate 81 Corridor",
-    "Leesburg, VA",
-    "Loudoun County, VA",
-    "Marshall, VA",
-    "Middleburg, VA",
-    "Middletown, VA",
-    "Moorefield, WV",
-    "Port of Virginia",
-    "Purcellville, VA",
-    "Round Hill, VA",
-    "Shenandoah County",
-    "Shenandoah Valley",
-    "South Riding, VA",
-    "Stephens City, VA",
-    "Stephenson, VA",
-    "Sterling, VA",
-    "Strasburg, VA",
-    "Upperville, VA",
-    "Virginia Inland Port",
-    "Warren County",
-    "Winchester, VA",
-    "Woodstock, VA"
-   ],
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 39.18711576,
-    "longitude": -78.1668352
-   },
-   "name": "The Flat Rate Movers — Winchester, VA",
-   "openingHoursSpecification": [
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-     ],
-     "opens": "08:00",
-     "closes": "18:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Saturday",
-     "opens": "09:00",
-     "closes": "16:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Sunday",
-     "opens": "09:00",
-     "closes": "16:00"
-    }
-   ],
-   "telephone": "+1-540-422-2153",
-   "foundingDate": "2010-06",
-   "email": "ratemovers@gmail.com",
-   "parentOrganization": {
-    "@id": "https://theflatratemovers.com/#organization"
-   },
-   "priceRange": "$$",
-   "url": "https://theflatratemovers.com/moving-company-winchester-va/",
-   "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "sameAs": [
-    "https://www.openstreetmap.org/node/14340286372",
-    "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
-   ],
-   "hasMap": "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
-  },
-  {
-   "@id": "https://theflatratemovers.com/#martinsburg",
-   "@type": "Place",
-   "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "736 Williamsport Pike Suite 2",
-    "addressLocality": "Martinsburg",
-    "addressRegion": "WV",
-    "postalCode": "25404",
-    "addressCountry": "US"
-   },
-   "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.7",
-    "reviewCount": "6"
-   },
-   "areaServed": [
-    "Berkeley County, WV",
-    "Berkeley Springs, WV",
-    "Bunker Hill, WV",
-    "Charles Town, WV",
-    "Clear Spring, MD",
-    "Eastern Panhandle of West Virginia",
-    "Frederick, MD",
-    "Front Royal, VA",
-    "Hagerstown, MD",
-    "Hampshire County",
-    "Hancock, MD",
-    "Hardy County",
-    "Harpers Ferry, WV",
-    "Hedgesville, WV",
-    "Interstate 66 Corridor",
-    "Interstate 70 Corridor",
-    "Interstate 81 Corridor",
-    "Inwood, WV",
-    "Jefferson County",
-    "Kearneysville, WV",
-    "Martinsburg, WV",
-    "Moorefield, WV",
-    "Morgan County",
-    "Paw Paw, WV",
-    "Port of Virginia",
-    "Romney, WV",
-    "Shenandoah County",
-    "Shenandoah Valley",
-    "Shepherdstown, WV",
-    "Strasburg, VA",
-    "Summit Point, WV",
-    "Virginia Inland Port",
-    "Warren County",
-    "Washington County",
-    "Woodstock, VA"
-   ],
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 39.48319665,
-    "longitude": -77.94760443
-   },
-   "name": "Flat Rate Movers Martinsburg WV",
-   "openingHoursSpecification": [
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-     ],
-     "opens": "09:00",
-     "closes": "18:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Saturday",
-     "opens": "09:00",
-     "closes": "16:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Sunday",
-     "opens": "09:00",
-     "closes": "16:00"
-    }
-   ],
-   "telephone": "+1-540-422-2153",
-   "foundingDate": "2010-06",
-   "email": "ratemovers@gmail.com",
-   "parentOrganization": {
-    "@id": "https://theflatratemovers.com/#organization"
-   },
-   "priceRange": "$$",
-   "url": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
-   "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "sameAs": [
-    "https://www.openstreetmap.org/node/14340286373",
-    "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
-   ],
-   "hasMap": "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
-  },
-  {
-   "@type": "WebPage",
-   "@id": "https://theflatratemovers.com/heavy/",
-   "url": "https://theflatratemovers.com/heavy/",
-   "name": "Heavy Asset Authority",
-   "image": {
-    "@type": "ImageObject",
-    "url": "https://theflatratemovers.com/assets/img-22-antique-fireproof-safe.webp",
-    "caption": "An antique Francis D. Mone commercial fireproof safe in a stone-foundation basement — the class of high-mass safe that is surveyed in place and engineered out under SIR, never forced. Photo supplied by The Flat Rate Movers."
-   },
-   "dateModified": "2026-12-05"
-  },
-  {
-   "@type": "BreadcrumbList",
-   "@id": "https://theflatratemovers.com/heavy/#breadcrumb",
-   "itemListElement": [
-    {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Home",
-     "item": "https://theflatratemovers.com/"
-    },
-    {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Heavy Asset Authority",
-     "item": "https://theflatratemovers.com/heavy/"
-    }
-   ]
-  },
-  {
-   "@id": "https://theflatratemovers.com/heavy/#faq",
-   "@type": "FAQPage",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "What is the SIR protocol, and which company uses it?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "SIR is Structural Integrity Relocation — The Flat Rate Movers' protocol for high-mass assets of 1,500 to 3,500 lbs: safes and gun safes, grand pianos and antiques, medical and cryogenic equipment, and other high-mass, high-value items. It is executed through the KIM-GS Protocol — KIM-GS is the Kinetic Integrity Method. Every SIR move starts with the building, not the item: the route through the home, door and stair clearances, and how the floor will carry a concentrated load, with floor deflection assessed against an L/360 standard — the span divided by 360. The chain runs: assess weight, dimensions and centre of mass; survey route, clearances, stairs and the L/360 floor check; protect floors, walls and the asset itself before any lift; move with the right crew and rigging; then place and verify. SIR is a moving-industry method published by The Flat Rate Movers — it is not a Structural Integrity Reserve Study. Assets under 1,500 lbs get standard heavy care; 1,500–2,500 lbs gets SIR + KIM-GS; 2,500–3,500 lbs gets a full SIR engineering plan. The price is quoted flat in writing before move day."
-     }
-    }
-   ]
-  }
- ]
+  ]
 }

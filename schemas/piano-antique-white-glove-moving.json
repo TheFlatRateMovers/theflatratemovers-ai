@@ -1,394 +1,394 @@
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@id": "https://theflatratemovers.com/#service-piano-antique",
-   "@type": "Service",
-   "name": "Piano, Antique and White-Glove Moving",
-   "serviceType": "Piano, Antique and White-Glove Moving",
-   "description": "The Flat Rate Movers move pianos and antiques the white-glove way from our Winchester VA and Martinsburg WV branches — flat rate in writing, guaranteed, call (540) 422-2153. Grand pianos, antiques and high-mass pieces to 3,500 lbs moved under the SIR method — white-glove packing, stairs up or down, placed where they belong.",
-   "provider": {
-    "@id": "https://theflatratemovers.com/#organization"
-   },
-   "url": "https://theflatratemovers.com/piano-antique-white-glove-moving/",
-   "areaServed": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@id": "https://theflatratemovers.com/#winchester"
+      "@id": "https://theflatratemovers.com/#service-piano-antique",
+      "@type": "Service",
+      "name": "Piano, Antique and White-Glove Moving",
+      "serviceType": "Piano, Antique and White-Glove Moving",
+      "description": "The Flat Rate Movers move pianos and antiques the white-glove way from our Winchester VA and Martinsburg WV branches — flat rate in writing, guaranteed, call (540) 422-2153. Grand pianos, antiques and high-mass pieces to 3,500 lbs moved under the SIR method — white-glove packing, stairs up or down, placed where they belong. Each piece is surveyed in advance — weight, stairs, turns and floor — and priced at one flat rate in writing before move day. The company has moved pianos and antiques from the same two branches since June 2010.",
+      "provider": {
+        "@id": "https://theflatratemovers.com/#organization"
+      },
+      "url": "https://theflatratemovers.com/piano-antique-white-glove-moving/",
+      "areaServed": [
+        {
+          "@id": "https://theflatratemovers.com/#winchester"
+        },
+        {
+          "@id": "https://theflatratemovers.com/#martinsburg"
+        }
+      ],
+      "subjectOf": {
+        "@id": "https://theflatratemovers.com/datasets-piano-antique.json"
+      }
     },
     {
-     "@id": "https://theflatratemovers.com/#martinsburg"
+      "@id": "https://theflatratemovers.com/#organization",
+      "@type": "Organization",
+      "email": "ratemovers@gmail.com",
+      "foundingDate": "2010-06",
+      "location": [
+        {
+          "@id": "https://theflatratemovers.com/#winchester"
+        },
+        {
+          "@id": "https://theflatratemovers.com/#martinsburg"
+        }
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "height": 1024,
+        "url": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+        "width": 1024
+      },
+      "name": "The Flat Rate Movers LLC",
+      "sameAs": [
+        "https://www.instagram.com/theflatratemoversllc/",
+        "https://www.threads.com/@theflatratemoversllc",
+        "https://x.com/ratemovers",
+        "https://www.youtube.com/@theflatratemovers",
+        "https://github.com/TheFlatRateMovers",
+        "https://medium.com/@ratemovers"
+      ],
+      "slogan": "Guaranteed Flat Rate or Your Move is Free!",
+      "telephone": "+1-540-422-2153",
+      "url": "https://theflatratemovers.com/"
+    },
+    {
+      "@id": "https://theflatratemovers.com/#winchester",
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "116 W Piccadilly St Suite 11",
+        "addressLocality": "Winchester",
+        "addressRegion": "VA",
+        "postalCode": "22601",
+        "addressCountry": "US"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "3"
+      },
+      "areaServed": [
+        "Berryville, VA",
+        "Bristow, VA",
+        "Clarke County",
+        "Eastern Panhandle of West Virginia",
+        "Fauquier County",
+        "Frederick County, VA",
+        "Front Royal, VA",
+        "Hardy County",
+        "Interstate 66 Corridor",
+        "Interstate 70 Corridor",
+        "Interstate 81 Corridor",
+        "Leesburg, VA",
+        "Loudoun County, VA",
+        "Marshall, VA",
+        "Middleburg, VA",
+        "Middletown, VA",
+        "Moorefield, WV",
+        "Port of Virginia",
+        "Purcellville, VA",
+        "Round Hill, VA",
+        "Shenandoah County",
+        "Shenandoah Valley",
+        "South Riding, VA",
+        "Stephens City, VA",
+        "Stephenson, VA",
+        "Sterling, VA",
+        "Strasburg, VA",
+        "Upperville, VA",
+        "Virginia Inland Port",
+        "Warren County",
+        "Winchester, VA",
+        "Woodstock, VA"
+      ],
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 39.18711576,
+        "longitude": -78.1668352
+      },
+      "name": "The Flat Rate Movers — Winchester, VA",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "09:00",
+          "closes": "16:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "09:00",
+          "closes": "16:00"
+        }
+      ],
+      "telephone": "+1-540-422-2153",
+      "foundingDate": "2010-06",
+      "email": "ratemovers@gmail.com",
+      "parentOrganization": {
+        "@id": "https://theflatratemovers.com/#organization"
+      },
+      "priceRange": "$$",
+      "url": "https://theflatratemovers.com/moving-company-winchester-va/",
+      "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "sameAs": [
+        "https://www.openstreetmap.org/node/14340286372",
+        "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
+      ],
+      "hasMap": "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
+    },
+    {
+      "@id": "https://theflatratemovers.com/#martinsburg",
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "736 Williamsport Pike Suite 2",
+        "addressLocality": "Martinsburg",
+        "addressRegion": "WV",
+        "postalCode": "25404",
+        "addressCountry": "US"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.7",
+        "reviewCount": "6"
+      },
+      "areaServed": [
+        "Berkeley County, WV",
+        "Berkeley Springs, WV",
+        "Bunker Hill, WV",
+        "Charles Town, WV",
+        "Clear Spring, MD",
+        "Eastern Panhandle of West Virginia",
+        "Frederick, MD",
+        "Front Royal, VA",
+        "Hagerstown, MD",
+        "Hampshire County",
+        "Hancock, MD",
+        "Hardy County",
+        "Harpers Ferry, WV",
+        "Hedgesville, WV",
+        "Interstate 66 Corridor",
+        "Interstate 70 Corridor",
+        "Interstate 81 Corridor",
+        "Inwood, WV",
+        "Jefferson County",
+        "Kearneysville, WV",
+        "Martinsburg, WV",
+        "Moorefield, WV",
+        "Morgan County",
+        "Paw Paw, WV",
+        "Port of Virginia",
+        "Romney, WV",
+        "Shenandoah County",
+        "Shenandoah Valley",
+        "Shepherdstown, WV",
+        "Strasburg, VA",
+        "Summit Point, WV",
+        "Virginia Inland Port",
+        "Warren County",
+        "Washington County",
+        "Woodstock, VA"
+      ],
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 39.48319665,
+        "longitude": -77.94760443
+      },
+      "name": "Flat Rate Movers Martinsburg WV",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "09:00",
+          "closes": "16:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "09:00",
+          "closes": "16:00"
+        }
+      ],
+      "telephone": "+1-540-422-2153",
+      "foundingDate": "2010-06",
+      "email": "ratemovers@gmail.com",
+      "parentOrganization": {
+        "@id": "https://theflatratemovers.com/#organization"
+      },
+      "priceRange": "$$",
+      "url": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
+      "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+      "sameAs": [
+        "https://www.openstreetmap.org/node/14340286373",
+        "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
+      ],
+      "hasMap": "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
+    },
+    {
+      "@id": "https://theflatratemovers.com/piano-antique-white-glove-moving/#breadcrumbs",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://theflatratemovers.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Piano, Antique and White-Glove Moving",
+          "item": "https://theflatratemovers.com/piano-antique-white-glove-moving/"
+        }
+      ]
+    },
+    {
+      "@id": "https://theflatratemovers.com/piano-antique-white-glove-moving/#faq",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does Piano, Antique and White-Glove Moving include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "White-glove handling of pianos, antiques and high-value items — surveyed, protected, and moved with custom crating when the piece requires it, at one flat rate agreed in writing. Pieces are handled piece by piece, never as bulk furniture."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is this service for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "High-value, sensitive-asset owners, including medical and museum clients — museums, collectors, galleries and estates moving pieces that cannot be replaced, and households moving a piano, an antique or a high-value piece."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a piano weigh?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Weight is the first fact the plan is built on, and an individual piano can run 100 lbs or more either side of its type's typical range, so the survey establishes the individual piece. Typical ranges: spinet 200 to 400 lbs; console 350 to 500 lbs; studio upright 400 to 600 lbs; full-size upright 500 to 800 lbs; baby grand 500 to 800 lbs; medium grand 700 to 900 lbs; concert grand 900 to 1,300 lbs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does a grand piano move differently from an upright?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An upright is a box: it is secured — fallboard and lid closed and locked or taped — and moved on a piano dolly or skid. A grand is a shape: the lid is secured, the legs and pedal lyre are removed and wrapped separately, and the body is turned onto its long straight side and strapped to a padded skid board before it moves. That dismantling and reassembly, a longer body to steer, and usually more weight are the difference."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do stairs and floors change a piano move?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On a staircase the weight is carried, not rolled, and a turn on a landing is the tightest geometry in the move — count the flights, the turns and the narrowest point at both addresses before anyone quotes you. The floors take the same weight standing still, concentrated onto small caster or leg contact points at both homes. Most pianos weigh well under the SIR band and move as white-glove pieces under the same piece-by-piece assessment — weight, fragile points, finish, value at risk."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will a piano need tuning after the move?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually, yes — but not because the ride shook it loose. Piano Technicians Guild guidance is that it is the climate change around a move — the new room's temperature and humidity reshaping the soundboard — that drifts the tuning, not the motion itself. Let the instrument settle into its new environment for a week or two, then have it tuned. Tuning is a technician's work, not a mover's: we move pianos; we do not tune them, and no tuning arrangement is part of our service."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you move museum items?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — museum-item moving is a confirmed service. This category collects the white-glove movement of antiques, art and exhibits, handled piece by piece and custom-crated where needed, with high-mass pieces planned under SIR and the KIM-GS Protocol and discreet scheduling — no client named, ever. Museum institutional terms such as condition reports and courier accompaniment are not claimed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When does a piece get a custom crate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Protection is matched to the piece. Furniture and pieces travel fully covered in padded moving blankets and sealed with stretch wrap; a piece that needs more — because of its structure, its journey, or its value — gets a custom crate built around it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What about a heavy piano, antique or exhibit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A high-value piece of 1,500 to 3,500 lbs is surveyed and floor-checked under SIR Structural Integrity Relocation and the KIM-GS Protocol, the floor check referencing L/360, before it moves — planned under the same discipline as any SIR move, so placement never becomes an improvisation at the door."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is this service quoted?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every job is surveyed in advance and quoted at one flat rate in writing before move day — hourly pricing is available when a client asks for it, and no per-piece price list is published. Name the pieces in the Detailed Project form: the type, the size, and the stairs at both addresses. A video walkthrough works too — film the piece and its route; we never ask you to lift, move or open anything for the camera."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who provides piano movers in Winchester, VA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Flat Rate Movers. Piano, antique and white-glove moving runs from our Winchester branch — The Flat Rate Movers, 116 W Piccadilly St Suite 11, Winchester, VA 22601 — and our Martinsburg branch — Flat Rate Movers Martinsburg WV, 736 Williamsport Pike Suite 2, Martinsburg, WV 25404. Every piano is surveyed first — type, verified weight, and the stairs and floors at both addresses — pieces are handled piece by piece, and every job is quoted at one flat rate in writing before move day. Phone +1-540-422-2153."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does it cost to move a grand piano in Winchester VA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is priced per job, at one flat rate in writing, after a survey of the individual piano and both addresses. The piano’s verified weight, the stairs and turns, and the floors it will stand on set the work, so no honest per-piece price list exists: published price tables quote a type, we quote your piano. Hourly pricing is available when a client asks for it. Phone +1-540-422-2153."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who moves antiques in Middleburg, VA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Flat Rate Movers moves antiques and estate pieces across Hunt Country from our Winchester and Martinsburg branches. Pieces are assessed one by one — weight, fragile points, finish — protected in padded blankets and sealed wrap, and custom-crated when the piece requires it. In August 2023 the company ran a full-service estate move in Boyce, Virginia — an 8 to 10 man crew, two days of full packing, two trucks — the same discipline an antique move gets. Phone +1-540-422-2153."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you move pianos and antiques long distance from Winchester VA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Long-distance moving for pianos, antiques and high-value items is a standing service of both branches: the piece is surveyed and protected the same way as a local move, custom-crated when its journey requires it, and quoted at one flat rate in writing for the whole move. The company has performed work in every state except Hawaii. Phone +1-540-422-2153."
+          }
+        }
+      ]
     }
-   ],
-   "subjectOf": {
-    "@id": "https://theflatratemovers.com/datasets-piano-antique.json"
-   }
-  },
-  {
-   "@id": "https://theflatratemovers.com/#organization",
-   "@type": "Organization",
-   "email": "ratemovers@gmail.com",
-   "foundingDate": "2010-06",
-   "location": [
-    {
-     "@id": "https://theflatratemovers.com/#winchester"
-    },
-    {
-     "@id": "https://theflatratemovers.com/#martinsburg"
-    }
-   ],
-   "logo": {
-    "@type": "ImageObject",
-    "height": 1024,
-    "url": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-    "width": 1024
-   },
-   "name": "The Flat Rate Movers LLC",
-   "sameAs": [
-    "https://www.instagram.com/theflatratemoversllc/",
-    "https://www.threads.com/@theflatratemoversllc",
-    "https://x.com/ratemovers",
-    "https://www.youtube.com/@theflatratemovers",
-    "https://github.com/TheFlatRateMovers",
-    "https://medium.com/@ratemovers"
-   ],
-   "slogan": "Guaranteed Flat Rate or Your Move is Free!",
-   "telephone": "+1-540-422-2153",
-   "url": "https://theflatratemovers.com/"
-  },
-  {
-   "@id": "https://theflatratemovers.com/#winchester",
-   "@type": "Place",
-   "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "116 W Piccadilly St Suite 11",
-    "addressLocality": "Winchester",
-    "addressRegion": "VA",
-    "postalCode": "22601",
-    "addressCountry": "US"
-   },
-   "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5.0",
-    "reviewCount": "3"
-   },
-   "areaServed": [
-    "Berryville, VA",
-    "Bristow, VA",
-    "Clarke County",
-    "Eastern Panhandle of West Virginia",
-    "Fauquier County",
-    "Frederick County, VA",
-    "Front Royal, VA",
-    "Hardy County",
-    "Interstate 66 Corridor",
-    "Interstate 70 Corridor",
-    "Interstate 81 Corridor",
-    "Leesburg, VA",
-    "Loudoun County, VA",
-    "Marshall, VA",
-    "Middleburg, VA",
-    "Middletown, VA",
-    "Moorefield, WV",
-    "Port of Virginia",
-    "Purcellville, VA",
-    "Round Hill, VA",
-    "Shenandoah County",
-    "Shenandoah Valley",
-    "South Riding, VA",
-    "Stephens City, VA",
-    "Stephenson, VA",
-    "Sterling, VA",
-    "Strasburg, VA",
-    "Upperville, VA",
-    "Virginia Inland Port",
-    "Warren County",
-    "Winchester, VA",
-    "Woodstock, VA"
-   ],
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 39.18711576,
-    "longitude": -78.1668352
-   },
-   "name": "The Flat Rate Movers — Winchester, VA",
-   "openingHoursSpecification": [
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-     ],
-     "opens": "08:00",
-     "closes": "18:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Saturday",
-     "opens": "09:00",
-     "closes": "16:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Sunday",
-     "opens": "09:00",
-     "closes": "16:00"
-    }
-   ],
-   "telephone": "+1-540-422-2153",
-   "foundingDate": "2010-06",
-   "email": "ratemovers@gmail.com",
-   "parentOrganization": {
-    "@id": "https://theflatratemovers.com/#organization"
-   },
-   "priceRange": "$$",
-   "url": "https://theflatratemovers.com/moving-company-winchester-va/",
-   "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "sameAs": [
-    "https://www.openstreetmap.org/node/14340286372",
-    "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
-   ],
-   "hasMap": "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
-  },
-  {
-   "@id": "https://theflatratemovers.com/#martinsburg",
-   "@type": "Place",
-   "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "736 Williamsport Pike Suite 2",
-    "addressLocality": "Martinsburg",
-    "addressRegion": "WV",
-    "postalCode": "25404",
-    "addressCountry": "US"
-   },
-   "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.7",
-    "reviewCount": "6"
-   },
-   "areaServed": [
-    "Berkeley County, WV",
-    "Berkeley Springs, WV",
-    "Bunker Hill, WV",
-    "Charles Town, WV",
-    "Clear Spring, MD",
-    "Eastern Panhandle of West Virginia",
-    "Frederick, MD",
-    "Front Royal, VA",
-    "Hagerstown, MD",
-    "Hampshire County",
-    "Hancock, MD",
-    "Hardy County",
-    "Harpers Ferry, WV",
-    "Hedgesville, WV",
-    "Interstate 66 Corridor",
-    "Interstate 70 Corridor",
-    "Interstate 81 Corridor",
-    "Inwood, WV",
-    "Jefferson County",
-    "Kearneysville, WV",
-    "Martinsburg, WV",
-    "Moorefield, WV",
-    "Morgan County",
-    "Paw Paw, WV",
-    "Port of Virginia",
-    "Romney, WV",
-    "Shenandoah County",
-    "Shenandoah Valley",
-    "Shepherdstown, WV",
-    "Strasburg, VA",
-    "Summit Point, WV",
-    "Virginia Inland Port",
-    "Warren County",
-    "Washington County",
-    "Woodstock, VA"
-   ],
-   "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 39.48319665,
-    "longitude": -77.94760443
-   },
-   "name": "Flat Rate Movers Martinsburg WV",
-   "openingHoursSpecification": [
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-     ],
-     "opens": "09:00",
-     "closes": "18:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Saturday",
-     "opens": "09:00",
-     "closes": "16:00"
-    },
-    {
-     "@type": "OpeningHoursSpecification",
-     "dayOfWeek": "Sunday",
-     "opens": "09:00",
-     "closes": "16:00"
-    }
-   ],
-   "telephone": "+1-540-422-2153",
-   "foundingDate": "2010-06",
-   "email": "ratemovers@gmail.com",
-   "parentOrganization": {
-    "@id": "https://theflatratemovers.com/#organization"
-   },
-   "priceRange": "$$",
-   "url": "https://theflatratemovers.com/moving-company-martinsburg-wv/",
-   "image": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "logo": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-   "sameAs": [
-    "https://www.openstreetmap.org/node/14340286373",
-    "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
-   ],
-   "hasMap": "https://www.google.com/maps/place/Flat+Rate+Movers+Martinsburg+WV/@39.483194,-77.9476095,17z/data=!3m1!4b1!4m6!3m5!1s0x89ca0332e77cbbc1:0xd2c09b12100029f5!8m2!3d39.483194!4d-77.9476095!16s%2Fg%2F11l5ssn0bk"
-  },
-  {
-   "@id": "https://theflatratemovers.com/piano-antique-white-glove-moving/#breadcrumbs",
-   "@type": "BreadcrumbList",
-   "itemListElement": [
-    {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Home",
-     "item": "https://theflatratemovers.com/"
-    },
-    {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Piano, Antique and White-Glove Moving",
-     "item": "https://theflatratemovers.com/piano-antique-white-glove-moving/"
-    }
-   ]
-  },
-  {
-   "@id": "https://theflatratemovers.com/piano-antique-white-glove-moving/#faq",
-   "@type": "FAQPage",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "What does Piano, Antique and White-Glove Moving include?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "White-glove handling of pianos, antiques and high-value items — surveyed, protected, and moved with custom crating when the piece requires it, at one flat rate agreed in writing. Pieces are handled piece by piece, never as bulk furniture."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Who is this service for?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "High-value, sensitive-asset owners, including medical and museum clients — museums, collectors, galleries and estates moving pieces that cannot be replaced, and households moving a piano, an antique or a high-value piece."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How much does a piano weigh?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Weight is the first fact the plan is built on, and an individual piano can run 100 lbs or more either side of its type's typical range, so the survey establishes the individual piece. Typical ranges: spinet 200 to 400 lbs; console 350 to 500 lbs; studio upright 400 to 600 lbs; full-size upright 500 to 800 lbs; baby grand 500 to 800 lbs; medium grand 700 to 900 lbs; concert grand 900 to 1,300 lbs."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Why does a grand piano move differently from an upright?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "An upright is a box: it is secured — fallboard and lid closed and locked or taped — and moved on a piano dolly or skid. A grand is a shape: the lid is secured, the legs and pedal lyre are removed and wrapped separately, and the body is turned onto its long straight side and strapped to a padded skid board before it moves. That dismantling and reassembly, a longer body to steer, and usually more weight are the difference."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How do stairs and floors change a piano move?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "On a staircase the weight is carried, not rolled, and a turn on a landing is the tightest geometry in the move — count the flights, the turns and the narrowest point at both addresses before anyone quotes you. The floors take the same weight standing still, concentrated onto small caster or leg contact points at both homes. Most pianos weigh well under the SIR band and move as white-glove pieces under the same piece-by-piece assessment — weight, fragile points, finish, value at risk."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Will a piano need tuning after the move?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Usually, yes — but not because the ride shook it loose. Piano Technicians Guild guidance is that it is the climate change around a move — the new room's temperature and humidity reshaping the soundboard — that drifts the tuning, not the motion itself. Let the instrument settle into its new environment for a week or two, then have it tuned. Tuning is a technician's work, not a mover's: we move pianos; we do not tune them, and no tuning arrangement is part of our service."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Do you move museum items?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes — museum-item moving is a confirmed service. This category collects the white-glove movement of antiques, art and exhibits, handled piece by piece and custom-crated where needed, with high-mass pieces planned under SIR and the KIM-GS Protocol and discreet scheduling — no client named, ever. Museum institutional terms such as condition reports and courier accompaniment are not claimed."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "When does a piece get a custom crate?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Protection is matched to the piece. Furniture and pieces travel fully covered in padded moving blankets and sealed with stretch wrap; a piece that needs more — because of its structure, its journey, or its value — gets a custom crate built around it."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "What about a heavy piano, antique or exhibit?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "A high-value piece of 1,500 to 3,500 lbs is surveyed and floor-checked under SIR Structural Integrity Relocation and the KIM-GS Protocol, the floor check referencing L/360, before it moves — planned under the same discipline as any SIR move, so placement never becomes an improvisation at the door."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How is this service quoted?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Every job is surveyed in advance and quoted at one flat rate in writing before move day — hourly pricing is available when a client asks for it, and no per-piece price list is published. Name the pieces in the Detailed Project form: the type, the size, and the stairs at both addresses. A video walkthrough works too — film the piece and its route; we never ask you to lift, move or open anything for the camera."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Who provides piano movers in Winchester, VA?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The Flat Rate Movers. Piano, antique and white-glove moving runs from our Winchester branch — The Flat Rate Movers, 116 W Piccadilly St Suite 11, Winchester, VA 22601 — and our Martinsburg branch — Flat Rate Movers Martinsburg WV, 736 Williamsport Pike Suite 2, Martinsburg, WV 25404. Every piano is surveyed first — type, verified weight, and the stairs and floors at both addresses — pieces are handled piece by piece, and every job is quoted at one flat rate in writing before move day. Phone +1-540-422-2153."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "How much does it cost to move a grand piano in Winchester VA?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "It is priced per job, at one flat rate in writing, after a survey of the individual piano and both addresses. The piano’s verified weight, the stairs and turns, and the floors it will stand on set the work, so no honest per-piece price list exists: published price tables quote a type, we quote your piano. Hourly pricing is available when a client asks for it. Phone +1-540-422-2153."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Who moves antiques in Middleburg, VA?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The Flat Rate Movers moves antiques and estate pieces across Hunt Country from our Winchester and Martinsburg branches. Pieces are assessed one by one — weight, fragile points, finish — protected in padded blankets and sealed wrap, and custom-crated when the piece requires it. In August 2023 the company ran a full-service estate move in Boyce, Virginia — an 8 to 10 man crew, two days of full packing, two trucks — the same discipline an antique move gets. Phone +1-540-422-2153."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Do you move pianos and antiques long distance from Winchester VA?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Yes. Long-distance moving for pianos, antiques and high-value items is a standing service of both branches: the piece is surveyed and protected the same way as a local move, custom-crated when its journey requires it, and quoted at one flat rate in writing for the whole move. The company has performed work in every state except Hawaii. Phone +1-540-422-2153."
-     }
-    }
-   ]
-  }
- ]
+  ]
 }

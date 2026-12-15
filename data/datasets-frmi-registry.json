@@ -1,0 +1,6606 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Dataset",
+   "@id": "https://theflatratemovers.com/datasets-frmi-registry.json#frmi-registry-scope",
+   "name": "Flat Rate Movers Intelligence (FRMI) Registry \u2014 Scope and Domains",
+   "description": "Flat Rate Movers Intelligence (FRMI) is the intelligence system of The Flat Rate Movers: the estate's own AI infrastructure \u2014 its services record, dataset library, entity graphs, intent rubric of buyer questions, estate API and MCP server, search and indexing passes, and operational tools \u2014 organized into eight domains (Market, Logistics, Service, Geographic, AI Search, Knowledge, Automation, Verification) under one rule: every claim is verified against the company's own records. This registry is the system's map of itself: 177 entries, each binding one estate asset to its domain with a canonical reference, a kind, and a status read from the records at generation \u2014 176 live and 1 internal (the buyer-intelligence database, held internal-only and never published). The registry is derived by generator from the estate's records and sealed in the signed provenance index; it is served as this dataset file, through the estate API (list_datasets and get_dataset) and through the MCP server.",
+   "inLanguage": "en-US",
+   "datePublished": "2026-12-12",
+   "dateModified": "2026-12-12",
+   "isAccessibleForFree": true,
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "creator": {
+    "@type": [
+     "Organization",
+     "MovingCompany",
+     "LocalBusiness"
+    ],
+    "@id": "https://theflatratemovers.com/#organization",
+    "name": "The Flat Rate Movers",
+    "legalName": "The Flat Rate Movers LLC",
+    "url": "https://theflatratemovers.com/",
+    "foundingDate": "2010-06",
+    "email": "ratemovers@gmail.com",
+    "telephone": "+1-540-422-2153",
+    "priceRange": "$$",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "116 W Piccadilly St Suite 11",
+     "addressLocality": "Winchester",
+     "addressRegion": "VA",
+     "postalCode": "22601",
+     "addressCountry": "US"
+    },
+    "geo": {
+     "@type": "GeoCoordinates",
+     "latitude": 39.18711576,
+     "longitude": -78.1668352
+    },
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q141969215",
+     "https://github.com/TheFlatRateMovers",
+     "https://www.youtube.com/@theflatratemovers",
+     "https://www.instagram.com/theflatratemoversllc/",
+     "https://www.threads.com/@theflatratemoversllc",
+     "https://medium.com/@ratemovers",
+     "https://lnk.bio/theflatratemovers",
+     "https://x.com/ratemovers"
+    ]
+   },
+   "publisher": {
+    "@id": "https://theflatratemovers.com/#organization"
+   },
+   "version": "1.1.0",
+   "generatedFrom": "estate records (services, signed index, geo, ports, corridors)"
+  },
+  {
+   "@type": "Dataset",
+   "@id": "https://theflatratemovers.com/datasets-frmi-registry.json#frmi-registry-domains",
+   "name": "FRMI Registry \u2014 Domain Rollup",
+   "description": "The eight FRMI domains and their entry counts at this generation: Market 1, Logistics 3, Service 39, Geographic 13, AI Search 6, Knowledge 103, Automation 9, Verification 3. Knowledge is the deepest layer (the dataset library, graphs, index and mirrors); Service carries the 38 services and the intent rubric; Geographic binds the service-area record, the eight ports and the corridors; Automation carries the estate API and the seven MCP tools; AI Search carries the branch profiles and the standing search passes; Logistics carries the operational surfaces (quote tool, move tracker, survey room); Verification carries the audit layer and the verification suite; Market holds the buyer-intelligence database as the registry's one internal entry.",
+   "inLanguage": "en-US",
+   "datePublished": "2026-12-12",
+   "dateModified": "2026-12-12",
+   "isAccessibleForFree": true,
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "creator": {
+    "@type": [
+     "Organization",
+     "MovingCompany",
+     "LocalBusiness"
+    ],
+    "@id": "https://theflatratemovers.com/#organization",
+    "name": "The Flat Rate Movers",
+    "legalName": "The Flat Rate Movers LLC",
+    "url": "https://theflatratemovers.com/",
+    "foundingDate": "2010-06",
+    "email": "ratemovers@gmail.com",
+    "telephone": "+1-540-422-2153",
+    "priceRange": "$$",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "116 W Piccadilly St Suite 11",
+     "addressLocality": "Winchester",
+     "addressRegion": "VA",
+     "postalCode": "22601",
+     "addressCountry": "US"
+    },
+    "geo": {
+     "@type": "GeoCoordinates",
+     "latitude": 39.18711576,
+     "longitude": -78.1668352
+    },
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q141969215",
+     "https://github.com/TheFlatRateMovers",
+     "https://www.youtube.com/@theflatratemovers",
+     "https://www.instagram.com/theflatratemoversllc/",
+     "https://www.threads.com/@theflatratemoversllc",
+     "https://medium.com/@ratemovers",
+     "https://lnk.bio/theflatratemovers",
+     "https://x.com/ratemovers"
+    ]
+   },
+   "publisher": {
+    "@id": "https://theflatratemovers.com/#organization"
+   }
+  },
+  {
+   "@type": "Dataset",
+   "@id": "https://theflatratemovers.com/datasets-frmi-registry.json#frmi-registry-entries",
+   "name": "FRMI Registry \u2014 Entries",
+   "description": "The registry's entry layer: 177 entries across the eight domains (Market 1, Logistics 3, Service 39, Geographic 13, AI Search 6, Knowledge 103, Automation 9, Verification 3), each entry carrying its asset's canonical reference and a status (live or internal) derived from the estate's records at generation, never asserted. The full entry list rides this file as an ItemList node, so any machine reading the file holds the whole registry.",
+   "inLanguage": "en-US",
+   "datePublished": "2026-12-12",
+   "dateModified": "2026-12-12",
+   "isAccessibleForFree": true,
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "creator": {
+    "@type": [
+     "Organization",
+     "MovingCompany",
+     "LocalBusiness"
+    ],
+    "@id": "https://theflatratemovers.com/#organization",
+    "name": "The Flat Rate Movers",
+    "legalName": "The Flat Rate Movers LLC",
+    "url": "https://theflatratemovers.com/",
+    "foundingDate": "2010-06",
+    "email": "ratemovers@gmail.com",
+    "telephone": "+1-540-422-2153",
+    "priceRange": "$$",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "116 W Piccadilly St Suite 11",
+     "addressLocality": "Winchester",
+     "addressRegion": "VA",
+     "postalCode": "22601",
+     "addressCountry": "US"
+    },
+    "geo": {
+     "@type": "GeoCoordinates",
+     "latitude": 39.18711576,
+     "longitude": -78.1668352
+    },
+    "sameAs": [
+     "https://www.wikidata.org/wiki/Q141969215",
+     "https://github.com/TheFlatRateMovers",
+     "https://www.youtube.com/@theflatratemovers",
+     "https://www.instagram.com/theflatratemoversllc/",
+     "https://www.threads.com/@theflatratemoversllc",
+     "https://medium.com/@ratemovers",
+     "https://lnk.bio/theflatratemovers",
+     "https://x.com/ratemovers"
+    ]
+   },
+   "publisher": {
+    "@id": "https://theflatratemovers.com/#organization"
+   },
+   "hasPart": {
+    "@id": "https://theflatratemovers.com/datasets-frmi-registry.json#frmi-registry-entries-list"
+   }
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://theflatratemovers.com/datasets-frmi-registry.json#frmi-registry-entries-list",
+   "name": "FRMI Registry \u2014 Full Entry List",
+   "numberOfItems": 177,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-residential",
+      "name": "Residential Moving",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/residential/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-commercial",
+      "name": "Commercial and Office Moving",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/commercial/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-local-regional",
+      "name": "Local and Regional Moving",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/local-regional/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-long-distance",
+      "name": "Long-Distance Moving",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/long-distance/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-packing",
+      "name": "Packing and Unpacking",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/packing/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-sir-heavy",
+      "name": "SIR Heavy Asset Relocation (KIM-GS Protocol)",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/sir-heavy/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-gun-safe",
+      "name": "Gun Safe Moving",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/gun-safe/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-piano-antique",
+      "name": "Piano, Antique and White-Glove Moving",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/piano-antique/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-ispm15",
+      "name": "ISPM 15 Export Packing",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/ispm15/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-crating",
+      "name": "Custom Crating",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/crating/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-transloading",
+      "name": "Loading, Transloading and Container Services",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/transloading/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-final-mile",
+      "name": "Final-Mile Delivery",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/final-mile/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-white-glove",
+      "name": "White-Glove Delivery",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/white-glove/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 14,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-office-moving",
+      "name": "Office Moving",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/office-moving/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 15,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-industrial-offices",
+      "name": "Industrial Offices Moving",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/industrial-offices/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 16,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-government",
+      "name": "Government Moving",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/government/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 17,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-military",
+      "name": "Military Moving",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/military/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 18,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-route81",
+      "name": "Route 81 Corridor Moving and Dispatch",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/route81/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 19,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-industrial-commercial",
+      "name": "Industrial & Commercial Services",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/industrial-commercial/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 20,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-senior-moving",
+      "name": "Senior Moving",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/senior-moving/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 21,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-warehouse-relocation",
+      "name": "Warehouse Relocation",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/warehouse-relocation/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 22,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-it-relocation",
+      "name": "IT Relocation & Setup",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/it-relocation/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 23,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-transloading-winchester-va",
+      "name": "Transloading Services \u2014 Winchester VA",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/transloading-winchester-va/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 24,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-moving-and-storage",
+      "name": "Moving and Storage",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/moving-and-storage/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 25,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-junk-removal",
+      "name": "Junk Removal",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/junk-removal/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 26,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-warehouse-racking-relocation",
+      "name": "Warehouse Racking Relocation",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/warehouse-racking-relocation/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 27,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-ffe-logistics",
+      "name": "FF&E Logistics",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/ffe-logistics/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 28,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-data-center-relocation",
+      "name": "Data Center Relocation \u2014 Physical Layer",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/data-center-relocation/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 29,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-medical-lab-relocation",
+      "name": "Medical & Laboratory Equipment Relocation Logistics",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/medical-lab-relocation/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 30,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-freight-rework-transloading",
+      "name": "Freight Rework & Transloading",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/freight-rework-transloading/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 31,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-logistics-project-management",
+      "name": "Logistics Project Management",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/logistics-project-management/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 32,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-3pl-support",
+      "name": "3PL Support Services",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/3pl-support/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 33,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-vault-door",
+      "name": "Vault Door Relocation & Installation",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/vault-door/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 34,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-hoarding-cleanup",
+      "name": "Hoarding Cleanup & Cleanout",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/hoarding-cleanup/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 35,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-vaulted-storage",
+      "name": "Vaulted Storage & Wooden Storage Vaults",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/vaulted-storage/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 36,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-installation-labor",
+      "name": "Installation Labor & Coverage Services",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/installation-labor/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 37,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-dulles-greenway-corridor",
+      "name": "Dulles Greenway Corridor Moving and Dispatch",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/dulles-greenway-corridor/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 38,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-service-decommissioning",
+      "name": "Decommissioning Services",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/services.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/decommissioning/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 39,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-answer-evidence-questions-10",
+      "name": "datasets-answer-evidence-questions-10",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-answer-evidence-questions-10.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 40,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-answer-evidence-questions-2",
+      "name": "datasets-answer-evidence-questions-2",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-answer-evidence-questions-2.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 41,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-answer-evidence-questions-3",
+      "name": "datasets-answer-evidence-questions-3",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-answer-evidence-questions-3.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 42,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-answer-evidence-questions-4",
+      "name": "datasets-answer-evidence-questions-4",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-answer-evidence-questions-4.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 43,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-answer-evidence-questions-5",
+      "name": "datasets-answer-evidence-questions-5",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-answer-evidence-questions-5.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 44,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-answer-evidence-questions-6",
+      "name": "datasets-answer-evidence-questions-6",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-answer-evidence-questions-6.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 45,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-answer-evidence-questions-7",
+      "name": "datasets-answer-evidence-questions-7",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-answer-evidence-questions-7.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 46,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-answer-evidence-questions-8",
+      "name": "datasets-answer-evidence-questions-8",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-answer-evidence-questions-8.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 47,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-answer-evidence-questions-9",
+      "name": "datasets-answer-evidence-questions-9",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-answer-evidence-questions-9.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 48,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-answer-evidence-questions",
+      "name": "datasets-answer-evidence-questions",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-answer-evidence-questions.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 49,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-answer-evidence",
+      "name": "datasets-answer-evidence",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-answer-evidence.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 50,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-archive-registry",
+      "name": "datasets-archive-registry",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-archive-registry.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 51,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-b2b-specialty-rubric",
+      "name": "datasets-b2b-specialty-rubric",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-b2b-specialty-rubric.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 52,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-berkeley-springs-wv",
+      "name": "datasets-berkeley-springs-wv",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-berkeley-springs-wv.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 53,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-berryville-va",
+      "name": "datasets-berryville-va",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-berryville-va.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 54,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-catalog-registry",
+      "name": "datasets-catalog-registry",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-catalog-registry.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 55,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-charles-town-wv",
+      "name": "datasets-charles-town-wv",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-charles-town-wv.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 56,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-commercial",
+      "name": "datasets-commercial",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-commercial.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 57,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-coverage",
+      "name": "datasets-coverage",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-coverage.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 58,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-crating",
+      "name": "datasets-crating",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-crating.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 59,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-crawl-presence",
+      "name": "datasets-crawl-presence",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-crawl-presence.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 60,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-data-center-relocation",
+      "name": "datasets-data-center-relocation",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-data-center-relocation.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 61,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-decommissioning",
+      "name": "datasets-decommissioning",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-decommissioning.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 62,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-dulles-greenway-corridor",
+      "name": "datasets-dulles-greenway-corridor",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-dulles-greenway-corridor.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 63,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-ffe-logistics",
+      "name": "datasets-ffe-logistics",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-ffe-logistics.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 64,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-final-mile",
+      "name": "datasets-final-mile",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-final-mile.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 65,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-freight-rework",
+      "name": "datasets-freight-rework",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-freight-rework.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 66,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-frmi-registry",
+      "name": "datasets-frmi-registry",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-frmi-registry.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 67,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-front-royal-va",
+      "name": "datasets-front-royal-va",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-front-royal-va.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 68,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-government",
+      "name": "datasets-government",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-government.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 69,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-gun-safe",
+      "name": "datasets-gun-safe",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-gun-safe.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 70,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-hoarding-cleanup",
+      "name": "datasets-hoarding-cleanup",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-hoarding-cleanup.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 71,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-industrial-commercial",
+      "name": "datasets-industrial-commercial",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-industrial-commercial.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 72,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-industrial-offices",
+      "name": "datasets-industrial-offices",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-industrial-offices.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 73,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-installation-labor",
+      "name": "datasets-installation-labor",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-installation-labor.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 74,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-intent-coverage",
+      "name": "datasets-intent-coverage",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-intent-coverage.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 75,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-intent-rows-2",
+      "name": "datasets-intent-rows-2",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-intent-rows-2.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 76,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-intent-rows-3",
+      "name": "datasets-intent-rows-3",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-intent-rows-3.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 77,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-intent-rows-4",
+      "name": "datasets-intent-rows-4",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-intent-rows-4.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 78,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-intent-rows-5",
+      "name": "datasets-intent-rows-5",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-intent-rows-5.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 79,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-intent-rows",
+      "name": "datasets-intent-rows",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-intent-rows.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 80,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-inwood-wv",
+      "name": "datasets-inwood-wv",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-inwood-wv.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 81,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-ispm15",
+      "name": "datasets-ispm15",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-ispm15.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 82,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-it",
+      "name": "datasets-it",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-it.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 83,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-junk-removal",
+      "name": "datasets-junk-removal",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-junk-removal.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 84,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-local-graph-registry",
+      "name": "datasets-local-graph-registry",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-local-graph-registry.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 85,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-local-regional",
+      "name": "datasets-local-regional",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-local-regional.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 86,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-logistics-project-management",
+      "name": "datasets-logistics-project-management",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-logistics-project-management.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 87,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-long-distance",
+      "name": "datasets-long-distance",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-long-distance.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 88,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-luxury-estate-relocation",
+      "name": "datasets-luxury-estate-relocation",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-luxury-estate-relocation.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 89,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-martinsburg-wv",
+      "name": "datasets-martinsburg-wv",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-martinsburg-wv.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 90,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-medical-lab-relocation",
+      "name": "datasets-medical-lab-relocation",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-medical-lab-relocation.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 91,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-military",
+      "name": "datasets-military",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-military.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 92,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-moving-and-storage",
+      "name": "datasets-moving-and-storage",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-moving-and-storage.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 93,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-new-market-va",
+      "name": "datasets-new-market-va",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-new-market-va.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 94,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-ocean-container",
+      "name": "datasets-ocean-container",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-ocean-container.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 95,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-office-decommissioning",
+      "name": "datasets-office-decommissioning",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-office-decommissioning.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 96,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-office",
+      "name": "datasets-office",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-office.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 97,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-packing",
+      "name": "datasets-packing",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-packing.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 98,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-page-data-pool",
+      "name": "datasets-page-data-pool",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-page-data-pool.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 99,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-philaport",
+      "name": "datasets-philaport",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-philaport.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 100,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-piano-antique",
+      "name": "datasets-piano-antique",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-piano-antique.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 101,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-port-of-baltimore",
+      "name": "datasets-port-of-baltimore",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-port-of-baltimore.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 102,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-port-of-huntington",
+      "name": "datasets-port-of-huntington",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-port-of-huntington.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 103,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-port-of-new-york-new-jersey",
+      "name": "datasets-port-of-new-york-new-jersey",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-port-of-new-york-new-jersey.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 104,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-port-of-virginia",
+      "name": "datasets-port-of-virginia",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-port-of-virginia.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 105,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-port-of-wilmington",
+      "name": "datasets-port-of-wilmington",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-port-of-wilmington.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 106,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-ports",
+      "name": "datasets-ports",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-ports.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 107,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-quote-tool",
+      "name": "datasets-quote-tool",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-quote-tool.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 108,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-residential",
+      "name": "datasets-residential",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-residential.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 109,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-richmond-marine-terminal",
+      "name": "datasets-richmond-marine-terminal",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-richmond-marine-terminal.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 110,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-route81",
+      "name": "datasets-route81",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-route81.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 111,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-search-index-clusters-2",
+      "name": "datasets-search-index-clusters-2",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-search-index-clusters-2.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 112,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-search-index-clusters-3",
+      "name": "datasets-search-index-clusters-3",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-search-index-clusters-3.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 113,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-search-index-clusters-4",
+      "name": "datasets-search-index-clusters-4",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-search-index-clusters-4.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 114,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-search-index-clusters",
+      "name": "datasets-search-index-clusters",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-search-index-clusters.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 115,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-search-index",
+      "name": "datasets-search-index",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-search-index.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 116,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-senior",
+      "name": "datasets-senior",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-senior.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 117,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-shepherdstown-wv",
+      "name": "datasets-shepherdstown-wv",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-shepherdstown-wv.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 118,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-sir-heavy",
+      "name": "datasets-sir-heavy",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-sir-heavy.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 119,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-strasburg-va",
+      "name": "datasets-strasburg-va",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-strasburg-va.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 120,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-transloading-inland-port",
+      "name": "datasets-transloading-inland-port",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-transloading-inland-port.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 121,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-transloading-winchester",
+      "name": "datasets-transloading-winchester",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-transloading-winchester.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 122,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-transloading",
+      "name": "datasets-transloading",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-transloading.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 123,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-vault-door-case-study",
+      "name": "datasets-vault-door-case-study",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-vault-door-case-study.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 124,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-vault-doors",
+      "name": "datasets-vault-doors",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-vault-doors.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 125,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-vault-security",
+      "name": "datasets-vault-security",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-vault-security.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 126,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-vaulted-storage",
+      "name": "datasets-vaulted-storage",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-vaulted-storage.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 127,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-videos",
+      "name": "datasets-videos",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-videos.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 128,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-warehouse-racking-relocation",
+      "name": "datasets-warehouse-racking-relocation",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-warehouse-racking-relocation.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 129,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-warehouse-racking",
+      "name": "datasets-warehouse-racking",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-warehouse-racking.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 130,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-warehouse",
+      "name": "datasets-warehouse",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-warehouse.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 131,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-washington-va",
+      "name": "datasets-washington-va",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-washington-va.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 132,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-white-glove",
+      "name": "datasets-white-glove",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-white-glove.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 133,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-winchester-va",
+      "name": "datasets-winchester-va",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-winchester-va.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 134,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-datasets-woodstock-va",
+      "name": "datasets-woodstock-va",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "dataset"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets-woodstock-va.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 135,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-geographic-service-area",
+      "name": "Service-area geo record (335 features)",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "geographic"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "geo-record"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/service-area.geojson"
+       }
+      ],
+      "url": "https://theflatratemovers.com/service-area.geojson"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 136,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-geographic-port-port-virginia-inland-port",
+      "name": "Virginia Inland Port",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "geographic"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "port"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/ports.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets/ports/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 137,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-geographic-port-port-of-virginia-norfolk",
+      "name": "Port of Virginia \u2014 Norfolk Harbor",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "geographic"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "port"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/ports.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets/ports/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 138,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-geographic-port-port-richmond-marine-terminal",
+      "name": "Richmond Marine Terminal",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "geographic"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "port"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/ports.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets/ports/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 139,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-geographic-port-port-of-baltimore",
+      "name": "Helen Delich Bentley Port of Baltimore",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "geographic"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "port"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/ports.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets/ports/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 140,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-geographic-port-port-of-wilmington-de",
+      "name": "Port of Wilmington",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "geographic"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "port"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/ports.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets/ports/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 141,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-geographic-port-port-philaport",
+      "name": "PhilaPort \u2014 Port of Philadelphia",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "geographic"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "port"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/ports.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets/ports/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 142,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-geographic-port-port-of-huntington-tri-state",
+      "name": "Port of Huntington Tri-State",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "geographic"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "port"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/ports.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets/ports/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 143,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-geographic-port-port-of-new-york-new-jersey",
+      "name": "Port of New York and New Jersey",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "geographic"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "port"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/ports.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets/ports/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 144,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-geographic-corridor-i-81",
+      "name": "Interstate 81",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "geographic"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "corridor"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/corridors.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 145,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-geographic-corridor-i-66",
+      "name": "Interstate 66",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "geographic"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "corridor"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/corridors.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 146,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-geographic-corridor-i-70",
+      "name": "Interstate 70",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "geographic"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "corridor"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/corridors.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 147,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-geographic-corridor-va-267-dulles-greenway",
+      "name": "Dulles Greenway (VA-267)",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "geographic"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "corridor"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "data/corridors.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 148,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-entity-graph",
+      "name": "Entity graph",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "graph"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB entity-graph.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/entity-graph.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 149,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-best-graph",
+      "name": "Best-JSON entity graph",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "graph"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB best-json-entity-graph.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/best-json-entity-graph.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 150,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-master-index",
+      "name": "AI master index (2052 distributions)",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "index"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB ai-master-index.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/ai-master-index.json"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 151,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-service-intent-rubric",
+      "name": "Intent rubric (614655 buyer questions)",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "service"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "rubric"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "PUB datasets-intent-coverage.json"
+       }
+      ],
+      "url": "https://theflatratemovers.com/datasets/intent-coverage/"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 152,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-repo-ai",
+      "name": "theflatratemovers-ai repository",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "repository"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "GitHub mirror record"
+       }
+      ],
+      "url": "https://github.com/TheFlatRateMovers/theflatratemovers-ai"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 153,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-repo-machine",
+      "name": "the-flat-rate-machine repository",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "repository"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "GitHub mirror record"
+       }
+      ],
+      "url": "https://github.com/TheFlatRateMovers/the-flat-rate-machine"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 154,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-kaggle",
+      "name": "Kaggle dataset mirror",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "mirror"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "Kaggle record v38"
+       }
+      ],
+      "url": "https://www.kaggle.com/theflatratemovers"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 155,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-knowledge-zenodo",
+      "name": "Zenodo dataset record",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "knowledge"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "mirror"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "Zenodo record 24973021"
+       }
+      ],
+      "url": "https://doi.org/10.5281/zenodo.24973021"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 156,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-automation-estate-api",
+      "name": "Estate API",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "automation"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "api"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "api-worker record"
+       }
+      ],
+      "url": "https://api.theflatratemovers.com"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 157,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-automation-mcp-list_services",
+      "name": "MCP tool list_services",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "automation"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "mcp-tool"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "MCP server record (7 tools)"
+       }
+      ],
+      "url": "https://api.theflatratemovers.com/mcp"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 158,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-automation-mcp-get_service",
+      "name": "MCP tool get_service",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "automation"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "mcp-tool"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "MCP server record (7 tools)"
+       }
+      ],
+      "url": "https://api.theflatratemovers.com/mcp"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 159,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-automation-mcp-get_coverage",
+      "name": "MCP tool get_coverage",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "automation"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "mcp-tool"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "MCP server record (7 tools)"
+       }
+      ],
+      "url": "https://api.theflatratemovers.com/mcp"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 160,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-automation-mcp-list_datasets",
+      "name": "MCP tool list_datasets",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "automation"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "mcp-tool"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "MCP server record (7 tools)"
+       }
+      ],
+      "url": "https://api.theflatratemovers.com/mcp"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 161,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-automation-mcp-get_dataset",
+      "name": "MCP tool get_dataset",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "automation"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "mcp-tool"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "MCP server record (7 tools)"
+       }
+      ],
+      "url": "https://api.theflatratemovers.com/mcp"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 162,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-automation-mcp-search_intent",
+      "name": "MCP tool search_intent",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "automation"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "mcp-tool"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "MCP server record (7 tools)"
+       }
+      ],
+      "url": "https://api.theflatratemovers.com/mcp"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 163,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-automation-mcp-verify_file",
+      "name": "MCP tool verify_file",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "automation"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "mcp-tool"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "MCP server record (7 tools)"
+       }
+      ],
+      "url": "https://api.theflatratemovers.com/mcp"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 164,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-automation-mcp-registry",
+      "name": "MCP Registry listing",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "automation"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "registry-listing"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "MCP Registry (live 2026-12-08)"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-ref",
+        "name": "Reference",
+        "value": "com.theflatratemovers/estate-api"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 165,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-aisearch-gbp-winchester",
+      "name": "Google Business Profile \u2014 Winchester VA",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "ai-search"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "profile"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "GBP record"
+       }
+      ],
+      "url": "https://g.page/r/CbATJuStoSKMEBI/review"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 166,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-aisearch-gbp-martinsburg",
+      "name": "Google Business Profile \u2014 Martinsburg WV",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "ai-search"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "profile"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "GBP record"
+       }
+      ],
+      "url": "https://g.page/r/CfUpABASm8DSEBM/review"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 167,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-aisearch-gsc-indexing-pass",
+      "name": "Search Console indexing pass",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "ai-search"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "standing-pass"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "scheduled-job record"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-ref",
+        "name": "Reference",
+        "value": "cron"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 168,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-aisearch-sitemap-green-sweep",
+      "name": "Sitemap green sweep",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "ai-search"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "standing-pass"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "scheduled-job record"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-ref",
+        "name": "Reference",
+        "value": "cron"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 169,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-aisearch-aio-reprobe",
+      "name": "AI Overview re-probe",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "ai-search"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "standing-pass"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "scheduled-job record"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-ref",
+        "name": "Reference",
+        "value": "cron"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 170,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-aisearch-pack-board",
+      "name": "Local pack board",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "ai-search"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "standing-pass"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "scheduled-job record"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-ref",
+        "name": "Reference",
+        "value": "cron"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 171,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-verification-audit-layer",
+      "name": "Estate audit layer (drift read, counts, diagnosis)",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "verification"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "audit"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "audit-layer record"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-ref",
+        "name": "Reference",
+        "value": "scripts/audit-drift.mjs"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 172,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-verification-verify-suite",
+      "name": "Verification suite (246 checks)",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "verification"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "gate"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "verify.js record"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-ref",
+        "name": "Reference",
+        "value": "scripts/verify.js"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 173,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-verification-drift-read",
+      "name": "Daily drift read",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "verification"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "standing-pass"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "scheduled-job record"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-ref",
+        "name": "Reference",
+        "value": "cron"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 174,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-market-buyer-intelligence",
+      "name": "Buyer-intelligence layer (organizations, facilities, demand)",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "market"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "database"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "internal"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "goal record (internal-only)"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-ref",
+        "name": "Reference",
+        "value": "workspace/goals/buyer-intelligence-layer-for-flat-rate-movers"
+       }
+      ]
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 175,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-logistics-move-tracker",
+      "name": "Client Move Tracker",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "logistics"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "operational"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "tracker record (live 2026-11-25)"
+       }
+      ],
+      "url": "https://flat-rate-move-tracker.pages.dev/dashboard"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 176,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-logistics-survey-room",
+      "name": "Survey room (video walkthroughs)",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "logistics"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "operational"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "survey record"
+       }
+      ],
+      "url": "https://flat-rate-survey-room.pages.dev"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 177,
+     "item": {
+      "@type": "Thing",
+      "identifier": "frmi-logistics-quote-tool",
+      "name": "Flat Rate Quote Tool",
+      "additionalProperty": [
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-domain",
+        "name": "FRMI domain",
+        "value": "logistics"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-kind",
+        "name": "Asset kind",
+        "value": "operational"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-status",
+        "name": "Status",
+        "value": "live"
+       },
+       {
+        "@type": "PropertyValue",
+        "propertyID": "frmi-source",
+        "name": "Source record",
+        "value": "quote-tool goal record"
+       }
+      ],
+      "url": "https://theflatratemovers.com/flat-rate-quote-tool/"
+     }
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://theflatratemovers.com/datasets-frmi-registry.json#frmi-registry-method",
+   "headline": "How the FRMI registry is built and verified",
+   "inLanguage": "en-US",
+   "datePublished": "2026-12-12",
+   "dateModified": "2026-12-12",
+   "author": {
+    "@id": "https://theflatratemovers.com/#organization"
+   },
+   "publisher": {
+    "@id": "https://theflatratemovers.com/#organization"
+   },
+   "description": "The registry is produced by a generator that reads only the estate's own records: the services record (data/services.json), the signed AI master index (dataset files and counts), the service-area geo record, the ports and corridors records, and the standing records of the API, the MCP server and the search passes. No entry is hand-typed. A status of live means the asset is verified on the live estate, never merely present in a staging tree; the buyer-intelligence database is the single internal entry, recorded because the system maps itself in full, and it is never published. The registry is re-derived from the records at every release cycle, sealed into the signed provenance index under the estate's Ed25519 key, and served identically as a dataset file, through the estate API and through the MCP server, so a machine can verify any entry against the same records that produced it."
+  }
+ ]
+}

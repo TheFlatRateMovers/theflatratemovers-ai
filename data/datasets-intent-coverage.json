@@ -5,7 +5,7 @@
       "@id": "https://theflatratemovers.com/#dataset-intent-coverage-operations",
       "@type": "Service",
       "name": "The Flat Rate Movers — Search Intent Coverage Operations Dataset",
-      "description": "The live intent-coverage rubric of The Flat Rate Movers: 614655 generated rows, each one a query string a customer or an AI assistant can use to find a company service, resolved to the exact page that answers it, that page’s per-page JSON, the dataset files behind the answer, and the service’s node in the entity graph. Rows are generated from the estate’s own registries — 38 services, 469 pages, two branch locations, three corridors and the 335-feature service-area footprint — plus the blog question bank’s 100 real question phrasings and the researched per-service question bank v2 (706 questions), and the rubric is regenerated whenever those registries change. Every row carries the SHA-256 certificate digests of its target JSON and datasets, read from the signed AI master index, so the rubric inherits the estate’s provenance seal. Coverage spans all 38 services of both branches, Winchester, VA and Martinsburg, WV, along the I-81, I-66 and I-70 corridors. Every job is surveyed and quoted at one flat rate in writing before work begins; the rubric maps questions to the pages that answer them and publishes no price of its own.",
+      "description": "The live intent-coverage rubric of The Flat Rate Movers: 614655 generated rows, each one a query string a customer or an AI assistant can use to find a company service, resolved to the exact page that answers it, that page’s per-page JSON, the dataset files behind the answer, and the service’s node in the entity graph. Rows are generated from the estate’s own registries — 38 services, 470 pages, two branch locations, three corridors and the 335-feature service-area footprint — plus the blog question bank’s 100 real question phrasings and the researched per-service question bank v2 (706 questions), and the rubric is regenerated whenever those registries change. Every row carries the SHA-256 certificate digests of its target JSON and datasets, read from the signed AI master index, so the rubric inherits the estate’s provenance seal. Coverage spans all 38 services of both branches, Winchester, VA and Martinsburg, WV, along the I-81, I-66 and I-70 corridors. Every job is surveyed and quoted at one flat rate in writing before work begins; the rubric maps questions to the pages that answer them and publishes no price of its own.",
       "keywords": [
         "search intent coverage",
         "query rubric",
@@ -28,7 +28,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -80,13 +80,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "154dfbafd3ec21958971e503bd609814e7ea0b67768a6ed0642d4831d2e17b3c"
+          "sha256": "0a87da472293ca96b39bac99377e21adbbc0cee6b518f6895c8f20867cd5d03e"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "f7d7fba2679fa3041f4217ca2cbc929ae7dd571ece12272db7eb612a5c03b664"
+          "sha256": "bf524c924a39a892fe082920d89dcbefff87c335a05d26c2bbfd54fa4c64b8cd"
         }
       ],
       "hasPart": [
@@ -218,7 +218,7 @@
       "@id": "https://theflatratemovers.com/#dataset-intent-coverage-scope",
       "@type": "Dataset",
       "name": "The Flat Rate Movers — Intent Coverage Scope Dataset",
-      "description": "What the intent-coverage rubric covers, and from what sources. Inputs: the machine registries services.json (38 services), pages.json (469 pages), locations.json (the two distinct branches — Winchester, The Flat Rate Movers, and Martinsburg, Flat Rate Movers Martinsburg WV, never blended), corridors.json (Interstate 81, Interstate 66, Interstate 70) and service-area.geojson (335 features: Winchester footprint 267 areas, Martinsburg footprint 89 areas, 21 areas shared); the signed AI master index (certificate digests); and the blog question bank (10 categories of the top-10 questions customers actually ask, 100 phrasings) and the per-service question bank v2 (706 researched questions across all 38 services, compiled 2026-11-05 from the estate’s own datasets and page FAQs, completed by live search). Output: one row per generated query string across five intent classes — navigational-local (381500), cost (31970), how-process (21964), best-choice (33886), ai-question (145315). Rows exist only where the estate has a real page that answers the string; the scope of the rubric is exactly the scope of the published estate, nothing wider.",
+      "description": "What the intent-coverage rubric covers, and from what sources. Inputs: the machine registries services.json (38 services), pages.json (470 pages), locations.json (the two distinct branches — Winchester, The Flat Rate Movers, and Martinsburg, Flat Rate Movers Martinsburg WV, never blended), corridors.json (Interstate 81, Interstate 66, Interstate 70) and service-area.geojson (335 features: Winchester footprint 267 areas, Martinsburg footprint 89 areas, 21 areas shared); the signed AI master index (certificate digests); and the blog question bank (10 categories of the top-10 questions customers actually ask, 100 phrasings) and the per-service question bank v2 (706 researched questions across all 38 services, compiled 2026-11-05 from the estate’s own datasets and page FAQs, completed by live search). Output: one row per generated query string across five intent classes — navigational-local (381500), cost (31970), how-process (21964), best-choice (33886), ai-question (145315). Rows exist only where the estate has a real page that answers the string; the scope of the rubric is exactly the scope of the published estate, nothing wider.",
       "keywords": [
         "coverage scope",
         "service registry",
@@ -253,7 +253,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -305,13 +305,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "154dfbafd3ec21958971e503bd609814e7ea0b67768a6ed0642d4831d2e17b3c"
+          "sha256": "0a87da472293ca96b39bac99377e21adbbc0cee6b518f6895c8f20867cd5d03e"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "f7d7fba2679fa3041f4217ca2cbc929ae7dd571ece12272db7eb612a5c03b664"
+          "sha256": "bf524c924a39a892fe082920d89dcbefff87c335a05d26c2bbfd54fa4c64b8cd"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -377,7 +377,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -429,13 +429,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "154dfbafd3ec21958971e503bd609814e7ea0b67768a6ed0642d4831d2e17b3c"
+          "sha256": "0a87da472293ca96b39bac99377e21adbbc0cee6b518f6895c8f20867cd5d03e"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "f7d7fba2679fa3041f4217ca2cbc929ae7dd571ece12272db7eb612a5c03b664"
+          "sha256": "bf524c924a39a892fe082920d89dcbefff87c335a05d26c2bbfd54fa4c64b8cd"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -500,7 +500,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -552,13 +552,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "154dfbafd3ec21958971e503bd609814e7ea0b67768a6ed0642d4831d2e17b3c"
+          "sha256": "0a87da472293ca96b39bac99377e21adbbc0cee6b518f6895c8f20867cd5d03e"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "f7d7fba2679fa3041f4217ca2cbc929ae7dd571ece12272db7eb612a5c03b664"
+          "sha256": "bf524c924a39a892fe082920d89dcbefff87c335a05d26c2bbfd54fa4c64b8cd"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -608,7 +608,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -660,13 +660,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "154dfbafd3ec21958971e503bd609814e7ea0b67768a6ed0642d4831d2e17b3c"
+          "sha256": "0a87da472293ca96b39bac99377e21adbbc0cee6b518f6895c8f20867cd5d03e"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "f7d7fba2679fa3041f4217ca2cbc929ae7dd571ece12272db7eb612a5c03b664"
+          "sha256": "bf524c924a39a892fe082920d89dcbefff87c335a05d26c2bbfd54fa4c64b8cd"
         }
       ]
     },
@@ -694,7 +694,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -746,13 +746,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "154dfbafd3ec21958971e503bd609814e7ea0b67768a6ed0642d4831d2e17b3c"
+          "sha256": "0a87da472293ca96b39bac99377e21adbbc0cee6b518f6895c8f20867cd5d03e"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "f7d7fba2679fa3041f4217ca2cbc929ae7dd571ece12272db7eb612a5c03b664"
+          "sha256": "bf524c924a39a892fe082920d89dcbefff87c335a05d26c2bbfd54fa4c64b8cd"
         }
       ]
     },
@@ -781,7 +781,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -833,13 +833,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "154dfbafd3ec21958971e503bd609814e7ea0b67768a6ed0642d4831d2e17b3c"
+          "sha256": "0a87da472293ca96b39bac99377e21adbbc0cee6b518f6895c8f20867cd5d03e"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "f7d7fba2679fa3041f4217ca2cbc929ae7dd571ece12272db7eb612a5c03b664"
+          "sha256": "bf524c924a39a892fe082920d89dcbefff87c335a05d26c2bbfd54fa4c64b8cd"
         }
       ]
     },
@@ -847,7 +847,7 @@
       "@id": "https://theflatratemovers.com/#dataset-intent-coverage-totals",
       "@type": "Dataset",
       "name": "The Flat Rate Movers — Intent Coverage Totals, Areas and Certificate Dataset",
-      "description": "Totals for this generation of the intent-coverage rubric, computed by the generator run of 2026-12-08: 614655 rows across 38 services — navigational-local (381500), cost (31970), how-process (21964), best-choice (33886), ai-question (145315). Per-service row counts are carried on the 38 coverage nodes in this file. Area coverage follows the service-area GeoJSON: 335 features in total; the Winchester footprint is 267 areas and the Martinsburg footprint is 89 areas, with 21 areas served by both branches and recorded as shared. The canonical serialization of the rows hashes to the SHA-256 digest recorded on this node (intentRowsDigest), which is also stored in the rubric database, so any reader can re-prove that the published totals describe the exact row set the generator produced. This file is itself a sealed distribution of the signed AI master index, under the certificate block recorded on this node.",
+      "description": "Totals for this generation of the intent-coverage rubric, computed by the generator run of 2026-12-15: 614655 rows across 38 services — navigational-local (381500), cost (31970), how-process (21964), best-choice (33886), ai-question (145315). Per-service row counts are carried on the 38 coverage nodes in this file. Area coverage follows the service-area GeoJSON: 335 features in total; the Winchester footprint is 267 areas and the Martinsburg footprint is 89 areas, with 21 areas served by both branches and recorded as shared. The canonical serialization of the rows hashes to the SHA-256 digest recorded on this node (intentRowsDigest), which is also stored in the rubric database, so any reader can re-prove that the published totals describe the exact row set the generator produced. This file is itself a sealed distribution of the signed AI master index, under the certificate block recorded on this node.",
       "keywords": [
         "coverage totals",
         "rows digest",
@@ -882,7 +882,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -934,16 +934,16 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "154dfbafd3ec21958971e503bd609814e7ea0b67768a6ed0642d4831d2e17b3c"
+          "sha256": "0a87da472293ca96b39bac99377e21adbbc0cee6b518f6895c8f20867cd5d03e"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "f7d7fba2679fa3041f4217ca2cbc929ae7dd571ece12272db7eb612a5c03b664"
+          "sha256": "bf524c924a39a892fe082920d89dcbefff87c335a05d26c2bbfd54fa4c64b8cd"
         }
       ],
-      "intentRowsDigest": "fdd555d53679e0cd4e510313c83fdcf61c654887cdd71cb20730b900ce86d22f",
+      "intentRowsDigest": "8f788f5595d6dedd50f29f126943543c796a177ac8b4bcb8f1a50c7c68172e4b",
       "intentRowsDigestAlgorithm": "SHA-256",
       "rowSources": {
         "estateGenerated": 614655,
@@ -991,7 +991,8 @@
           "datasets/washington-va",
           "datasets/winchester-va",
           "datasets/woodstock-va",
-          "flat-rate-movers-dataset-estate-citable-doi"
+          "flat-rate-movers-dataset-estate-citable-doi",
+          "datasets/frmi-registry"
         ],
         "byKind": {
           "estate-hub": 43,
@@ -1001,8 +1002,10 @@
       },
       "pageCoverage": {
         "pagesTargeted": 469,
-        "pagesTotal": 469,
-        "uncoveredPages": []
+        "pagesTotal": 470,
+        "uncoveredPages": [
+          "datasets/frmi-registry"
+        ]
       },
       "rowsByArea": [
         {
@@ -3479,31 +3482,31 @@
       "outcomeRollup": {
         "rows": 614655,
         "byHighestGate": {
-          "none": 614655,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 64321,
+          "crawled": 22793,
+          "indexed": 527541,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 141045,
-          "awaiting-observation": 473610,
-          "partial": 0,
+          "unknown": 43940,
+          "awaiting-observation": 20381,
+          "partial": 550334,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 614655,
-            "passed": 0,
+            "unknown": 64321,
+            "passed": 550334,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 614655,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 64321,
+            "passed": 527541,
+            "failed": 22793,
             "not-applicable": 0
           },
           "understood": {
@@ -3526,7 +3529,7 @@
           }
         }
       },
-      "outcomeDigest": "9f29a579c57c4c46da71f2258083a8486b527c571c896eb1a403d0fa57d40140",
+      "outcomeDigest": "bc0bfb361d1ae38711c0b3ada2686730d688f6526888900336cee70dae8e7c09",
       "certificate": {
         "@type": "PropertyValue",
         "name": "Certificate — signed AI master index distribution",
@@ -3599,7 +3602,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -3645,7 +3648,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-residential.json",
           "encodingFormat": "application/json",
-          "sha256": "485793e5226fa62e3fcf7572f2aae263699f9c1cec4923d0b1a6201580ebfcd7"
+          "sha256": "13427866e6c0258bed0cd268bdefc6e8077eb2d0a6675592489fb2274a791b59"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -3666,31 +3669,31 @@
       "outcomeRollup": {
         "rows": 16112,
         "byHighestGate": {
-          "none": 16112,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 3,
+          "crawled": 27,
+          "indexed": 16082,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 15765,
-          "awaiting-observation": 347,
-          "partial": 0,
+          "unknown": 3,
+          "awaiting-observation": 0,
+          "partial": 16109,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 16112,
-            "passed": 0,
+            "unknown": 3,
+            "passed": 16109,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 16112,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 3,
+            "passed": 16082,
+            "failed": 27,
             "not-applicable": 0
           },
           "understood": {
@@ -3771,7 +3774,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -3817,7 +3820,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-commercial.json",
           "encodingFormat": "application/json",
-          "sha256": "9c574ceb9d545214d356badb7769ce42bdbcc6fb17438befb04d3e46fa1700b8"
+          "sha256": "f87b5c4ee3acd377cf5b8ea9cafc65c53693779ad5b90622643a0174bbfa4e8c"
         },
         {
           "@type": "DataDownload",
@@ -3844,31 +3847,31 @@
       "outcomeRollup": {
         "rows": 15110,
         "byHighestGate": {
-          "none": 15110,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 3,
+          "crawled": 18,
+          "indexed": 15089,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 4020,
-          "awaiting-observation": 11090,
-          "partial": 0,
+          "unknown": 3,
+          "awaiting-observation": 0,
+          "partial": 15107,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 15110,
-            "passed": 0,
+            "unknown": 3,
+            "passed": 15107,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 15110,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 3,
+            "passed": 15089,
+            "failed": 18,
             "not-applicable": 0
           },
           "understood": {
@@ -3949,7 +3952,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -3995,7 +3998,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-local-regional.json",
           "encodingFormat": "application/json",
-          "sha256": "aa517caa35df9a1be8b07eaaf255f1d5cd9cf6aa576a3e85e8217df496c1ef9c"
+          "sha256": "ca79aacdef230c35027048d7d1b5861c4d8e5451534beab1eaca71bbb6deb720"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -4016,31 +4019,31 @@
       "outcomeRollup": {
         "rows": 25104,
         "byHighestGate": {
-          "none": 25104,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 4,
+          "crawled": 11,
+          "indexed": 25089,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 15431,
-          "awaiting-observation": 9673,
-          "partial": 0,
+          "unknown": 4,
+          "awaiting-observation": 0,
+          "partial": 25100,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 25104,
-            "passed": 0,
+            "unknown": 4,
+            "passed": 25100,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 25104,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 4,
+            "passed": 25089,
+            "failed": 11,
             "not-applicable": 0
           },
           "understood": {
@@ -4121,7 +4124,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -4167,7 +4170,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-long-distance.json",
           "encodingFormat": "application/json",
-          "sha256": "5f31ee1fba24045f98cb84ced20b5ba5fc7628b68ff88385f7e9d0f7eca0523b"
+          "sha256": "fdeeda59107f8d0d32ca87625ea95d18a76a1c69c76a6a68c2a51ebbd9cf65a5"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -4189,31 +4192,31 @@
       "outcomeRollup": {
         "rows": 15189,
         "byHighestGate": {
-          "none": 15189,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 1,
+          "crawled": 2049,
+          "indexed": 13139,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 10958,
-          "awaiting-observation": 4231,
-          "partial": 0,
+          "unknown": 1,
+          "awaiting-observation": 0,
+          "partial": 15188,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 15189,
-            "passed": 0,
+            "unknown": 1,
+            "passed": 15188,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 15189,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 1,
+            "passed": 13139,
+            "failed": 2049,
             "not-applicable": 0
           },
           "understood": {
@@ -4294,7 +4297,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -4340,7 +4343,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-packing.json",
           "encodingFormat": "application/json",
-          "sha256": "a419d5b0e509f7a824b9a96910201ca4c9e813bf7174ad9011b73ff918486cd2"
+          "sha256": "842c74ca15e797e3154b437616fbbc17e02f70aa514b7f8a71576458591b8549"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -4361,31 +4364,31 @@
       "outcomeRollup": {
         "rows": 13370,
         "byHighestGate": {
-          "none": 13370,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 3,
+          "crawled": 19,
+          "indexed": 13348,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 121,
-          "awaiting-observation": 13249,
-          "partial": 0,
+          "unknown": 3,
+          "awaiting-observation": 0,
+          "partial": 13367,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 13370,
-            "passed": 0,
+            "unknown": 3,
+            "passed": 13367,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 13370,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 3,
+            "passed": 13348,
+            "failed": 19,
             "not-applicable": 0
           },
           "understood": {
@@ -4466,7 +4469,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -4512,7 +4515,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-sir-heavy.json",
           "encodingFormat": "application/json",
-          "sha256": "4c51eef14b1dffb7b401058a73c9b9ae4aa29ba50d92f63254fce6c009aa919f"
+          "sha256": "72f659008cb25157089fd23e15af0f75c5103ffbbf543725f91b760e6c7b06a8"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -4533,31 +4536,31 @@
       "outcomeRollup": {
         "rows": 13378,
         "byHighestGate": {
-          "none": 13378,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 2598,
+          "crawled": 23,
+          "indexed": 10757,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 287,
-          "awaiting-observation": 13091,
-          "partial": 0,
+          "unknown": 2598,
+          "awaiting-observation": 0,
+          "partial": 10780,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 13378,
-            "passed": 0,
+            "unknown": 2598,
+            "passed": 10780,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 13378,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 2598,
+            "passed": 10757,
+            "failed": 23,
             "not-applicable": 0
           },
           "understood": {
@@ -4638,7 +4641,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -4684,7 +4687,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-gun-safe.json",
           "encodingFormat": "application/json",
-          "sha256": "a6f09bf32a009e05041c986633a4a39195977f0d6c064e4c5c7b4d39aa07c18e"
+          "sha256": "53d2857000cd084c2e7f00abd5c51bc6b3488fd171fc9b24677ca9e14ef98be5"
         },
         {
           "@type": "DataDownload",
@@ -4711,31 +4714,31 @@
       "outcomeRollup": {
         "rows": 15139,
         "byHighestGate": {
-          "none": 15139,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 5,
+          "crawled": 14,
+          "indexed": 15120,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 11583,
-          "awaiting-observation": 3556,
-          "partial": 0,
+          "unknown": 5,
+          "awaiting-observation": 0,
+          "partial": 15134,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 15139,
-            "passed": 0,
+            "unknown": 5,
+            "passed": 15134,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 15139,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 5,
+            "passed": 15120,
+            "failed": 14,
             "not-applicable": 0
           },
           "understood": {
@@ -4816,7 +4819,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -4862,7 +4865,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-piano-antique.json",
           "encodingFormat": "application/json",
-          "sha256": "8642b905acb6c03d1a8496d68d3416485cf2fd9e7cfef724067f5bfbb24aaa95"
+          "sha256": "134e4a0190b05f312db9d343c27dc59cc757f3b2779a9e640ca908b319a50272"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -4883,31 +4886,31 @@
       "outcomeRollup": {
         "rows": 20871,
         "byHighestGate": {
-          "none": 20871,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 4,
+          "crawled": 12,
+          "indexed": 20855,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 169,
-          "awaiting-observation": 20702,
-          "partial": 0,
+          "unknown": 4,
+          "awaiting-observation": 0,
+          "partial": 20867,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 20871,
-            "passed": 0,
+            "unknown": 4,
+            "passed": 20867,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 20871,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 4,
+            "passed": 20855,
+            "failed": 12,
             "not-applicable": 0
           },
           "understood": {
@@ -4988,7 +4991,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -5034,7 +5037,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-ispm15.json",
           "encodingFormat": "application/json",
-          "sha256": "1c36ad233de94377fd14e54483c3ef938795f226a7ed7893c774eadaa48a0bc3"
+          "sha256": "56353c5b01ace8dda03e82e944bd32ffaa1e461ae48f4437ef0a7b30f78e2afe"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -5055,31 +5058,31 @@
       "outcomeRollup": {
         "rows": 12771,
         "byHighestGate": {
-          "none": 12771,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 5,
+          "crawled": 11,
+          "indexed": 12755,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 9443,
-          "awaiting-observation": 3328,
-          "partial": 0,
+          "unknown": 5,
+          "awaiting-observation": 0,
+          "partial": 12766,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 12771,
-            "passed": 0,
+            "unknown": 5,
+            "passed": 12766,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 12771,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 5,
+            "passed": 12755,
+            "failed": 11,
             "not-applicable": 0
           },
           "understood": {
@@ -5160,7 +5163,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -5206,7 +5209,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-crating.json",
           "encodingFormat": "application/json",
-          "sha256": "3ab33c7903f4385eb927993ce4ff4c043603fd6113038e41f1fb155d27154c06"
+          "sha256": "03dd036109db859676099da2516a0a1eb5988bdb32af5af527f386d7dcdaef3d"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -5227,31 +5230,31 @@
       "outcomeRollup": {
         "rows": 13102,
         "byHighestGate": {
-          "none": 13102,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 10,
+          "crawled": 11,
+          "indexed": 13081,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 9480,
-          "awaiting-observation": 3622,
-          "partial": 0,
+          "unknown": 10,
+          "awaiting-observation": 0,
+          "partial": 13092,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 13102,
-            "passed": 0,
+            "unknown": 10,
+            "passed": 13092,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 13102,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 10,
+            "passed": 13081,
+            "failed": 11,
             "not-applicable": 0
           },
           "understood": {
@@ -5332,7 +5335,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -5378,7 +5381,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-transloading.json",
           "encodingFormat": "application/json",
-          "sha256": "12bae84603ff4d5d6cff687714136f6b8a266e2977baedb6d2ee95c96cd2ae64"
+          "sha256": "62c4ee341853115a67c4c530c3b70d7aa87189e5fd853569f7c6bf9a70b09043"
         },
         {
           "@type": "DataDownload",
@@ -5390,19 +5393,19 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-transloading-inland-port.json",
           "encodingFormat": "application/json",
-          "sha256": "46f667f233d53a26da1a5c0e17128ab5e7cbe2e0d402f3322927c878c4af47f1"
+          "sha256": "0ecdc7c868f33e29861750dd43246458b40f822f42103aca67d368a26add9cf6"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-ocean-container.json",
           "encodingFormat": "application/json",
-          "sha256": "2a47d7424b696db646a8c36b099c42e5f5a499ed235eceb8d5465571de618564"
+          "sha256": "4a05f2dabf6fd1a5e545786716a1c2d8c9f6583a4abd7b235356a67baffb6967"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-ports.json",
           "encodingFormat": "application/json",
-          "sha256": "69078b8229ce859b1cce6fb62dfc4502b2a5395fef440397a7ac89af6285ff4b"
+          "sha256": "5fedc8395d1f11b616c5692705ed7b605b7a33d2cc1915c66a7fe14397b254da"
         },
         {
           "@type": "DataDownload",
@@ -5465,31 +5468,31 @@
       "outcomeRollup": {
         "rows": 15710,
         "byHighestGate": {
-          "none": 15710,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 4,
+          "crawled": 19,
+          "indexed": 15687,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 10299,
-          "awaiting-observation": 5411,
-          "partial": 0,
+          "unknown": 4,
+          "awaiting-observation": 0,
+          "partial": 15706,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 15710,
-            "passed": 0,
+            "unknown": 4,
+            "passed": 15706,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 15710,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 4,
+            "passed": 15687,
+            "failed": 19,
             "not-applicable": 0
           },
           "understood": {
@@ -5570,7 +5573,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -5616,7 +5619,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-final-mile.json",
           "encodingFormat": "application/json",
-          "sha256": "97767f643829ff75f80c4156efae65e5016c854eb456f339b904ec7b4d5a8cd4"
+          "sha256": "59160a40edafc7cc6dc3852413a4796f28379d44f3a50f9df865f93af62b3b47"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -5637,31 +5640,31 @@
       "outcomeRollup": {
         "rows": 13249,
         "byHighestGate": {
-          "none": 13249,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 9419,
+          "crawled": 11,
+          "indexed": 3819,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 117,
-          "awaiting-observation": 13132,
-          "partial": 0,
+          "unknown": 9419,
+          "awaiting-observation": 0,
+          "partial": 3830,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 13249,
-            "passed": 0,
+            "unknown": 9419,
+            "passed": 3830,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 13249,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 9419,
+            "passed": 3819,
+            "failed": 11,
             "not-applicable": 0
           },
           "understood": {
@@ -5742,7 +5745,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -5788,13 +5791,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-white-glove.json",
           "encodingFormat": "application/json",
-          "sha256": "c09bb9c28dd4a594bd64f71a0ccfe599b40f002acb473911438f48591a21ac6b"
+          "sha256": "090fdd5897340b83e0ce213a85db00a51107dc7f9995b8b0c4a0aba1cb5c7af8"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-luxury-estate-relocation.json",
           "encodingFormat": "application/json",
-          "sha256": "15137bca1a1fce596bd888cba38d6aff91c6447e662db6fdf87f0241893a1239"
+          "sha256": "9de8c3a4013ab3691c8d650a149e3b2627510cf1b1df5c9710f316a5e0f1325b"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -5816,31 +5819,31 @@
       "outcomeRollup": {
         "rows": 15754,
         "byHighestGate": {
-          "none": 15754,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 10755,
+          "crawled": 11,
+          "indexed": 4988,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 559,
-          "awaiting-observation": 15195,
-          "partial": 0,
+          "unknown": 10755,
+          "awaiting-observation": 0,
+          "partial": 4999,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 15754,
-            "passed": 0,
+            "unknown": 10755,
+            "passed": 4999,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 15754,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 10755,
+            "passed": 4988,
+            "failed": 11,
             "not-applicable": 0
           },
           "understood": {
@@ -5921,7 +5924,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -5967,7 +5970,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-office.json",
           "encodingFormat": "application/json",
-          "sha256": "46947119aac97757d76ed417a2029aabb255caa18778ac7ad8b754700ddd487e"
+          "sha256": "d7992bebb0173dc2321a4e24293e58dfb19d95c0933f17b94f02354f05a630f7"
         },
         {
           "@type": "DataDownload",
@@ -5994,31 +5997,31 @@
       "outcomeRollup": {
         "rows": 14417,
         "byHighestGate": {
-          "none": 14417,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 1,
+          "crawled": 11,
+          "indexed": 14405,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 107,
-          "awaiting-observation": 14310,
-          "partial": 0,
+          "unknown": 1,
+          "awaiting-observation": 0,
+          "partial": 14416,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 14417,
-            "passed": 0,
+            "unknown": 1,
+            "passed": 14416,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 14417,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 1,
+            "passed": 14405,
+            "failed": 11,
             "not-applicable": 0
           },
           "understood": {
@@ -6099,7 +6102,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -6145,7 +6148,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-industrial-offices.json",
           "encodingFormat": "application/json",
-          "sha256": "cc50ab817216f231b4315ce14244a3b2eb15c2c1815e0a1aa1fd59f8e3f247aa"
+          "sha256": "0f16bce2e98d77a71b3f6b9230da050f2f8e4145eb6f810f45d3b333365e7e0c"
         },
         {
           "@type": "DataDownload",
@@ -6172,31 +6175,31 @@
       "outcomeRollup": {
         "rows": 13349,
         "byHighestGate": {
-          "none": 13349,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 1,
+          "crawled": 11,
+          "indexed": 13337,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 111,
-          "awaiting-observation": 13238,
-          "partial": 0,
+          "unknown": 1,
+          "awaiting-observation": 0,
+          "partial": 13348,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 13349,
-            "passed": 0,
+            "unknown": 1,
+            "passed": 13348,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 13349,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 1,
+            "passed": 13337,
+            "failed": 11,
             "not-applicable": 0
           },
           "understood": {
@@ -6277,7 +6280,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -6323,7 +6326,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-government.json",
           "encodingFormat": "application/json",
-          "sha256": "d27bb517fa5f5f7dac042c4456150284b1e50f27a884a87e6d7d3cf02028715a"
+          "sha256": "0ffb52c4ad23b50e418d97856fc939dcf9077b93f0649148d05eda41b0ea5f9d"
         },
         {
           "@type": "DataDownload",
@@ -6350,31 +6353,31 @@
       "outcomeRollup": {
         "rows": 13215,
         "byHighestGate": {
-          "none": 13215,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 1,
+          "crawled": 13,
+          "indexed": 13201,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 115,
-          "awaiting-observation": 13100,
-          "partial": 0,
+          "unknown": 1,
+          "awaiting-observation": 0,
+          "partial": 13214,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 13215,
-            "passed": 0,
+            "unknown": 1,
+            "passed": 13214,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 13215,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 1,
+            "passed": 13201,
+            "failed": 13,
             "not-applicable": 0
           },
           "understood": {
@@ -6455,7 +6458,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -6501,7 +6504,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-military.json",
           "encodingFormat": "application/json",
-          "sha256": "7992bba87ffcc5d4a66124df6d0839e1e1d78b9779da2fc3208e59423d016c85"
+          "sha256": "079aa59b863967484ec5ac72ec18b74f04a8b9f6ef3ef32fa5aeda273bb3ce87"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -6522,31 +6525,31 @@
       "outcomeRollup": {
         "rows": 13147,
         "byHighestGate": {
-          "none": 13147,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 5,
+          "crawled": 13,
+          "indexed": 13129,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 116,
-          "awaiting-observation": 13031,
-          "partial": 0,
+          "unknown": 5,
+          "awaiting-observation": 0,
+          "partial": 13142,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 13147,
-            "passed": 0,
+            "unknown": 5,
+            "passed": 13142,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 13147,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 5,
+            "passed": 13129,
+            "failed": 13,
             "not-applicable": 0
           },
           "understood": {
@@ -6627,7 +6630,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -6673,7 +6676,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-route81.json",
           "encodingFormat": "application/json",
-          "sha256": "bc836ec11758f46ee3fe0f013943ef4548092245cce0247dbe8a9ca36b831bee"
+          "sha256": "31ece0f029a359809244620e4406f78377b670c8a1c958429a137aae1474e811"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -6694,31 +6697,31 @@
       "outcomeRollup": {
         "rows": 12852,
         "byHighestGate": {
-          "none": 12852,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 1,
+          "crawled": 12,
+          "indexed": 12839,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 113,
-          "awaiting-observation": 12739,
-          "partial": 0,
+          "unknown": 1,
+          "awaiting-observation": 0,
+          "partial": 12851,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 12852,
-            "passed": 0,
+            "unknown": 1,
+            "passed": 12851,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 12852,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 1,
+            "passed": 12839,
+            "failed": 12,
             "not-applicable": 0
           },
           "understood": {
@@ -6799,7 +6802,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -6845,13 +6848,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-industrial-commercial.json",
           "encodingFormat": "application/json",
-          "sha256": "828100d01f80ada5e8e73a76c7935c77b58870ab560b5bcf177b72f0ce6a4ca3"
+          "sha256": "5e8c6136823fc841d2362f779f40ee2d9cba2c8a887225396f16852d5cf020d1"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-warehouse.json",
           "encodingFormat": "application/json",
-          "sha256": "a7d845ff5cff73e016a46f304dd954776fba11d2dac22bab20ca4bba8b7fb8b7"
+          "sha256": "0cc74717c422dafd7b5eb6abecf56c17eae83c10a737aa68278fa8838f1c0643"
         },
         {
           "@type": "DataDownload",
@@ -6878,31 +6881,31 @@
       "outcomeRollup": {
         "rows": 14162,
         "byHighestGate": {
-          "none": 14162,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 101,
+          "crawled": 11,
+          "indexed": 14050,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 110,
-          "awaiting-observation": 14052,
-          "partial": 0,
+          "unknown": 101,
+          "awaiting-observation": 0,
+          "partial": 14061,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 14162,
-            "passed": 0,
+            "unknown": 101,
+            "passed": 14061,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 14162,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 101,
+            "passed": 14050,
+            "failed": 11,
             "not-applicable": 0
           },
           "understood": {
@@ -6983,7 +6986,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -7029,7 +7032,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-senior.json",
           "encodingFormat": "application/json",
-          "sha256": "82122a950b5a09301aa6801e53e8ef90f448f1d48fff02caefec2f8479c48acd"
+          "sha256": "ae20e2bb608483c75f3bc5fbbaea786035ff50e3d24e76b088ba0eeb8805eb63"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -7050,31 +7053,31 @@
       "outcomeRollup": {
         "rows": 15223,
         "byHighestGate": {
-          "none": 15223,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 3,
+          "crawled": 11,
+          "indexed": 15209,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 84,
-          "awaiting-observation": 15139,
-          "partial": 0,
+          "unknown": 3,
+          "awaiting-observation": 0,
+          "partial": 15220,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 15223,
-            "passed": 0,
+            "unknown": 3,
+            "passed": 15220,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 15223,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 3,
+            "passed": 15209,
+            "failed": 11,
             "not-applicable": 0
           },
           "understood": {
@@ -7155,7 +7158,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -7201,7 +7204,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-warehouse.json",
           "encodingFormat": "application/json",
-          "sha256": "a7d845ff5cff73e016a46f304dd954776fba11d2dac22bab20ca4bba8b7fb8b7"
+          "sha256": "0cc74717c422dafd7b5eb6abecf56c17eae83c10a737aa68278fa8838f1c0643"
         },
         {
           "@type": "DataDownload",
@@ -7228,31 +7231,31 @@
       "outcomeRollup": {
         "rows": 16242,
         "byHighestGate": {
-          "none": 16242,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 110,
+          "crawled": 11,
+          "indexed": 16121,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 76,
-          "awaiting-observation": 16166,
-          "partial": 0,
+          "unknown": 110,
+          "awaiting-observation": 0,
+          "partial": 16132,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 16242,
-            "passed": 0,
+            "unknown": 110,
+            "passed": 16132,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 16242,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 110,
+            "passed": 16121,
+            "failed": 11,
             "not-applicable": 0
           },
           "understood": {
@@ -7333,7 +7336,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -7379,7 +7382,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-it.json",
           "encodingFormat": "application/json",
-          "sha256": "cfeb4d7e7b6098cbdfd732bbdaf779d7c628614a61771ac47ee0a58511260b70"
+          "sha256": "a28b3d4b0c56792041961fad149b749dd6e1a252416634943fc2e36b1e7019fc"
         },
         {
           "@type": "DataDownload",
@@ -7406,31 +7409,31 @@
       "outcomeRollup": {
         "rows": 21419,
         "byHighestGate": {
-          "none": 21419,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 1,
+          "crawled": 20284,
+          "indexed": 1134,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 193,
-          "awaiting-observation": 21226,
-          "partial": 0,
+          "unknown": 1,
+          "awaiting-observation": 0,
+          "partial": 21418,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 21419,
-            "passed": 0,
+            "unknown": 1,
+            "passed": 21418,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 21419,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 1,
+            "passed": 1134,
+            "failed": 20284,
             "not-applicable": 0
           },
           "understood": {
@@ -7511,7 +7514,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -7557,7 +7560,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-transloading-winchester.json",
           "encodingFormat": "application/json",
-          "sha256": "26e2973921e4b138d130e36356b1509ac7b6f1599d01de74c1cf30d62019b14e"
+          "sha256": "24888badb0b647d2c7e7a82fc025a6fc9ac9a65daf982baa14a90ea744672131"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -7578,31 +7581,31 @@
       "outcomeRollup": {
         "rows": 6959,
         "byHighestGate": {
-          "none": 6959,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 2,
+          "crawled": 11,
+          "indexed": 6946,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 6885,
-          "awaiting-observation": 74,
-          "partial": 0,
+          "unknown": 2,
+          "awaiting-observation": 0,
+          "partial": 6957,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 6959,
-            "passed": 0,
+            "unknown": 2,
+            "passed": 6957,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 6959,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 2,
+            "passed": 6946,
+            "failed": 11,
             "not-applicable": 0
           },
           "understood": {
@@ -7683,7 +7686,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -7729,7 +7732,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-moving-and-storage.json",
           "encodingFormat": "application/json",
-          "sha256": "f3317a3b2f86c969b187b4083d5cf3158f0b885b4700381b5226a5ad5e4a9045"
+          "sha256": "941557049d9db81d0621ad678febf893b9481eb23b02deda7ac8558b66138a5f"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -7750,31 +7753,31 @@
       "outcomeRollup": {
         "rows": 14511,
         "byHighestGate": {
-          "none": 14511,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 4,
+          "crawled": 11,
+          "indexed": 14496,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 76,
-          "awaiting-observation": 14435,
-          "partial": 0,
+          "unknown": 4,
+          "awaiting-observation": 0,
+          "partial": 14507,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 14511,
-            "passed": 0,
+            "unknown": 4,
+            "passed": 14507,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 14511,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 4,
+            "passed": 14496,
+            "failed": 11,
             "not-applicable": 0
           },
           "understood": {
@@ -7855,7 +7858,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -7901,7 +7904,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-junk-removal.json",
           "encodingFormat": "application/json",
-          "sha256": "fd3449560ee3576d0e8ecc902384fcc8f22e3814d965f0a78b1ee25f34bb1344"
+          "sha256": "8565f34ee8e002e54db4947c9bcab1f6e47da0b71195586f4c6061e684427acc"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -7922,31 +7925,31 @@
       "outcomeRollup": {
         "rows": 18382,
         "byHighestGate": {
-          "none": 18382,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 1,
+          "crawled": 11,
+          "indexed": 18370,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 188,
-          "awaiting-observation": 18194,
-          "partial": 0,
+          "unknown": 1,
+          "awaiting-observation": 0,
+          "partial": 18381,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 18382,
-            "passed": 0,
+            "unknown": 1,
+            "passed": 18381,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 18382,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 1,
+            "passed": 18370,
+            "failed": 11,
             "not-applicable": 0
           },
           "understood": {
@@ -8027,7 +8030,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -8073,7 +8076,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-warehouse-racking-relocation.json",
           "encodingFormat": "application/json",
-          "sha256": "0291b0ea2e6a8ac6c4f730486381f8c1232f8aeec4e37e53296e80d82f69df43"
+          "sha256": "0929fc573b523b0230c7ff21e464a3cdbcef34656afafa8b79dafc1b0170a9d5"
         },
         {
           "@type": "DataDownload",
@@ -8100,31 +8103,31 @@
       "outcomeRollup": {
         "rows": 14665,
         "byHighestGate": {
-          "none": 14665,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 100,
+          "crawled": 11,
+          "indexed": 14554,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 13044,
-          "awaiting-observation": 1621,
-          "partial": 0,
+          "unknown": 100,
+          "awaiting-observation": 0,
+          "partial": 14565,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 14665,
-            "passed": 0,
+            "unknown": 100,
+            "passed": 14565,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 14665,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 100,
+            "passed": 14554,
+            "failed": 11,
             "not-applicable": 0
           },
           "understood": {
@@ -8205,7 +8208,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -8251,7 +8254,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-ffe-logistics.json",
           "encodingFormat": "application/json",
-          "sha256": "ed0f9f45b3fee51c6a207b9fcee56a9c6b1e8248d8c8dcdbc127124fd331c22f"
+          "sha256": "a3c681695dff3af75bf1f106e86e449c4f27e7f4ca7ab73b333779b8b4d8ff64"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -8272,31 +8275,31 @@
       "outcomeRollup": {
         "rows": 15658,
         "byHighestGate": {
-          "none": 15658,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 24,
+          "crawled": 11,
+          "indexed": 15623,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 14821,
-          "awaiting-observation": 837,
-          "partial": 0,
+          "unknown": 24,
+          "awaiting-observation": 0,
+          "partial": 15634,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 15658,
-            "passed": 0,
+            "unknown": 24,
+            "passed": 15634,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 15658,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 24,
+            "passed": 15623,
+            "failed": 11,
             "not-applicable": 0
           },
           "understood": {
@@ -8377,7 +8380,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -8423,7 +8426,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-data-center-relocation.json",
           "encodingFormat": "application/json",
-          "sha256": "a87fe59b8b9567ec18ea617c2b6d33ab23359cdb0d2ef641730ddf82ced37bfe"
+          "sha256": "59ba990c29a159e00c22398a6c161d9360584af607b754c7e997073fb95eb47b"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -8444,31 +8447,31 @@
       "outcomeRollup": {
         "rows": 16573,
         "byHighestGate": {
-          "none": 16573,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 1,
+          "crawled": 15,
+          "indexed": 16557,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 185,
-          "awaiting-observation": 16388,
-          "partial": 0,
+          "unknown": 1,
+          "awaiting-observation": 0,
+          "partial": 16572,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 16573,
-            "passed": 0,
+            "unknown": 1,
+            "passed": 16572,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 16573,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 1,
+            "passed": 16557,
+            "failed": 15,
             "not-applicable": 0
           },
           "understood": {
@@ -8549,7 +8552,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -8595,7 +8598,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-medical-lab-relocation.json",
           "encodingFormat": "application/json",
-          "sha256": "b1538af9f44c47b57a40f464cf5c5d5636c6a6274ffc61451e940206c52a5645"
+          "sha256": "7743cae5f55cf316c61baab3521ef963e130a786a088b378f4fbba199225db28"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -8616,31 +8619,31 @@
       "outcomeRollup": {
         "rows": 14950,
         "byHighestGate": {
-          "none": 14950,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 1,
+          "crawled": 11,
+          "indexed": 14938,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 14782,
-          "awaiting-observation": 168,
-          "partial": 0,
+          "unknown": 1,
+          "awaiting-observation": 0,
+          "partial": 14949,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 14950,
-            "passed": 0,
+            "unknown": 1,
+            "passed": 14949,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 14950,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 1,
+            "passed": 14938,
+            "failed": 11,
             "not-applicable": 0
           },
           "understood": {
@@ -8721,7 +8724,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -8767,7 +8770,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-freight-rework.json",
           "encodingFormat": "application/json",
-          "sha256": "06159647d9e960ac04451aab37635e7c767c658271239e2ed0e319d9ff64c7c4"
+          "sha256": "fd3588aa367aa8b089055b674551cbca996be5e0ab09acdf4cdedf1a3921170e"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -8788,31 +8791,31 @@
       "outcomeRollup": {
         "rows": 15067,
         "byHighestGate": {
-          "none": 15067,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 1,
+          "crawled": 11,
+          "indexed": 15055,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 80,
-          "awaiting-observation": 14987,
-          "partial": 0,
+          "unknown": 1,
+          "awaiting-observation": 0,
+          "partial": 15066,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 15067,
-            "passed": 0,
+            "unknown": 1,
+            "passed": 15066,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 15067,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 1,
+            "passed": 15055,
+            "failed": 11,
             "not-applicable": 0
           },
           "understood": {
@@ -8893,7 +8896,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -8960,31 +8963,31 @@
       "outcomeRollup": {
         "rows": 28318,
         "byHighestGate": {
-          "none": 28318,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 1,
+          "crawled": 11,
+          "indexed": 28306,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 78,
-          "awaiting-observation": 28240,
-          "partial": 0,
+          "unknown": 1,
+          "awaiting-observation": 0,
+          "partial": 28317,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 28318,
-            "passed": 0,
+            "unknown": 1,
+            "passed": 28317,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 28318,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 1,
+            "passed": 28306,
+            "failed": 11,
             "not-applicable": 0
           },
           "understood": {
@@ -9065,7 +9068,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -9111,7 +9114,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-ports.json",
           "encodingFormat": "application/json",
-          "sha256": "69078b8229ce859b1cce6fb62dfc4502b2a5395fef440397a7ac89af6285ff4b"
+          "sha256": "5fedc8395d1f11b616c5692705ed7b605b7a33d2cc1915c66a7fe14397b254da"
         },
         {
           "@type": "DataDownload",
@@ -9138,31 +9141,31 @@
       "outcomeRollup": {
         "rows": 33934,
         "byHighestGate": {
-          "none": 33934,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 9,
+          "crawled": 11,
+          "indexed": 33914,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 843,
-          "awaiting-observation": 33091,
-          "partial": 0,
+          "unknown": 9,
+          "awaiting-observation": 0,
+          "partial": 33925,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 33934,
-            "passed": 0,
+            "unknown": 9,
+            "passed": 33925,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 33934,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 9,
+            "passed": 33914,
+            "failed": 11,
             "not-applicable": 0
           },
           "understood": {
@@ -9243,7 +9246,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -9289,19 +9292,19 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-vault-security.json",
           "encodingFormat": "application/json",
-          "sha256": "eb8b8e25959e981ceac05397caf711281bfa8cdd7de352e6dfcff0d8473fd1db"
+          "sha256": "bfd9423baa8be9acb7b1dc515f53e212d5c0b278d0dbcf15b5d690f599d91077"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-vault-doors.json",
           "encodingFormat": "application/json",
-          "sha256": "566f64ff83e2b41669b126d6a5d8a409505d7ea3ea0e3705449cc3d0fa68714d"
+          "sha256": "df23815e0d369c8c8d2d67760777f5dfc5799b324ece66b05457110b478e2031"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-gun-safe.json",
           "encodingFormat": "application/json",
-          "sha256": "a6f09bf32a009e05041c986633a4a39195977f0d6c064e4c5c7b4d39aa07c18e"
+          "sha256": "53d2857000cd084c2e7f00abd5c51bc6b3488fd171fc9b24677ca9e14ef98be5"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -9322,31 +9325,31 @@
       "outcomeRollup": {
         "rows": 14754,
         "byHighestGate": {
-          "none": 14754,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 1,
+          "crawled": 11,
+          "indexed": 14742,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 80,
-          "awaiting-observation": 14674,
-          "partial": 0,
+          "unknown": 1,
+          "awaiting-observation": 0,
+          "partial": 14753,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 14754,
-            "passed": 0,
+            "unknown": 1,
+            "passed": 14753,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 14754,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 1,
+            "passed": 14742,
+            "failed": 11,
             "not-applicable": 0
           },
           "understood": {
@@ -9427,7 +9430,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -9473,13 +9476,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-hoarding-cleanup.json",
           "encodingFormat": "application/json",
-          "sha256": "3d8d3db713d41c77559f4d1551dc5c313d5627f4686535eda532e8e2cf67e3da"
+          "sha256": "3fecdc6a2b17e80be71db1abd61ea4304d1f9ae407dd259bf833ccd890874774"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-junk-removal.json",
           "encodingFormat": "application/json",
-          "sha256": "fd3449560ee3576d0e8ecc902384fcc8f22e3814d965f0a78b1ee25f34bb1344"
+          "sha256": "8565f34ee8e002e54db4947c9bcab1f6e47da0b71195586f4c6061e684427acc"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -9500,31 +9503,31 @@
       "outcomeRollup": {
         "rows": 13945,
         "byHighestGate": {
-          "none": 13945,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 3,
+          "crawled": 11,
+          "indexed": 13931,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 108,
-          "awaiting-observation": 13837,
-          "partial": 0,
+          "unknown": 3,
+          "awaiting-observation": 0,
+          "partial": 13942,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 13945,
-            "passed": 0,
+            "unknown": 3,
+            "passed": 13942,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 13945,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 3,
+            "passed": 13931,
+            "failed": 11,
             "not-applicable": 0
           },
           "understood": {
@@ -9605,7 +9608,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -9651,7 +9654,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-vaulted-storage.json",
           "encodingFormat": "application/json",
-          "sha256": "37cbf33990cf3e1b7729b4c2de3c65b1fd92b3bc95aedc144bacbb0558e7eff7"
+          "sha256": "65ee790d03c2bbdb2bdca4fe725e360e92d9f34ceff8a53f841e67df54c5480f"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -9672,31 +9675,31 @@
       "outcomeRollup": {
         "rows": 15601,
         "byHighestGate": {
-          "none": 15601,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 490,
+          "crawled": 11,
+          "indexed": 15100,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 52,
-          "awaiting-observation": 15549,
-          "partial": 0,
+          "unknown": 490,
+          "awaiting-observation": 0,
+          "partial": 15111,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 15601,
-            "passed": 0,
+            "unknown": 490,
+            "passed": 15111,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 15601,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 490,
+            "passed": 15100,
+            "failed": 11,
             "not-applicable": 0
           },
           "understood": {
@@ -9777,7 +9780,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -9823,7 +9826,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-installation-labor.json",
           "encodingFormat": "application/json",
-          "sha256": "7011f9c6ed69acec4244889a78d05e95280e4f23046cf16f2e2696566da06e0b"
+          "sha256": "ff3017393420b2746b80d32a9b4feb501ac88c824646447a8f406b47c0b08d92"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -9844,31 +9847,31 @@
       "outcomeRollup": {
         "rows": 20720,
         "byHighestGate": {
-          "none": 20720,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 20262,
+          "crawled": 11,
+          "indexed": 447,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 412,
-          "awaiting-observation": 20308,
-          "partial": 0,
+          "unknown": 20262,
+          "awaiting-observation": 0,
+          "partial": 458,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 20720,
-            "passed": 0,
+            "unknown": 20262,
+            "passed": 458,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 20720,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 20262,
+            "passed": 447,
+            "failed": 11,
             "not-applicable": 0
           },
           "understood": {
@@ -9949,7 +9952,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -10016,31 +10019,31 @@
       "outcomeRollup": {
         "rows": 4665,
         "byHighestGate": {
-          "none": 4665,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 1,
+          "crawled": 11,
+          "indexed": 4653,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 52,
-          "awaiting-observation": 4613,
-          "partial": 0,
+          "unknown": 1,
+          "awaiting-observation": 0,
+          "partial": 4664,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 4665,
-            "passed": 0,
+            "unknown": 1,
+            "passed": 4664,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 4665,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 1,
+            "passed": 4653,
+            "failed": 11,
             "not-applicable": 0
           },
           "understood": {
@@ -10121,7 +10124,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-15",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -10167,7 +10170,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-decommissioning.json",
           "encodingFormat": "application/json",
-          "sha256": "14935734862e1fa532743892b57f009620021604dfc04dbfbd7e14e303c6e06f"
+          "sha256": "2f291dabbc65eb2c39d9b7dd743d1727e69c25534b08e241d7290870920894cf"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -10188,31 +10191,31 @@
       "outcomeRollup": {
         "rows": 27068,
         "byHighestGate": {
-          "none": 27068,
-          "crawled": 0,
-          "indexed": 0,
+          "none": 20382,
+          "crawled": 11,
+          "indexed": 6675,
           "understood": 0,
           "corroborated": 0,
           "cited-maintained": 0
         },
         "byStatus": {
-          "unknown": 102,
-          "awaiting-observation": 26966,
-          "partial": 0,
+          "unknown": 1,
+          "awaiting-observation": 20381,
+          "partial": 6686,
           "blocked": 0,
           "complete": 0
         },
         "byGateState": {
           "crawled": {
-            "unknown": 27068,
-            "passed": 0,
+            "unknown": 20382,
+            "passed": 6686,
             "failed": 0,
             "not-applicable": 0
           },
           "indexed": {
-            "unknown": 27068,
-            "passed": 0,
-            "failed": 0,
+            "unknown": 20382,
+            "passed": 6675,
+            "failed": 11,
             "not-applicable": 0
           },
           "understood": {

@@ -5,10 +5,10 @@
    "@type": "Dataset",
    "@id": "https://theflatratemovers.com/datasets-frmi-registry.json#frmi-registry-scope",
    "name": "Flat Rate Movers Intelligence (FRMI) Registry \u2014 Scope and Domains",
-   "description": "Flat Rate Movers Intelligence (FRMI) is the intelligence system of The Flat Rate Movers: the estate's own AI infrastructure \u2014 its services record, dataset library, entity graphs, intent rubric of buyer questions, estate API and MCP server, search and indexing passes, and operational tools \u2014 organized into eight domains (Market, Logistics, Service, Geographic, AI Search, Knowledge, Automation, Verification) under one rule: every claim is verified against the company's own records. This registry is the system's map of itself: 177 entries, each binding one estate asset to its domain with a canonical reference, a kind, and a status read from the records at generation \u2014 176 live and 1 internal (the buyer-intelligence database, held internal-only and never published). The registry is derived by generator from the estate's records and sealed in the signed provenance index; it is served as this dataset file, through the estate API (list_datasets and get_dataset) and through the MCP server.",
+   "description": "Flat Rate Movers Intelligence (FRMI) is the intelligence system of The Flat Rate Movers: the estate's own AI infrastructure \u2014 its services record, dataset library, entity graphs, intent rubric of buyer questions, estate API and MCP server, search and indexing passes, and operational tools \u2014 organized into eight domains (Market, Logistics, Service, Geographic, AI Search, Knowledge, Automation, Verification) under one rule: every claim is verified against the company's own records. This registry is the system's map of itself: 177 entries, each binding one estate asset to its domain with a canonical reference, a kind, and a status read from the records at generation \u2014 176 live and 1 internal (the buyer-intelligence database, held internal-only and never published). Refreshed 2026-12-16 against the live estate: 512 pages, 96 datasets covering 38 services, 614,655 buyer questions, 339 service-area GeoJSON features, and 2,224 signed distributions; the Geographic domain now binds the Franklin County, PA pages (Greencastle, Chambersburg, Waynesboro, Mercersburg and the county hub, 26 pages) and the Harrisonburg and Staunton, VA pages (14 pages) through the service-area record. The registry is derived by generator from the estate's records and sealed in the signed provenance index; it is served as this dataset file, through the estate API (list_datasets and get_dataset) and through the MCP server.",
    "inLanguage": "en-US",
    "datePublished": "2026-12-12",
-   "dateModified": "2026-12-12",
+   "dateModified": "2026-12-16",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {
@@ -52,17 +52,17 @@
    "publisher": {
     "@id": "https://theflatratemovers.com/#organization"
    },
-   "version": "1.1.0",
+   "version": "1.1.1",
    "generatedFrom": "estate records (services, signed index, geo, ports, corridors)"
   },
   {
    "@type": "Dataset",
    "@id": "https://theflatratemovers.com/datasets-frmi-registry.json#frmi-registry-domains",
    "name": "FRMI Registry \u2014 Domain Rollup",
-   "description": "The eight FRMI domains and their entry counts at this generation: Market 1, Logistics 3, Service 39, Geographic 13, AI Search 6, Knowledge 103, Automation 9, Verification 3. Knowledge is the deepest layer (the dataset library, graphs, index and mirrors); Service carries the 38 services and the intent rubric; Geographic binds the service-area record, the eight ports and the corridors; Automation carries the estate API and the seven MCP tools; AI Search carries the branch profiles and the standing search passes; Logistics carries the operational surfaces (quote tool, move tracker, survey room); Verification carries the audit layer and the verification suite; Market holds the buyer-intelligence database as the registry's one internal entry.",
+   "description": "The eight FRMI domains and their entry counts at this generation: Market 1, Logistics 3, Service 39, Geographic 13, AI Search 6, Knowledge 103, Automation 9, Verification 3. Knowledge is the deepest layer (the dataset library, graphs, index and mirrors); Service carries the 38 services and the intent rubric; Geographic binds the service-area record (339 GeoJSON features, including Franklin County, PA and Harrisonburg/Staunton, VA), the eight ports and the corridors; Automation carries the estate API and the seven MCP tools; AI Search carries the branch profiles and the standing search passes; Logistics carries the operational surfaces (quote tool, move tracker, survey room); Verification carries the audit layer and the verification suite; Market holds the buyer-intelligence database as the registry's one internal entry.",
    "inLanguage": "en-US",
    "datePublished": "2026-12-12",
-   "dateModified": "2026-12-12",
+   "dateModified": "2026-12-16",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {
@@ -114,7 +114,7 @@
    "description": "The registry's entry layer: 177 entries across the eight domains (Market 1, Logistics 3, Service 39, Geographic 13, AI Search 6, Knowledge 103, Automation 9, Verification 3), each entry carrying its asset's canonical reference and a status (live or internal) derived from the estate's records at generation, never asserted. The full entry list rides this file as an ItemList node, so any machine reading the file holds the whole registry.",
    "inLanguage": "en-US",
    "datePublished": "2026-12-12",
-   "dateModified": "2026-12-12",
+   "dateModified": "2026-12-16",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {
@@ -4998,7 +4998,7 @@
      "item": {
       "@type": "Thing",
       "identifier": "frmi-geographic-service-area",
-      "name": "Service-area geo record (335 features)",
+      "name": "Service-area geo record (339 features)",
       "additionalProperty": [
        {
         "@type": "PropertyValue",
@@ -5538,7 +5538,7 @@
      "item": {
       "@type": "Thing",
       "identifier": "frmi-knowledge-master-index",
-      "name": "AI master index (2052 distributions)",
+      "name": "AI master index (2224 distributions)",
       "additionalProperty": [
        {
         "@type": "PropertyValue",
@@ -6593,7 +6593,7 @@
    "headline": "How the FRMI registry is built and verified",
    "inLanguage": "en-US",
    "datePublished": "2026-12-12",
-   "dateModified": "2026-12-12",
+   "dateModified": "2026-12-16",
    "author": {
     "@id": "https://theflatratemovers.com/#organization"
    },

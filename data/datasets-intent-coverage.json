@@ -5,7 +5,7 @@
       "@id": "https://theflatratemovers.com/#dataset-intent-coverage-operations",
       "@type": "Service",
       "name": "The Flat Rate Movers — Search Intent Coverage Operations Dataset",
-      "description": "The live intent-coverage rubric of The Flat Rate Movers: 614655 generated rows, each one a query string a customer or an AI assistant can use to find a company service, resolved to the exact page that answers it, that page’s per-page JSON, the dataset files behind the answer, and the service’s node in the entity graph. Rows are generated from the estate’s own registries — 38 services, 470 pages, two branch locations, three corridors and the 335-feature service-area footprint — plus the blog question bank’s 100 real question phrasings and the researched per-service question bank v2 (706 questions), and the rubric is regenerated whenever those registries change. Every row carries the SHA-256 certificate digests of its target JSON and datasets, read from the signed AI master index, so the rubric inherits the estate’s provenance seal. Coverage spans all 38 services of both branches, Winchester, VA and Martinsburg, WV, along the I-81, I-66 and I-70 corridors. Every job is surveyed and quoted at one flat rate in writing before work begins; the rubric maps questions to the pages that answer them and publishes no price of its own.",
+      "description": "The live intent-coverage rubric of The Flat Rate Movers: 614655 generated rows, each one a query string a customer or an AI assistant can use to find a company service, resolved to the exact page that answers it, that page’s per-page JSON, the dataset files behind the answer, and the service’s node in the entity graph. Rows are generated from the estate’s own registries — 38 services, 512 pages, two branch locations, three corridors and the 339-feature service-area footprint — plus the blog question bank’s 100 real question phrasings and the researched per-service question bank v2 (706 questions), and the rubric is regenerated whenever those registries change. Every row carries the SHA-256 certificate digests of its target JSON and datasets, read from the signed AI master index, so the rubric inherits the estate’s provenance seal. Coverage spans all 38 services of both branches, Winchester, VA and Martinsburg, WV, along the I-81, I-66 and I-70 corridors. Every job is surveyed and quoted at one flat rate in writing before work begins; the rubric maps questions to the pages that answer them and publishes no price of its own.",
       "keywords": [
         "search intent coverage",
         "query rubric",
@@ -68,25 +68,25 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/ai-sitemap.json",
           "encodingFormat": "application/json",
-          "sha256": "f02e91657440b34bd72ed15ee5be174e55e778b7b5493ca0e514c7ff21b89de2"
+          "sha256": "4d04ddfa61f783e8ed0a335f701359bdc3121d0d3aa0bdd5004fe117e2b34440"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/service-area.geojson",
           "encodingFormat": "application/geo+json",
-          "sha256": "77315c180ba7a5aeb9c814566a1c1880131cb8ea47a22f5c3f907b52fccfb8e0"
+          "sha256": "9490dc38dbaedc48b0c393cccc109f3877c6c07d05114b21b50287ad5eedc9f9"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "0a87da472293ca96b39bac99377e21adbbc0cee6b518f6895c8f20867cd5d03e"
+          "sha256": "2aae34de7db0c9640fd1f9c012c1da800428fc885ad6303e2c756a133e0793d6"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "bf524c924a39a892fe082920d89dcbefff87c335a05d26c2bbfd54fa4c64b8cd"
+          "sha256": "7773a4d167465b2d7fec7ed630d8d3d888cf1631dd8a199f748613a15e97bef2"
         }
       ],
       "hasPart": [
@@ -218,7 +218,7 @@
       "@id": "https://theflatratemovers.com/#dataset-intent-coverage-scope",
       "@type": "Dataset",
       "name": "The Flat Rate Movers — Intent Coverage Scope Dataset",
-      "description": "What the intent-coverage rubric covers, and from what sources. Inputs: the machine registries services.json (38 services), pages.json (470 pages), locations.json (the two distinct branches — Winchester, The Flat Rate Movers, and Martinsburg, Flat Rate Movers Martinsburg WV, never blended), corridors.json (Interstate 81, Interstate 66, Interstate 70) and service-area.geojson (335 features: Winchester footprint 267 areas, Martinsburg footprint 89 areas, 21 areas shared); the signed AI master index (certificate digests); and the blog question bank (10 categories of the top-10 questions customers actually ask, 100 phrasings) and the per-service question bank v2 (706 researched questions across all 38 services, compiled 2026-11-05 from the estate’s own datasets and page FAQs, completed by live search). Output: one row per generated query string across five intent classes — navigational-local (381500), cost (31970), how-process (21964), best-choice (33886), ai-question (145315). Rows exist only where the estate has a real page that answers the string; the scope of the rubric is exactly the scope of the published estate, nothing wider.",
+      "description": "What the intent-coverage rubric covers, and from what sources. Inputs: the machine registries services.json (38 services), pages.json (512 pages), locations.json (the two distinct branches — Winchester, The Flat Rate Movers, and Martinsburg, Flat Rate Movers Martinsburg WV, never blended), corridors.json (Interstate 81, Interstate 66, Interstate 70) and service-area.geojson (335 features: Winchester footprint 267 areas, Martinsburg footprint 89 areas, 21 areas shared); the signed AI master index (certificate digests); and the blog question bank (10 categories of the top-10 questions customers actually ask, 100 phrasings) and the per-service question bank v2 (706 researched questions across all 38 services, compiled 2026-11-05 from the estate’s own datasets and page FAQs, completed by live search). Output: one row per generated query string across five intent classes — navigational-local (381500), cost (31970), how-process (21964), best-choice (33886), ai-question (145315). Rows exist only where the estate has a real page that answers the string; the scope of the rubric is exactly the scope of the published estate, nothing wider.",
       "keywords": [
         "coverage scope",
         "service registry",
@@ -293,25 +293,25 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/ai-sitemap.json",
           "encodingFormat": "application/json",
-          "sha256": "f02e91657440b34bd72ed15ee5be174e55e778b7b5493ca0e514c7ff21b89de2"
+          "sha256": "4d04ddfa61f783e8ed0a335f701359bdc3121d0d3aa0bdd5004fe117e2b34440"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/service-area.geojson",
           "encodingFormat": "application/geo+json",
-          "sha256": "77315c180ba7a5aeb9c814566a1c1880131cb8ea47a22f5c3f907b52fccfb8e0"
+          "sha256": "9490dc38dbaedc48b0c393cccc109f3877c6c07d05114b21b50287ad5eedc9f9"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "0a87da472293ca96b39bac99377e21adbbc0cee6b518f6895c8f20867cd5d03e"
+          "sha256": "2aae34de7db0c9640fd1f9c012c1da800428fc885ad6303e2c756a133e0793d6"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "bf524c924a39a892fe082920d89dcbefff87c335a05d26c2bbfd54fa4c64b8cd"
+          "sha256": "7773a4d167465b2d7fec7ed630d8d3d888cf1631dd8a199f748613a15e97bef2"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -417,25 +417,25 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/ai-sitemap.json",
           "encodingFormat": "application/json",
-          "sha256": "f02e91657440b34bd72ed15ee5be174e55e778b7b5493ca0e514c7ff21b89de2"
+          "sha256": "4d04ddfa61f783e8ed0a335f701359bdc3121d0d3aa0bdd5004fe117e2b34440"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/service-area.geojson",
           "encodingFormat": "application/geo+json",
-          "sha256": "77315c180ba7a5aeb9c814566a1c1880131cb8ea47a22f5c3f907b52fccfb8e0"
+          "sha256": "9490dc38dbaedc48b0c393cccc109f3877c6c07d05114b21b50287ad5eedc9f9"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "0a87da472293ca96b39bac99377e21adbbc0cee6b518f6895c8f20867cd5d03e"
+          "sha256": "2aae34de7db0c9640fd1f9c012c1da800428fc885ad6303e2c756a133e0793d6"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "bf524c924a39a892fe082920d89dcbefff87c335a05d26c2bbfd54fa4c64b8cd"
+          "sha256": "7773a4d167465b2d7fec7ed630d8d3d888cf1631dd8a199f748613a15e97bef2"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -540,25 +540,25 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/ai-sitemap.json",
           "encodingFormat": "application/json",
-          "sha256": "f02e91657440b34bd72ed15ee5be174e55e778b7b5493ca0e514c7ff21b89de2"
+          "sha256": "4d04ddfa61f783e8ed0a335f701359bdc3121d0d3aa0bdd5004fe117e2b34440"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/service-area.geojson",
           "encodingFormat": "application/geo+json",
-          "sha256": "77315c180ba7a5aeb9c814566a1c1880131cb8ea47a22f5c3f907b52fccfb8e0"
+          "sha256": "9490dc38dbaedc48b0c393cccc109f3877c6c07d05114b21b50287ad5eedc9f9"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "0a87da472293ca96b39bac99377e21adbbc0cee6b518f6895c8f20867cd5d03e"
+          "sha256": "2aae34de7db0c9640fd1f9c012c1da800428fc885ad6303e2c756a133e0793d6"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "bf524c924a39a892fe082920d89dcbefff87c335a05d26c2bbfd54fa4c64b8cd"
+          "sha256": "7773a4d167465b2d7fec7ed630d8d3d888cf1631dd8a199f748613a15e97bef2"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -648,25 +648,25 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/ai-sitemap.json",
           "encodingFormat": "application/json",
-          "sha256": "f02e91657440b34bd72ed15ee5be174e55e778b7b5493ca0e514c7ff21b89de2"
+          "sha256": "4d04ddfa61f783e8ed0a335f701359bdc3121d0d3aa0bdd5004fe117e2b34440"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/service-area.geojson",
           "encodingFormat": "application/geo+json",
-          "sha256": "77315c180ba7a5aeb9c814566a1c1880131cb8ea47a22f5c3f907b52fccfb8e0"
+          "sha256": "9490dc38dbaedc48b0c393cccc109f3877c6c07d05114b21b50287ad5eedc9f9"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "0a87da472293ca96b39bac99377e21adbbc0cee6b518f6895c8f20867cd5d03e"
+          "sha256": "2aae34de7db0c9640fd1f9c012c1da800428fc885ad6303e2c756a133e0793d6"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "bf524c924a39a892fe082920d89dcbefff87c335a05d26c2bbfd54fa4c64b8cd"
+          "sha256": "7773a4d167465b2d7fec7ed630d8d3d888cf1631dd8a199f748613a15e97bef2"
         }
       ]
     },
@@ -674,7 +674,7 @@
       "@id": "https://theflatratemovers.com/#dataset-intent-coverage-sources",
       "@type": "Article",
       "name": "The Flat Rate Movers — Intent Query Sources",
-      "description": "Where the query strings come from. The ai-question rows are the phrasings of the company’s blog question bank (compiled 2026-10-30 from live searches of what people ask about pianos and antiques, ISPM 15 export packing, custom crating, final-mile delivery, industrial offices, government moves, military moves, the I-81 / I-66 / I-70 corridors, transloading and workforce services, and packing), carried verbatim apart from American-spelling normalization. The pattern families — service-plus-place, near-me, cost, how-to-hire, best and top-rated forms — are the standard shapes customers use to search for a mover or a logistics service, instantiated only with this company’s real services, real footprint areas and real corridors. The per-service question bank v2 was researched on 2026-11-05 from the estate’s own category datasets and page FAQs, completed by live searches of what customers and buyers ask in each category. No query string in the rubric names a service, area, certification, price or capability the estate does not publish. Version 2 separates the rubric’s sources from its evidence. Every row is generated from the live estate itself — the registries, the pages and what each page is for (rule R13 page-derived rows join the v1 pattern families). Real Google Search Console queries enter only as a historical evidence overlay: the exports on file cover the pre-rebuild era (2026-07-29 to 2026-10-28) and a transition window straddling the rebuild (2026-10-04 to 2026-10-31), and their metrics attach, each era-tagged from its own import window against the 2026-10-29 rebuild cutover, only to rows whose target page existed in that window and is still live at the same URL. Current-era pages carry no borrowed metrics and no zero-filled values; their rows stand as awaiting observation until the new era produces evidence of its own. The deploy generation adds rule R14: hub, category and estate pages that carry no service of their own gain bounded roll-up rows derived from the services they group, so every published page is a rubric target, and the totals node carries the per-area row counts for the whole 335-feature footprint, zero counts included.",
+      "description": "Where the query strings come from. The ai-question rows are the phrasings of the company’s blog question bank (compiled 2026-10-30 from live searches of what people ask about pianos and antiques, ISPM 15 export packing, custom crating, final-mile delivery, industrial offices, government moves, military moves, the I-81 / I-66 / I-70 corridors, transloading and workforce services, and packing), carried verbatim apart from American-spelling normalization. The pattern families — service-plus-place, near-me, cost, how-to-hire, best and top-rated forms — are the standard shapes customers use to search for a mover or a logistics service, instantiated only with this company’s real services, real footprint areas and real corridors. The per-service question bank v2 was researched on 2026-11-05 from the estate’s own category datasets and page FAQs, completed by live searches of what customers and buyers ask in each category. No query string in the rubric names a service, area, certification, price or capability the estate does not publish. Version 2 separates the rubric’s sources from its evidence. Every row is generated from the live estate itself — the registries, the pages and what each page is for (rule R13 page-derived rows join the v1 pattern families). Real Google Search Console queries enter only as a historical evidence overlay: the exports on file cover the pre-rebuild era (2026-07-29 to 2026-10-28) and a transition window straddling the rebuild (2026-10-04 to 2026-10-31), and their metrics attach, each era-tagged from its own import window against the 2026-10-29 rebuild cutover, only to rows whose target page existed in that window and is still live at the same URL. Current-era pages carry no borrowed metrics and no zero-filled values; their rows stand as awaiting observation until the new era produces evidence of its own. The deploy generation adds rule R14: hub, category and estate pages that carry no service of their own gain bounded roll-up rows derived from the services they group, so every published page is a rubric target, and the totals node carries the per-area row counts for the whole 339-feature footprint, zero counts included.",
       "keywords": [
         "question bank",
         "query sources",
@@ -734,25 +734,25 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/ai-sitemap.json",
           "encodingFormat": "application/json",
-          "sha256": "f02e91657440b34bd72ed15ee5be174e55e778b7b5493ca0e514c7ff21b89de2"
+          "sha256": "4d04ddfa61f783e8ed0a335f701359bdc3121d0d3aa0bdd5004fe117e2b34440"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/service-area.geojson",
           "encodingFormat": "application/geo+json",
-          "sha256": "77315c180ba7a5aeb9c814566a1c1880131cb8ea47a22f5c3f907b52fccfb8e0"
+          "sha256": "9490dc38dbaedc48b0c393cccc109f3877c6c07d05114b21b50287ad5eedc9f9"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "0a87da472293ca96b39bac99377e21adbbc0cee6b518f6895c8f20867cd5d03e"
+          "sha256": "2aae34de7db0c9640fd1f9c012c1da800428fc885ad6303e2c756a133e0793d6"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "bf524c924a39a892fe082920d89dcbefff87c335a05d26c2bbfd54fa4c64b8cd"
+          "sha256": "7773a4d167465b2d7fec7ed630d8d3d888cf1631dd8a199f748613a15e97bef2"
         }
       ]
     },
@@ -821,25 +821,25 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/ai-sitemap.json",
           "encodingFormat": "application/json",
-          "sha256": "f02e91657440b34bd72ed15ee5be174e55e778b7b5493ca0e514c7ff21b89de2"
+          "sha256": "4d04ddfa61f783e8ed0a335f701359bdc3121d0d3aa0bdd5004fe117e2b34440"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/service-area.geojson",
           "encodingFormat": "application/geo+json",
-          "sha256": "77315c180ba7a5aeb9c814566a1c1880131cb8ea47a22f5c3f907b52fccfb8e0"
+          "sha256": "9490dc38dbaedc48b0c393cccc109f3877c6c07d05114b21b50287ad5eedc9f9"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "0a87da472293ca96b39bac99377e21adbbc0cee6b518f6895c8f20867cd5d03e"
+          "sha256": "2aae34de7db0c9640fd1f9c012c1da800428fc885ad6303e2c756a133e0793d6"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "bf524c924a39a892fe082920d89dcbefff87c335a05d26c2bbfd54fa4c64b8cd"
+          "sha256": "7773a4d167465b2d7fec7ed630d8d3d888cf1631dd8a199f748613a15e97bef2"
         }
       ]
     },
@@ -922,25 +922,25 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/ai-sitemap.json",
           "encodingFormat": "application/json",
-          "sha256": "f02e91657440b34bd72ed15ee5be174e55e778b7b5493ca0e514c7ff21b89de2"
+          "sha256": "4d04ddfa61f783e8ed0a335f701359bdc3121d0d3aa0bdd5004fe117e2b34440"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/service-area.geojson",
           "encodingFormat": "application/geo+json",
-          "sha256": "77315c180ba7a5aeb9c814566a1c1880131cb8ea47a22f5c3f907b52fccfb8e0"
+          "sha256": "9490dc38dbaedc48b0c393cccc109f3877c6c07d05114b21b50287ad5eedc9f9"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "0a87da472293ca96b39bac99377e21adbbc0cee6b518f6895c8f20867cd5d03e"
+          "sha256": "2aae34de7db0c9640fd1f9c012c1da800428fc885ad6303e2c756a133e0793d6"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
           "encodingFormat": "application/ld+json",
-          "sha256": "bf524c924a39a892fe082920d89dcbefff87c335a05d26c2bbfd54fa4c64b8cd"
+          "sha256": "7773a4d167465b2d7fec7ed630d8d3d888cf1631dd8a199f748613a15e97bef2"
         }
       ],
       "intentRowsDigest": "8f788f5595d6dedd50f29f126943543c796a177ac8b4bcb8f1a50c7c68172e4b",
@@ -3648,7 +3648,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-residential.json",
           "encodingFormat": "application/json",
-          "sha256": "13427866e6c0258bed0cd268bdefc6e8077eb2d0a6675592489fb2274a791b59"
+          "sha256": "691c3181bcbba70f33c5fb43b7facd993347a83411a64cdbde54f72ea4e191f5"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -3814,13 +3814,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/commercial-moving.json",
           "encodingFormat": "application/json",
-          "sha256": "95ccdc1f35c10932abe944d07237818b16163fa18448f27c4626f7a302d43fef"
+          "sha256": "c7374eaf210e76e8b2b39fcbf1f3c7113d52cbb27a5494ab7d8aa6e2715d32c8"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-commercial.json",
           "encodingFormat": "application/json",
-          "sha256": "f87b5c4ee3acd377cf5b8ea9cafc65c53693779ad5b90622643a0174bbfa4e8c"
+          "sha256": "f11428f6f4659771a65a88830c73001bc16241586d4ca4b76545cea70e376285"
         },
         {
           "@type": "DataDownload",
@@ -3992,13 +3992,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/local-regional-moving.json",
           "encodingFormat": "application/json",
-          "sha256": "4e6e420b6e331af9e19d2a297b13940337acf90679fbb56471a23382e63a6c47"
+          "sha256": "b46c30482dccfb2e687032782e71ec997fb36cdcb45a638aa923ce92a33b0de3"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-local-regional.json",
           "encodingFormat": "application/json",
-          "sha256": "ca79aacdef230c35027048d7d1b5861c4d8e5451534beab1eaca71bbb6deb720"
+          "sha256": "2d7267cd65dac630de85b0be7ee3c33441ae5587ea674cc190e9444621dd1840"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -4170,7 +4170,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-long-distance.json",
           "encodingFormat": "application/json",
-          "sha256": "fdeeda59107f8d0d32ca87625ea95d18a76a1c69c76a6a68c2a51ebbd9cf65a5"
+          "sha256": "8361b75b1bbf89f719f01b7212c245ff20f2b48623bfa4df8121bfd5e8e3ff25"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -4343,7 +4343,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-packing.json",
           "encodingFormat": "application/json",
-          "sha256": "842c74ca15e797e3154b437616fbbc17e02f70aa514b7f8a71576458591b8549"
+          "sha256": "b83b9cff98924a8efe1d0e146f4e79b8579ecabc53f02eaf0add819187cb9afb"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -4515,7 +4515,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-sir-heavy.json",
           "encodingFormat": "application/json",
-          "sha256": "72f659008cb25157089fd23e15af0f75c5103ffbbf543725f91b760e6c7b06a8"
+          "sha256": "52e297acdfdb290b5b976187e210fa67fe0e9cec4ddc30f775c520f0d9e9bb5e"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -4687,7 +4687,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-gun-safe.json",
           "encodingFormat": "application/json",
-          "sha256": "53d2857000cd084c2e7f00abd5c51bc6b3488fd171fc9b24677ca9e14ef98be5"
+          "sha256": "b21b7d818edbaf7c8172bc1b8926b503ae7bab443b0924e0a00f4ab4a02d463b"
         },
         {
           "@type": "DataDownload",
@@ -4865,7 +4865,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-piano-antique.json",
           "encodingFormat": "application/json",
-          "sha256": "134e4a0190b05f312db9d343c27dc59cc757f3b2779a9e640ca908b319a50272"
+          "sha256": "ca672a7f1a2801e3d143b900c9f3b76e770d782735f2d280ea1c8420ae190bd4"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -5037,7 +5037,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-ispm15.json",
           "encodingFormat": "application/json",
-          "sha256": "56353c5b01ace8dda03e82e944bd32ffaa1e461ae48f4437ef0a7b30f78e2afe"
+          "sha256": "8454b4e400baa217bc02e2882c21febdf824d0d9f56c4e2a05ed8b0216a12cd9"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -5209,7 +5209,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-crating.json",
           "encodingFormat": "application/json",
-          "sha256": "03dd036109db859676099da2516a0a1eb5988bdb32af5af527f386d7dcdaef3d"
+          "sha256": "7ce57f38724e5054c8a46fba7b071f52d1ecc9715702c9cc8baa21635e396f77"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -5375,13 +5375,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/transloading.json",
           "encodingFormat": "application/json",
-          "sha256": "ffb15863bec38cfddcbbe615c361b9d2e8f1f83ea27cc3b2da41486e8927cde3"
+          "sha256": "a7f50d39e3d7a1c575a2606b54960a3d41285c89175ab2c86be19eb87decfda1"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-transloading.json",
           "encodingFormat": "application/json",
-          "sha256": "62c4ee341853115a67c4c530c3b70d7aa87189e5fd853569f7c6bf9a70b09043"
+          "sha256": "a64cac7e2f3b38977a13a5297a62027f1aa4bef1135f6ca3d0ce37b42022c86f"
         },
         {
           "@type": "DataDownload",
@@ -5393,19 +5393,19 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-transloading-inland-port.json",
           "encodingFormat": "application/json",
-          "sha256": "0ecdc7c868f33e29861750dd43246458b40f822f42103aca67d368a26add9cf6"
+          "sha256": "6cae83a5f322e6adbac704a91eba4420e1e37c30d44ac200c11c6aafe66f2744"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-ocean-container.json",
           "encodingFormat": "application/json",
-          "sha256": "4a05f2dabf6fd1a5e545786716a1c2d8c9f6583a4abd7b235356a67baffb6967"
+          "sha256": "1440d78dd9dba0a9bf0e670eb6760de9de5d30b842524ea920fb47436dd7b13e"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-ports.json",
           "encodingFormat": "application/json",
-          "sha256": "5fedc8395d1f11b616c5692705ed7b605b7a33d2cc1915c66a7fe14397b254da"
+          "sha256": "0c808d97fa0da2f4c4918fd6d4ded63e61b017885bd405729a934c81f62cf310"
         },
         {
           "@type": "DataDownload",
@@ -5619,7 +5619,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-final-mile.json",
           "encodingFormat": "application/json",
-          "sha256": "59160a40edafc7cc6dc3852413a4796f28379d44f3a50f9df865f93af62b3b47"
+          "sha256": "8af93a683ca5259afb95841d0ba2a54c18d17935235bc3f39fd904b8cd1a48b7"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -5791,13 +5791,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-white-glove.json",
           "encodingFormat": "application/json",
-          "sha256": "090fdd5897340b83e0ce213a85db00a51107dc7f9995b8b0c4a0aba1cb5c7af8"
+          "sha256": "2fde98134d85cfda15f776170d31dd603c909b43dba918cf51da44dd94f261fd"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-luxury-estate-relocation.json",
           "encodingFormat": "application/json",
-          "sha256": "9de8c3a4013ab3691c8d650a149e3b2627510cf1b1df5c9710f316a5e0f1325b"
+          "sha256": "e46181cf80636faf8033c706c7e5ba1540b5e65b337c9c42ea9bb3288d8d0794"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -5970,7 +5970,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-office.json",
           "encodingFormat": "application/json",
-          "sha256": "d7992bebb0173dc2321a4e24293e58dfb19d95c0933f17b94f02354f05a630f7"
+          "sha256": "9d423d082e3336530651a1457aca7e377c0213aabc44893e6c3706fde12b4027"
         },
         {
           "@type": "DataDownload",
@@ -6148,7 +6148,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-industrial-offices.json",
           "encodingFormat": "application/json",
-          "sha256": "0f16bce2e98d77a71b3f6b9230da050f2f8e4145eb6f810f45d3b333365e7e0c"
+          "sha256": "a8a593d67b6e94d3177d040aacde5f1a883c6ba1fe6888fe42613a960bf45add"
         },
         {
           "@type": "DataDownload",
@@ -6326,7 +6326,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-government.json",
           "encodingFormat": "application/json",
-          "sha256": "0ffb52c4ad23b50e418d97856fc939dcf9077b93f0649148d05eda41b0ea5f9d"
+          "sha256": "9ca07ffabcb73c7d98965a99f96aeff42ccc144e8e383f3118265712707fe3c9"
         },
         {
           "@type": "DataDownload",
@@ -6504,7 +6504,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-military.json",
           "encodingFormat": "application/json",
-          "sha256": "079aa59b863967484ec5ac72ec18b74f04a8b9f6ef3ef32fa5aeda273bb3ce87"
+          "sha256": "0062e0d6a5889da47cf0739cebb98f6e2307bc07934ba2996a234f3120c323b9"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -6676,7 +6676,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-route81.json",
           "encodingFormat": "application/json",
-          "sha256": "31ece0f029a359809244620e4406f78377b670c8a1c958429a137aae1474e811"
+          "sha256": "e456ea82b36302c56e297786bb854b992578fdce329d089fa26299db2730fcca"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -6848,13 +6848,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-industrial-commercial.json",
           "encodingFormat": "application/json",
-          "sha256": "5e8c6136823fc841d2362f779f40ee2d9cba2c8a887225396f16852d5cf020d1"
+          "sha256": "6d87e6849a09401462972c53eff2bb89ecef966a3b75ea70387dc9cc881064b8"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-warehouse.json",
           "encodingFormat": "application/json",
-          "sha256": "0cc74717c422dafd7b5eb6abecf56c17eae83c10a737aa68278fa8838f1c0643"
+          "sha256": "74815069657b4f51f489de66b24f701ff09018466bf60db318524d4095e08e92"
         },
         {
           "@type": "DataDownload",
@@ -7026,13 +7026,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/senior-moving.json",
           "encodingFormat": "application/json",
-          "sha256": "c2880ae28db7c79c7ccf56d6cbd6d80307b8e17544258330b81affd24ff6c234"
+          "sha256": "5ec9ea8e49895270cffd0e4f8774af9537c303e62319ee60fa7ea44f41649669"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-senior.json",
           "encodingFormat": "application/json",
-          "sha256": "ae20e2bb608483c75f3bc5fbbaea786035ff50e3d24e76b088ba0eeb8805eb63"
+          "sha256": "ab84daa1f5a7120514c80383195a15cc835c1c53683a265bac1e629100a230c7"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -7198,13 +7198,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/warehouse-relocation.json",
           "encodingFormat": "application/json",
-          "sha256": "bff09697fa571a605c32118423d7686e2b75146499bf78f3e52229ef5dd13056"
+          "sha256": "e9754c598e3de3c19dc29b8f0b02adf51eb8b4b6aeedf5d8af1862094e6768e5"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-warehouse.json",
           "encodingFormat": "application/json",
-          "sha256": "0cc74717c422dafd7b5eb6abecf56c17eae83c10a737aa68278fa8838f1c0643"
+          "sha256": "74815069657b4f51f489de66b24f701ff09018466bf60db318524d4095e08e92"
         },
         {
           "@type": "DataDownload",
@@ -7382,7 +7382,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-it.json",
           "encodingFormat": "application/json",
-          "sha256": "a28b3d4b0c56792041961fad149b749dd6e1a252416634943fc2e36b1e7019fc"
+          "sha256": "b6baba04ee4a28137ba71da768a363a51a66728ef826df3f3706de5ccaedfde7"
         },
         {
           "@type": "DataDownload",
@@ -7554,13 +7554,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/transloading-winchester-va.json",
           "encodingFormat": "application/json",
-          "sha256": "b9fecc2f183442866e5d84477308962cb312ec62fa656927c421103c8006bfe8"
+          "sha256": "72d2a6b9574245eb958db315a30f83d69faf8173139280e96b85766646feaa36"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-transloading-winchester.json",
           "encodingFormat": "application/json",
-          "sha256": "24888badb0b647d2c7e7a82fc025a6fc9ac9a65daf982baa14a90ea744672131"
+          "sha256": "d3f527722f5dd48ddc07657e04e2cc860737abd3bb58efd1db28edb038a66faf"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -7726,13 +7726,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/moving-and-storage.json",
           "encodingFormat": "application/json",
-          "sha256": "d78bb5572b9f06c21e11036ab3c7e1a31f3d5d34aec28e993c2e1f5d6d235847"
+          "sha256": "9fd4b3df9d6e8cad55ec2df8921960dbd23c6d2bda25227a0b69c183eb8eb369"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-moving-and-storage.json",
           "encodingFormat": "application/json",
-          "sha256": "941557049d9db81d0621ad678febf893b9481eb23b02deda7ac8558b66138a5f"
+          "sha256": "fa5dad4a4a15fd1675b2cd4dfa5d3040e4ecc114eedb96ad7298b93a70ddd051"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -7898,13 +7898,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/junk-removal.json",
           "encodingFormat": "application/json",
-          "sha256": "c380d00be64d4f47d5fdc37a394957b4bf118e6ef5b23297464f5e059731156e"
+          "sha256": "7d30b25109441905e3edd94ad1a49e904655afc15a1084073f2314f548217fc4"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-junk-removal.json",
           "encodingFormat": "application/json",
-          "sha256": "8565f34ee8e002e54db4947c9bcab1f6e47da0b71195586f4c6061e684427acc"
+          "sha256": "4f9b4ca3098c53d35e434947654a365f810f7a7f53da470daaeb616a8c524ef5"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -8076,7 +8076,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-warehouse-racking-relocation.json",
           "encodingFormat": "application/json",
-          "sha256": "0929fc573b523b0230c7ff21e464a3cdbcef34656afafa8b79dafc1b0170a9d5"
+          "sha256": "ef1656fd46d2b1b2d22bcacf139f4416ada98278d822d987432b346cfa9dad58"
         },
         {
           "@type": "DataDownload",
@@ -8254,7 +8254,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-ffe-logistics.json",
           "encodingFormat": "application/json",
-          "sha256": "a3c681695dff3af75bf1f106e86e449c4f27e7f4ca7ab73b333779b8b4d8ff64"
+          "sha256": "2926ed09ffe650adaa7c89831e2118c597fa5e08fd48d7356ff41a282165999e"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -8420,13 +8420,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/data-center-relocation.json",
           "encodingFormat": "application/json",
-          "sha256": "f31619eaaeba548ddb492f965b12953d56a89f64b928c0e2d87c4a99fd60dced"
+          "sha256": "dc1c18a9a32779d15e66e98762b9c8c40c9e707818d01d3d5a7df6c2823121e9"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-data-center-relocation.json",
           "encodingFormat": "application/json",
-          "sha256": "59ba990c29a159e00c22398a6c161d9360584af607b754c7e997073fb95eb47b"
+          "sha256": "252afb3afd8cddf2b0b411b5195a53f4b00cfee6d041f29e09c6efa346a15104"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -8598,7 +8598,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-medical-lab-relocation.json",
           "encodingFormat": "application/json",
-          "sha256": "7743cae5f55cf316c61baab3521ef963e130a786a088b378f4fbba199225db28"
+          "sha256": "58f5fb74c756b1004e78e85b694620c85faee5be2d94f391420f7fd762861b90"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -8764,13 +8764,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/freight-rework-transloading.json",
           "encodingFormat": "application/json",
-          "sha256": "9e6df3d39debb2a934e88cdeae47cfc68a572c9ad735a510afa2b5e61b092b77"
+          "sha256": "718b8acd1be978b654dd2e5f49040c5820921f15dce6a0dcdf4bf6f66c0b134c"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-freight-rework.json",
           "encodingFormat": "application/json",
-          "sha256": "fd3588aa367aa8b089055b674551cbca996be5e0ab09acdf4cdedf1a3921170e"
+          "sha256": "229784da99aa5cfb61fc2f606eb3b6b287598181b17512ce28f4bc177a6aab14"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -8936,7 +8936,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/logistics-project-management.json",
           "encodingFormat": "application/json",
-          "sha256": "3ce82f5ee5fd4bed275659d6b059889ef4e5a7bf2389272f56349df8908d2868"
+          "sha256": "29a435157a0c3a2a5aa495ac2895e193de0dea09077f90d3a0c7a6439748838e"
         },
         {
           "@type": "DataDownload",
@@ -9114,7 +9114,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-ports.json",
           "encodingFormat": "application/json",
-          "sha256": "5fedc8395d1f11b616c5692705ed7b605b7a33d2cc1915c66a7fe14397b254da"
+          "sha256": "0c808d97fa0da2f4c4918fd6d4ded63e61b017885bd405729a934c81f62cf310"
         },
         {
           "@type": "DataDownload",
@@ -9292,19 +9292,19 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-vault-security.json",
           "encodingFormat": "application/json",
-          "sha256": "bfd9423baa8be9acb7b1dc515f53e212d5c0b278d0dbcf15b5d690f599d91077"
+          "sha256": "3d760b225b29802b69f6e303dfe1b26df7be183016a8ddbda0f66cf9e1485326"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-vault-doors.json",
           "encodingFormat": "application/json",
-          "sha256": "df23815e0d369c8c8d2d67760777f5dfc5799b324ece66b05457110b478e2031"
+          "sha256": "bd59367f016626adab3b3389a0e0e784ef68cd1a8ffc8e47fc868c9a20cac653"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-gun-safe.json",
           "encodingFormat": "application/json",
-          "sha256": "53d2857000cd084c2e7f00abd5c51bc6b3488fd171fc9b24677ca9e14ef98be5"
+          "sha256": "b21b7d818edbaf7c8172bc1b8926b503ae7bab443b0924e0a00f4ab4a02d463b"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -9476,13 +9476,13 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-hoarding-cleanup.json",
           "encodingFormat": "application/json",
-          "sha256": "3fecdc6a2b17e80be71db1abd61ea4304d1f9ae407dd259bf833ccd890874774"
+          "sha256": "1774efd72bc9e72ba37c1b947b1b3be4fcb1a42e556c3746bd71b2c34c0ac1be"
         },
         {
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-junk-removal.json",
           "encodingFormat": "application/json",
-          "sha256": "8565f34ee8e002e54db4947c9bcab1f6e47da0b71195586f4c6061e684427acc"
+          "sha256": "4f9b4ca3098c53d35e434947654a365f810f7a7f53da470daaeb616a8c524ef5"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -9654,7 +9654,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-vaulted-storage.json",
           "encodingFormat": "application/json",
-          "sha256": "65ee790d03c2bbdb2bdca4fe725e360e92d9f34ceff8a53f841e67df54c5480f"
+          "sha256": "d9696b9736384a13158995e8d5f2e8e5bda3721f97ecd2ea780981c79d9482d6"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -9826,7 +9826,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-installation-labor.json",
           "encodingFormat": "application/json",
-          "sha256": "ff3017393420b2746b80d32a9b4feb501ac88c824646447a8f406b47c0b08d92"
+          "sha256": "ef89121227ba5a4d1718f124e39bd03b54c8bd8e22a1d079a05c3801a44b386c"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
@@ -10170,7 +10170,7 @@
           "@type": "DataDownload",
           "contentUrl": "https://theflatratemovers.com/datasets-decommissioning.json",
           "encodingFormat": "application/json",
-          "sha256": "2f291dabbc65eb2c39d9b7dd743d1727e69c25534b08e241d7290870920894cf"
+          "sha256": "e4e0ed5ca5de59ca26c89bd64a7e25a5757fb6842849be208b16a60a116760d3"
         }
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",

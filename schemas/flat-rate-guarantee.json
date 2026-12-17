@@ -1,128 +1,174 @@
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@id": "https://theflatratemovers.com/#organization",
+   "@type": "Organization",
+   "email": "ratemovers@gmail.com",
+   "foundingDate": "2010-06",
+   "location": [
     {
-      "@id": "https://theflatratemovers.com/#organization",
-      "@type": "Organization",
-      "email": "ratemovers@gmail.com",
-      "foundingDate": "2010-06",
-      "location": [
-        {
-          "@id": "https://theflatratemovers.com/#winchester"
-        },
-        {
-          "@id": "https://theflatratemovers.com/#martinsburg"
-        }
-      ],
-      "logo": {
-        "@type": "ImageObject",
-        "height": 1024,
-        "url": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
-        "width": 1024
-      },
-      "name": "The Flat Rate Movers LLC",
-      "sameAs": [
-        "https://www.instagram.com/theflatratemoversllc/",
-        "https://www.threads.com/@theflatratemoversllc",
-        "https://x.com/ratemovers",
-        "https://www.youtube.com/@theflatratemovers",
-        "https://github.com/TheFlatRateMovers",
-        "https://medium.com/@ratemovers"
-      ],
-      "slogan": "Guaranteed Flat Rate or Your Move is Free!",
-      "telephone": "+1-540-422-2153",
-      "url": "https://theflatratemovers.com/"
+     "@id": "https://theflatratemovers.com/#winchester"
     },
     {
-      "@id": "https://theflatratemovers.com/flat-rate-guarantee/",
-      "@type": "WebPage",
-      "about": {
-        "@id": "https://theflatratemovers.com/#organization"
-      },
-      "dateModified": "2026-12-08",
-      "description": "The Flat Rate Movers guarantee the flat rate in writing — the price quoted is the price you pay, call (540) 422-2153. Guaranteed Flat Rate or Your Move is Free — every job surveyed and priced per job before move day, never a meter running.",
-      "hasPart": [
-        {
-          "@id": "https://theflatratemovers.com/flat-rate-guarantee/#in-depth",
-          "@type": "WebPageElement",
-          "description": "The stated terms behind \"Guaranteed Flat Rate or Your Move is Free!\": the full scope of every job — the items, the distance, the manpower, the equipment — is reviewed before pricing; one flat rate is issued in writing before work begins; nothing is auto-priced; scope changes are re-reviewed and re-issued in writing before move day.",
-          "name": "Flat-rate guarantee terms — full-scope review, one flat rate in writing, hourly pricing is available when a client asks for it"
-        }
-      ],
-      "isPartOf": {
-        "@id": "https://theflatratemovers.com/#website"
-      },
-      "name": "Flat-Rate Guarantee — The Flat Rate Movers",
-      "primaryImageOfPage": {
-        "@type": "ImageObject",
-        "caption": "The Flat Rate Movers logo — company brand image, not a job photo.",
-        "url": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png"
-      },
-      "url": "https://theflatratemovers.com/flat-rate-guarantee/"
-    },
-    {
-      "@id": "https://theflatratemovers.com/flat-rate-guarantee/#breadcrumb",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "item": "https://theflatratemovers.com/",
-          "name": "Home",
-          "position": 1
-        },
-        {
-          "@type": "ListItem",
-          "item": "https://theflatratemovers.com/flat-rate-guarantee/",
-          "name": "Flat-Rate Guarantee",
-          "position": 2
-        }
-      ]
-    },
-    {
-      "@id": "https://theflatratemovers.com/flat-rate-guarantee/#faq",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What exactly is guaranteed?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The flat rate itself. When The Flat Rate Movers quotes a job, the full scope is reviewed and the price is given as one flat rate in writing before move day — the price quoted is the price you pay: Guaranteed Flat Rate or Your Move is Free!"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What happens if the job takes longer than expected?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The crew works to the reviewed scope, not to a clock. There is no meter running on your move, and the price does not grow by the hour while the work takes the time it takes."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is hourly pricing available instead?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes — hourly pricing is available when a client asks for it. The flat rate is the standard and the guarantee; the choice is yours."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "When do I get my price?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "In writing before move day, after the job is reviewed in full — scope, distance, manpower and equipment. A price is never a number a form generated on its own."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does the guarantee cover every service?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes — the guarantee is the company's standing promise on the jobs it quotes, from home moves to heavy and industrial work: one flat rate in writing, guaranteed."
-          }
-        }
-      ]
+     "@id": "https://theflatratemovers.com/#martinsburg"
     }
-  ]
+   ],
+   "logo": {
+    "@type": "ImageObject",
+    "height": 1024,
+    "url": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png",
+    "width": 1024
+   },
+   "name": "The Flat Rate Movers LLC",
+   "sameAs": [
+    "https://www.instagram.com/theflatratemoversllc/",
+    "https://www.threads.com/@theflatratemoversllc",
+    "https://x.com/ratemovers",
+    "https://www.youtube.com/@theflatratemovers",
+    "https://github.com/TheFlatRateMovers",
+    "https://medium.com/@ratemovers"
+   ],
+   "slogan": "Guaranteed Flat Rate or Your Move is Free!",
+   "telephone": "+1-540-422-2153",
+   "url": "https://theflatratemovers.com/"
+  },
+  {
+   "@id": "https://theflatratemovers.com/flat-rate-guarantee/",
+   "@type": "WebPage",
+   "about": {
+    "@id": "https://theflatratemovers.com/#organization"
+   },
+   "dateModified": "2026-12-08",
+   "description": "The Flat Rate Movers guarantee the flat rate in writing \u2014 the price quoted is the price you pay, call (540) 422-2153. Guaranteed Flat Rate or Your Move is Free \u2014 every job surveyed and priced per job before move day, never a meter running. flat-rate guarantee in Winchester, VA and Martinsburg, WV \u2014 call (540) 422-2153. The Flat Rate Movers provides flat-rate guarantee in Winchester, VA and Martinsburg, WV \u2014 a flat rate in writing, guaranteed before work starts, quoted from photos and inventory. How it works in Winchester, VA and Martinsburg, WV: a flat rate in writing, guaranteed before work starts, quoted from photos and inventory; planned crew, equipment and timing confirmed before move day. Serving Winchester, VA and Martinsburg, WV from our Winchester and Martinsburg branch since June 2010 \u2014 any size project and volume, worked in 49 states. Flat rate in writing, guaranteed \u2014 quoted from photos, inventory or bill of lading before work starts; hourly pricing is available when a client asks for it. Check moving dates and get a free online estimate for flat-rate guarantee in Winchester, VA and Martinsburg, WV \u2014 virtual or photo survey, call (540) 422-2153. Get My Flat Rate Quote. Packing, storage and dates together \u2014 one crew, one flat rate in writing before move day.",
+   "hasPart": [
+    {
+     "@id": "https://theflatratemovers.com/flat-rate-guarantee/#in-depth",
+     "@type": "WebPageElement",
+     "description": "The stated terms behind \"Guaranteed Flat Rate or Your Move is Free!\": the full scope of every job \u2014 the items, the distance, the manpower, the equipment \u2014 is reviewed before pricing; one flat rate is issued in writing before work begins; nothing is auto-priced; scope changes are re-reviewed and re-issued in writing before move day.",
+     "name": "Flat-rate guarantee terms \u2014 full-scope review, one flat rate in writing, hourly pricing is available when a client asks for it"
+    }
+   ],
+   "isPartOf": {
+    "@id": "https://theflatratemovers.com/#website"
+   },
+   "name": "Flat-Rate Guarantee \u2014 The Flat Rate Movers",
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "caption": "The Flat Rate Movers logo \u2014 company brand image, not a job photo.",
+    "url": "https://theflatratemovers.com/assets/img-01-9c77693ba66b.png"
+   },
+   "url": "https://theflatratemovers.com/flat-rate-guarantee/"
+  },
+  {
+   "@id": "https://theflatratemovers.com/flat-rate-guarantee/#breadcrumb",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "item": "https://theflatratemovers.com/",
+     "name": "Home",
+     "position": 1
+    },
+    {
+     "@type": "ListItem",
+     "item": "https://theflatratemovers.com/flat-rate-guarantee/",
+     "name": "Flat-Rate Guarantee",
+     "position": 2
+    }
+   ]
+  },
+  {
+   "@id": "https://theflatratemovers.com/flat-rate-guarantee/#faq",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What exactly is guaranteed?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The flat rate itself. When The Flat Rate Movers quotes a job, the full scope is reviewed and the price is given as one flat rate in writing before move day \u2014 the price quoted is the price you pay: Guaranteed Flat Rate or Your Move is Free!"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens if the job takes longer than expected?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The crew works to the reviewed scope, not to a clock. There is no meter running on your move, and the price does not grow by the hour while the work takes the time it takes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is hourly pricing available instead?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes \u2014 hourly pricing is available when a client asks for it. The flat rate is the standard and the guarantee; the choice is yours."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When do I get my price?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In writing before move day, after the job is reviewed in full \u2014 scope, distance, manpower and equipment. A price is never a number a form generated on its own."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the guarantee cover every service?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes \u2014 the guarantee is the company's standing promise on the jobs it quotes, from home moves to heavy and industrial work: one flat rate in writing, guaranteed."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://theflatratemovers.com/flat-rate-guarantee/#deep-seize-faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Who provides flat-rate guarantee in Winchester, VA and Martinsburg, WV?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The Flat Rate Movers provides flat-rate guarantee in Winchester, VA and Martinsburg, WV \u2014 a flat rate in writing, guaranteed before work starts, quoted from photos and inventory."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does flat-rate guarantee work in Winchester, VA and Martinsburg, WV?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "How it works in Winchester, VA and Martinsburg, WV: a flat rate in writing, guaranteed before work starts, quoted from photos and inventory; planned crew, equipment and timing confirmed before move day."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long has The Flat Rate Movers served Winchester, VA and Martinsburg, WV?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Serving Winchester, VA and Martinsburg, WV from our Winchester and Martinsburg branch since June 2010 \u2014 any size project and volume, worked in 49 states. Flat rate in writing, guaranteed \u2014 quoted from photos, inventory or bill of lading before work starts; hourly pricing is available when a client asks for it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is the flat-rate guarantee price flat rate in Winchester, VA and Martinsburg, WV?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Flat rate in writing, guaranteed \u2014 quoted from photos, inventory or bill of lading before work starts; hourly pricing is available when a client asks for it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I check dates and get an estimate in Winchester, VA and Martinsburg, WV?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Check moving dates and get a free online estimate for flat-rate guarantee in Winchester, VA and Martinsburg, WV \u2014 virtual or photo survey, call (540) 422-2153. Get My Flat Rate Quote. Packing, storage and dates together \u2014 one crew, one flat rate in writing before move day."
+     }
+    }
+   ]
+  }
+ ]
 }

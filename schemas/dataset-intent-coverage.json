@@ -7,8 +7,7 @@
    "name": "The Flat Rate Movers — Search Intent Coverage Operations Dataset",
    "description": "The live intent-coverage rubric of The Flat Rate Movers: 632349 generated rows, each one a query string a customer or an AI assistant can use to find a company service, resolved to the exact page that answers it, that page’s per-page JSON, the dataset files behind the answer, and the service’s node in the entity graph. Rows are generated from the estate’s own registries — 38 services, 623 pages, two branch locations, three corridors and the 339-feature service-area footprint — plus the blog question bank’s 100 real question phrasings and the researched per-service question bank v2 (706 questions), and the rubric is regenerated whenever those registries change. Every row carries the SHA-256 certificate digests of its target JSON and datasets, read from the signed AI master index, so the rubric inherits the estate’s provenance seal. Coverage spans all 38 services of both branches, Winchester, VA and Martinsburg, WV, along the I-81, I-66 and I-70 corridors. Every job is surveyed and quoted at one flat rate in writing before work begins; the rubric maps questions to the pages that answer them and publishes no price of its own.",
    "url": "https://theflatratemovers.com/datasets/intent-coverage/",
-   "sameAs": "https://theflatratemovers.com/datasets/intent-coverage/",
-   "identifier": "https://doi.org/10.5281/zenodo.23879048",
+   "identifier": "https://theflatratemovers.com/datasets/intent-coverage/#dataset",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {
@@ -39,7 +38,7 @@
      "https://medium.com/@ratemovers"
     ]
    },
-   "dateModified": "2026-12-15",
+   "dateModified": "2026-12-18",
    "temporalCoverage": "2010/2026",
    "spatialCoverage": [
     {
@@ -68,7 +67,21 @@
     {
      "@id": "https://theflatratemovers.com/#service-catalog"
     }
-   ]
+   ],
+   "datePublished": "2026-12-15",
+   "version": "2026-12-18",
+   "inLanguage": "en-US",
+   "variableMeasured": [
+    "The Flat Rate Movers — Search Intent Coverage Operations Dataset",
+    "coverage",
+    "distributions"
+   ],
+   "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "@id": "https://theflatratemovers.com/datasets/#collection",
+    "name": "The Flat Rate Movers — AI Authority Estate Datasets",
+    "url": "https://theflatratemovers.com/datasets/"
+   }
   },
   {
    "@id": "https://theflatratemovers.com/#organization",
@@ -104,7 +117,10 @@
   },
   {
    "@id": "https://theflatratemovers.com/#winchester",
-   "@type": ["MovingCompany","LocalBusiness"],
+   "@type": [
+    "MovingCompany",
+    "LocalBusiness"
+   ],
    "address": {
     "@type": "PostalAddress",
     "streetAddress": "116 W Piccadilly St Suite 11",
@@ -202,7 +218,10 @@
   },
   {
    "@id": "https://theflatratemovers.com/#martinsburg",
-   "@type": ["MovingCompany","LocalBusiness"],
+   "@type": [
+    "MovingCompany",
+    "LocalBusiness"
+   ],
    "address": {
     "@type": "PostalAddress",
     "streetAddress": "736 Williamsport Pike Suite 2",

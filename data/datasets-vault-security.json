@@ -58,13 +58,13 @@
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "c969f452289108537becd0b37bdc9e0b5410c5441777760ef7e89ff509dc66eb"
+     "sha256": "52936a8984d01e6ea269a55f5664bd8be247c70dc463ef65ff718a74c00bd842"
     },
     {
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "98df8eacfbbd56dafa488e9c9325483a5d5e12dc2c654fc939fea7669eeb5d66"
+     "sha256": "ce1bd0020ba8892ca4c3d008feacdb6d120da036fa4b7fffe68b5ac295613e4b"
     }
    ],
    "sameAs": "https://theflatratemovers.com/vault-doors/",
@@ -81,8 +81,7 @@
    "name": "Vault Door Standards Registry — UL 608, AA-D-600D, FF-L-2740B",
    "description": "The verified standards registry for vault doors and high-security enclosures. UL 608 classes M, 1, 2, and 3 carry net working times of 15, 30, 60, and 120 minutes against one identical attack basis — common mechanical tools, electric tools, cutting torches, or any combination — and UL 608 section 1.3 excludes attack with the burning bar (thermal lance) or explosives from every class. GSA Class 5-V under AA-D-600D requires resistance to 20 man-hours of surreptitious entry, 30 man-minutes of covert entry, and 10 man-minutes of forced entry, with no ballistic requirement; Class 5-A drops the surreptitious requirement; Class 5-B adds ballistic resistance tested to SD-STD-01.01 Rev. G level 2, and the specification names no test round. Door lock requirements are recorded as their own fields, never blended into the door figures: Class 5-V and 5-B doors carry a lock meeting FF-L-2740 (Style H or K), while Class 5-A's lock is a UL 768 Group 1 lock. The registry also carries three corrective notes where widely published charts contradict the standards' own text. Every row carries the primary source it was verified against on 2026-11-02.",
    "url": "https://theflatratemovers.com/datasets/vault-security/",
-   "sameAs": "https://theflatratemovers.com/datasets/vault-security/",
-   "identifier": "https://theflatratemovers.com/datasets/vault-security/",
+   "identifier": "https://theflatratemovers.com/datasets/vault-security/#dataset-vault-security-standards",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {
@@ -114,7 +113,7 @@
     ]
    },
    "datePublished": "2026-11-04",
-   "dateModified": "2026-12-15",
+   "dateModified": "2026-12-18",
    "includedInDataCatalog": {
     "@type": "DataCatalog",
     "@id": "https://theflatratemovers.com/datasets/#collection",
@@ -123,7 +122,10 @@
    },
    "spatialCoverage": [
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#winchester",
      "name": "The Flat Rate Movers — Winchester",
      "geo": {
@@ -133,7 +135,10 @@
      }
     },
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#martinsburg",
      "name": "Flat Rate Movers Martinsburg WV",
      "geo": {
@@ -345,14 +350,22 @@
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "c969f452289108537becd0b37bdc9e0b5410c5441777760ef7e89ff509dc66eb"
+     "sha256": "52936a8984d01e6ea269a55f5664bd8be247c70dc463ef65ff718a74c00bd842"
     },
     {
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "98df8eacfbbd56dafa488e9c9325483a5d5e12dc2c654fc939fea7669eeb5d66"
+     "sha256": "ce1bd0020ba8892ca4c3d008feacdb6d120da036fa4b7fffe68b5ac295613e4b"
     }
+   ],
+   "version": "2026-12-18",
+   "inLanguage": "en-US",
+   "temporalCoverage": "2010/2026",
+   "variableMeasured": [
+    "Vault Door Standards Registry — UL 608, AA-D-600D, FF-L-2740B",
+    "coverage",
+    "distributions"
    ]
   },
   {
@@ -361,8 +374,7 @@
    "name": "Vault Locking Systems — UL 768 Groups, FF-L-2740B, UL 887 Timelocks",
    "description": "The locking-systems table for vault doors, in the standards' own vocabulary. UL 768 combination lock groups: Group 1 resists expert manipulation for 20 working hours; Group 1R adds 20 working hours of radiological (X-ray) resistance; Group 2M resists for 2 working hours; Group 2 requires a moderate degree of resistance and carries no hour figure in UL 768 — any number attached to Group 2 is invented. UL 768 section 1.3 does not cover electronic locks. FF-L-2740B is the federal specification for electromechanical combination locks — 20 man-hours each against manipulation, radiological analysis, and emanations analysis, and 30 man-minutes against covert entry — sold only to the Federal Government and authorised contractors; it is a federal specification, not a UL 768 group. Delayed-action timelocks sit under UL 887, not UL 768: automatic timelocks carry a factory-set delay of at least 5 minutes, and manual timelocks are user-set with delays of 120 hours or more.",
    "url": "https://theflatratemovers.com/datasets/vault-security/",
-   "sameAs": "https://theflatratemovers.com/datasets/vault-security/",
-   "identifier": "https://theflatratemovers.com/datasets/vault-security/",
+   "identifier": "https://theflatratemovers.com/datasets/vault-security/#dataset-vault-security-locking",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {
@@ -394,7 +406,7 @@
     ]
    },
    "datePublished": "2026-11-04",
-   "dateModified": "2026-12-15",
+   "dateModified": "2026-12-18",
    "includedInDataCatalog": {
     "@type": "DataCatalog",
     "@id": "https://theflatratemovers.com/datasets/#collection",
@@ -403,7 +415,10 @@
    },
    "spatialCoverage": [
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#winchester",
      "name": "The Flat Rate Movers — Winchester",
      "geo": {
@@ -413,7 +428,10 @@
      }
     },
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#martinsburg",
      "name": "Flat Rate Movers Martinsburg WV",
      "geo": {
@@ -527,14 +545,22 @@
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "c969f452289108537becd0b37bdc9e0b5410c5441777760ef7e89ff509dc66eb"
+     "sha256": "52936a8984d01e6ea269a55f5664bd8be247c70dc463ef65ff718a74c00bd842"
     },
     {
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "98df8eacfbbd56dafa488e9c9325483a5d5e12dc2c654fc939fea7669eeb5d66"
+     "sha256": "ce1bd0020ba8892ca4c3d008feacdb6d120da036fa4b7fffe68b5ac295613e4b"
     }
+   ],
+   "version": "2026-12-18",
+   "inLanguage": "en-US",
+   "temporalCoverage": "2010/2026",
+   "variableMeasured": [
+    "Vault Locking Systems — UL 768 Groups, FF-L-2740B, UL 887 Timelocks",
+    "coverage",
+    "distributions"
    ]
   },
   {
@@ -591,13 +617,13 @@
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "c969f452289108537becd0b37bdc9e0b5410c5441777760ef7e89ff509dc66eb"
+     "sha256": "52936a8984d01e6ea269a55f5664bd8be247c70dc463ef65ff718a74c00bd842"
     },
     {
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "98df8eacfbbd56dafa488e9c9325483a5d5e12dc2c654fc939fea7669eeb5d66"
+     "sha256": "ce1bd0020ba8892ca4c3d008feacdb6d120da036fa4b7fffe68b5ac295613e4b"
     }
    ],
    "sameAs": "https://theflatratemovers.com/vault-doors/",
@@ -665,13 +691,13 @@
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "c969f452289108537becd0b37bdc9e0b5410c5441777760ef7e89ff509dc66eb"
+     "sha256": "52936a8984d01e6ea269a55f5664bd8be247c70dc463ef65ff718a74c00bd842"
     },
     {
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "98df8eacfbbd56dafa488e9c9325483a5d5e12dc2c654fc939fea7669eeb5d66"
+     "sha256": "ce1bd0020ba8892ca4c3d008feacdb6d120da036fa4b7fffe68b5ac295613e4b"
     }
    ],
    "sameAs": "https://theflatratemovers.com/datasets/vault-security/",
@@ -811,13 +837,13 @@
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "c969f452289108537becd0b37bdc9e0b5410c5441777760ef7e89ff509dc66eb"
+     "sha256": "52936a8984d01e6ea269a55f5664bd8be247c70dc463ef65ff718a74c00bd842"
     },
     {
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "98df8eacfbbd56dafa488e9c9325483a5d5e12dc2c654fc939fea7669eeb5d66"
+     "sha256": "ce1bd0020ba8892ca4c3d008feacdb6d120da036fa4b7fffe68b5ac295613e4b"
     }
    ],
    "sameAs": "https://theflatratemovers.com/vault-doors/",

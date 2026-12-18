@@ -7,8 +7,7 @@
    "name": "Logistics Project Management Dataset",
    "description": "The dedicated dataset of the Logistics Project Management program of The Flat Rate Movers: scoped project execution for port, warehouse and industrial projects — survey, full scope, crew and sequence planning, supervised execution and closeout — at one flat rate in writing, with a single point of contact at the branch each project binds to. The dataset carries the eight ports of the company's port registry as typed Places with their bound branches and road bindings, the per-port Logistics Project Management Service nodes bound to the program hub, the bridge services the program runs on (transloading and container services, freight rework and cross-docking, specialized workforce, and 3PL support), and the 64-cell coverage matrix of ports by service columns generated from data/ports.json. Project types: container programs, warehouse load-outs and resets, surge programs, freight-rework campaigns and port-adjacent staging. Port work runs on TWIC-carded crews — every individual sent onsite holds their own TWIC card and proper ID — dispatched 24/7 at contract scale. Scoped project execution only: the company does not sell transportation management, brokerage or drayage, and no rate is published in this dataset; pricing is per job, one flat rate agreed in writing before work starts.",
    "url": "https://theflatratemovers.com/datasets/logistics-project-management/",
-   "sameAs": "https://theflatratemovers.com/datasets/logistics-project-management/",
-   "identifier": "https://theflatratemovers.com/datasets/logistics-project-management/",
+   "identifier": "https://theflatratemovers.com/datasets/logistics-project-management/#dataset-logistics-project-management",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {
@@ -24,7 +23,7 @@
     "url": "https://theflatratemovers.com/"
    },
    "datePublished": "2026-11-16",
-   "dateModified": "2026-11-23",
+   "dateModified": "2026-12-18",
    "includedInDataCatalog": {
     "@type": "DataCatalog",
     "@id": "https://theflatratemovers.com/datasets/#collection",
@@ -33,7 +32,10 @@
    },
    "spatialCoverage": [
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#winchester",
      "name": "The Flat Rate Movers — Winchester",
      "geo": {
@@ -43,7 +45,10 @@
      }
     },
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#martinsburg",
      "name": "Flat Rate Movers Martinsburg WV",
      "geo": {
@@ -53,7 +58,14 @@
      }
     }
    ],
-   "keywords": "project logistics, logistics project management, logistics program management, turnkey project logistics, port project logistics, container programs, warehouse load-outs, warehouse resets, surge programs, freight-rework campaigns, port-adjacent staging, single point of contact, transloading, cross-docking, 3PL support, TWIC-carded labor, Winchester VA, Martinsburg WV, Port of Virginia, Virginia Inland Port",
+   "keywords": [
+    "project logistics, logistics project management, logistics program management, turnkey project logistics, port project logistics, container programs, warehouse load-outs, warehouse resets, surge programs, freight-rework campaigns, port-adjacent staging, single point of contact, transloading, cross-docking, 3PL support, TWIC-carded labor, Winchester VA, Martinsburg WV, Port of Virginia, Virginia Inland Port",
+    "Logistics Project Management Dataset",
+    "flat rate movers",
+    "movers Winchester VA",
+    "movers Martinsburg WV",
+    "flat rate quote"
+   ],
    "about": [
     {
      "@id": "https://theflatratemovers.com/#service-logistics-project-management"
@@ -78,6 +90,14 @@
      "contentUrl": "https://theflatratemovers.com/datasets-logistics-project-management.json",
      "encodingFormat": "application/json"
     }
+   ],
+   "version": "2026-12-18",
+   "inLanguage": "en-US",
+   "temporalCoverage": "2010/2026",
+   "variableMeasured": [
+    "Logistics Project Management Dataset",
+    "coverage",
+    "distributions"
    ]
   },
   {
@@ -86,8 +106,7 @@
    "name": "Logistics Project Management Port × Service Coverage Matrix Dataset",
    "description": "The coverage matrix of the Logistics Project Management program: the eight ports of the company port registry by the eight service columns of the ports × 3PL bridge — transloading, ocean container packing and unpacking, loading and unloading / container labor, cross-docking, freight rework, specialized workforce, logistics project management, and 3PL support services — 64 cells carrying the offered flag, the bound branch and the delivery points of each cell, generated from data/ports.json by scripts/build-logistics-dataset.js. It is the same matrix the program pages and the intent-rubric rows for this category are built from. Project types run under the program: container programs, warehouse load-outs and resets, surge programs, freight-rework campaigns and port-adjacent staging.",
    "url": "https://theflatratemovers.com/datasets/logistics-project-management/",
-   "sameAs": "https://theflatratemovers.com/datasets/logistics-project-management/",
-   "identifier": "https://theflatratemovers.com/datasets/logistics-project-management/",
+   "identifier": "https://theflatratemovers.com/datasets/logistics-project-management/#dataset-logistics-project-management-coverage",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {
@@ -103,7 +122,7 @@
     "url": "https://theflatratemovers.com/"
    },
    "datePublished": "2026-11-16",
-   "dateModified": "2026-11-23",
+   "dateModified": "2026-12-18",
    "includedInDataCatalog": {
     "@type": "DataCatalog",
     "@id": "https://theflatratemovers.com/datasets/#collection",
@@ -112,7 +131,10 @@
    },
    "spatialCoverage": [
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#winchester",
      "name": "The Flat Rate Movers — Winchester",
      "geo": {
@@ -122,7 +144,10 @@
      }
     },
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#martinsburg",
      "name": "Flat Rate Movers Martinsburg WV",
      "geo": {
@@ -132,7 +157,14 @@
      }
     }
    ],
-   "keywords": "logistics project management coverage matrix, ports by service columns, bound branch, delivery points, project logistics coverage",
+   "keywords": [
+    "logistics project management coverage matrix, ports by service columns, bound branch, delivery points, project logistics coverage",
+    "Logistics Project Management Port × Service Coverage Matrix Dataset",
+    "flat rate movers",
+    "movers Winchester VA",
+    "movers Martinsburg WV",
+    "flat rate quote"
+   ],
    "additionalProperty": [
     {
      "@type": "PropertyValue",
@@ -160,7 +192,15 @@
    ],
    "isPartOf": {
     "@id": "https://theflatratemovers.com/datasets/logistics-project-management/#dataset-logistics-project-management"
-   }
+   },
+   "version": "2026-12-18",
+   "inLanguage": "en-US",
+   "temporalCoverage": "2010/2026",
+   "variableMeasured": [
+    "Logistics Project Management Port × Service Coverage Matrix Dataset",
+    "coverage",
+    "distributions"
+   ]
   },
   {
    "@type": "Service",

@@ -7,8 +7,7 @@
    "name": "Ports & Intermodal Logistics Dataset",
    "description": "The master dataset of the Ports & Intermodal program of The Flat Rate Movers: the eight ports the company's crews serve with logistics project management, specialized labor, ocean container packing and unpacking, loading and unloading, cross-docking, transloading, 3PL support and freight rework — the Virginia Inland Port at Front Royal, the Port of Virginia at Norfolk (Norfolk International Terminals, Virginia International Gateway, Portsmouth Marine Terminal and Newport News Marine Terminal), Richmond Marine Terminal, the Port of Baltimore, the Port of Wilmington, Delaware, PhilaPort at Philadelphia, the Port of Huntington Tri-State river district, and the Port of New York and New Jersey. Each port is a full entity: authority and operator of record, terminal facts with acreage, berths, depth and capacity where the port authority publishes them, cargo specialties, rail service with on-dock and interchange qualifiers, highway corridors, foreign-trade-zone facts where designated, labeled volume figures with their sources and periods, current status items, and the branch binding that assigns the port to Winchester, VA or Martinsburg, WV by verified road distance. Portsmouth Marine Terminal is recorded as what it is — a heavy-lift and offshore-wind hub, not a container terminal; Virginia International Gateway is recorded as leased, not port-authority-owned; the Port of Wilmington's operator of record is Enstructure. No volume figure is published for the Virginia Inland Port, Richmond Marine Terminal or the Port of Wilmington, because none is verified. The company's crews hold TWIC cards and its contractors hold valid TWIC cards. The offer set does not include drayage: the company does not run port drayage — freight moves on the customer's or carrier's trucks, and the company's crews do the hands-on work at port-adjacent warehouses, receivers' docks, yards, leased space, and on-terminal only by arrangement through the terminal's own processes. Every fact carries its source; the companion coverage-matrix node in this file maps all 64 port-by-service cells. Each port’s dedicated labor layer rides this file as typed Service nodes and on the port’s own labor page — TWIC-carded crews, dispatched 24/7, at contract scale up to 1,000 crew.",
    "url": "https://theflatratemovers.com/datasets/ports/",
-   "sameAs": "https://theflatratemovers.com/datasets/ports/",
-   "identifier": "https://theflatratemovers.com/datasets/ports/",
+   "identifier": "https://theflatratemovers.com/datasets/ports/#dataset-ports",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {
@@ -24,7 +23,7 @@
     "url": "https://theflatratemovers.com/"
    },
    "datePublished": "2026-11-02",
-   "dateModified": "2026-12-15",
+   "dateModified": "2026-12-18",
    "includedInDataCatalog": {
     "@type": "DataCatalog",
     "@id": "https://theflatratemovers.com/datasets/#collection",
@@ -33,7 +32,10 @@
    },
    "spatialCoverage": [
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#winchester",
      "name": "The Flat Rate Movers — Winchester",
      "geo": {
@@ -43,7 +45,10 @@
      }
     },
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#martinsburg",
      "name": "Flat Rate Movers Martinsburg WV",
      "geo": {
@@ -53,7 +58,14 @@
      }
     }
    ],
-   "keywords": "ports, intermodal, transloading, container labor, devanning, cross-docking, freight rework, 3PL support, logistics project management, Virginia Inland Port, Port of Virginia, Norfolk, Richmond Marine Terminal, Port of Baltimore, Port of Wilmington, PhilaPort, TWIC card, branch binding",
+   "keywords": [
+    "ports, intermodal, transloading, container labor, devanning, cross-docking, freight rework, 3PL support, logistics project management, Virginia Inland Port, Port of Virginia, Norfolk, Richmond Marine Terminal, Port of Baltimore, Port of Wilmington, PhilaPort, TWIC card, branch binding",
+    "Ports & Intermodal Logistics Dataset",
+    "flat rate movers",
+    "movers Winchester VA",
+    "movers Martinsburg WV",
+    "flat rate quote"
+   ],
    "about": [
     {
      "@id": "https://theflatratemovers.com/#service-transloading"
@@ -92,7 +104,7 @@
      "contentUrl": "https://theflatratemovers.com/entity-graph.json",
      "encodingFormat": "application/json",
      "contentSize": 609628,
-     "sha256": "c969f452289108537becd0b37bdc9e0b5410c5441777760ef7e89ff509dc66eb"
+     "sha256": "52936a8984d01e6ea269a55f5664bd8be247c70dc463ef65ff718a74c00bd842"
     },
     {
      "@type": "DataDownload",
@@ -100,7 +112,7 @@
      "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
      "encodingFormat": "application/json",
      "contentSize": 633146,
-     "sha256": "98df8eacfbbd56dafa488e9c9325483a5d5e12dc2c654fc939fea7669eeb5d66"
+     "sha256": "ce1bd0020ba8892ca4c3d008feacdb6d120da036fa4b7fffe68b5ac295613e4b"
     },
     {
      "@type": "DataDownload",
@@ -110,6 +122,14 @@
      "contentSize": 696127,
      "sha256": "9490dc38dbaedc48b0c393cccc109f3877c6c07d05114b21b50287ad5eedc9f9"
     }
+   ],
+   "version": "2026-12-18",
+   "inLanguage": "en-US",
+   "temporalCoverage": "2010/2026",
+   "variableMeasured": [
+    "Ports & Intermodal Logistics Dataset",
+    "coverage",
+    "distributions"
    ]
   },
   {
@@ -118,8 +138,7 @@
    "name": "Ports Service Coverage Matrix Dataset",
    "description": "The service-coverage matrix of the Ports & Intermodal program: 64 cells — eight ports by the eight attached services (transloading; ocean container packing and unpacking; loading and unloading / container labor; cross-docking; freight rework; specialized workforce; logistics project management; 3PL support services) — each cell recording whether the service is offered at the port, the treatment the program gives it (S, a dedicated spoke page; H, a hub section; D, dataset and hub mention only, the deliberate treatment for the secondary nodes), the delivery points where the work is performed, and the bound branch. Delivery points come from one enum only: port-adjacent warehouse, receiver's dock, yard, leased space, and on-terminal by arrangement — on-terminal work happens only by arrangement through the terminal's own processes, never as a bare claim. Every cell binds to its port's branch: Winchester, VA for the Virginia Inland Port, the Port of Virginia, Richmond Marine Terminal and the Port of Huntington Tri-State (added 2026-11-07, WV-2 — an inland river port district bound on miles, 312.8 mi); Martinsburg, WV for Baltimore, Wilmington and PhilaPort (PhilaPort on drive time — road miles are tied) and the Port of New York and New Jersey (added 2026-11-10, Port #8 — bound on miles, 251.1 mi).",
    "url": "https://theflatratemovers.com/datasets/ports/",
-   "sameAs": "https://theflatratemovers.com/datasets/ports/",
-   "identifier": "https://theflatratemovers.com/datasets/ports/",
+   "identifier": "https://theflatratemovers.com/datasets/ports/#dataset-ports-coverage",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {
@@ -135,7 +154,7 @@
     "url": "https://theflatratemovers.com/"
    },
    "datePublished": "2026-11-02",
-   "dateModified": "2026-12-15",
+   "dateModified": "2026-12-18",
    "includedInDataCatalog": {
     "@type": "DataCatalog",
     "@id": "https://theflatratemovers.com/datasets/#collection",
@@ -144,7 +163,10 @@
    },
    "spatialCoverage": [
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#winchester",
      "name": "The Flat Rate Movers — Winchester",
      "geo": {
@@ -154,7 +176,10 @@
      }
     },
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#martinsburg",
      "name": "Flat Rate Movers Martinsburg WV",
      "geo": {
@@ -164,7 +189,14 @@
      }
     }
    ],
-   "keywords": "service coverage matrix, port services, delivery points, branch binding, transloading coverage, cross-docking coverage, 3PL support coverage",
+   "keywords": [
+    "service coverage matrix, port services, delivery points, branch binding, transloading coverage, cross-docking coverage, 3PL support coverage",
+    "Ports Service Coverage Matrix Dataset",
+    "flat rate movers",
+    "movers Winchester VA",
+    "movers Martinsburg WV",
+    "flat rate quote"
+   ],
    "additionalProperty": [
     {
      "@type": "PropertyValue",
@@ -179,6 +211,14 @@
      "contentUrl": "https://theflatratemovers.com/datasets-ports.json",
      "encodingFormat": "application/json"
     }
+   ],
+   "version": "2026-12-18",
+   "inLanguage": "en-US",
+   "temporalCoverage": "2010/2026",
+   "variableMeasured": [
+    "Ports Service Coverage Matrix Dataset",
+    "coverage",
+    "distributions"
    ]
   },
   {

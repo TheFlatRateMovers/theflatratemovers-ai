@@ -1,178 +1,190 @@
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@id": "https://theflatratemovers.com/datasets/videos/#dataset",
+   "@type": "Dataset",
+   "name": "The Flat Rate Movers — Moving Videos Dataset",
+   "description": "The published video dataset of The Flat Rate Movers: the six VideoObject records behind the estate’s Videos page — DMV Moving Made Easy: Top-Rated Movers in Winchester & Beyond! (#WinchesterVA #MoversVA #DMVMovers); Moving a Heavy Gun Safe? We Can Help! Flat Rate Movers (VA); The Flat Rate Movers of Winchester: Safe and Reliable Gun Safe Moving in Northern Virginia; Final Mile Delivery & White Glove Safe Installation | 1,800 lb Locker System (Full Process); Medical Tank Relocation: Experts for Your Sensitive Equipment; Gun Safe Movers Moving a 900 lb Gun Safe BROWNING PROSTEEL 1878 SERIES — published as structured data under CC BY 4.0 so search and AI systems read the same titles and descriptions the Videos page serves.",
+   "url": "https://theflatratemovers.com/datasets/videos/",
+   "identifier": "https://theflatratemovers.com/datasets/videos/#dataset",
+   "isAccessibleForFree": true,
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "creator": {
+    "@id": "https://theflatratemovers.com/#organization",
+    "@type": "Organization",
+    "name": "The Flat Rate Movers",
+    "foundingDate": "2010-06",
+    "sameAs": [
+     "https://www.instagram.com/theflatratemoversllc/",
+     "https://www.threads.com/@theflatratemoversllc",
+     "https://x.com/ratemovers",
+     "https://www.youtube.com/@theflatratemovers",
+     "https://github.com/TheFlatRateMovers",
+     "https://medium.com/@ratemovers"
+    ]
+   },
+   "publisher": {
+    "@id": "https://theflatratemovers.com/#organization",
+    "@type": "Organization",
+    "name": "The Flat Rate Movers",
+    "foundingDate": "2010-06",
+    "sameAs": [
+     "https://www.instagram.com/theflatratemoversllc/",
+     "https://www.threads.com/@theflatratemoversllc",
+     "https://x.com/ratemovers",
+     "https://www.youtube.com/@theflatratemovers",
+     "https://github.com/TheFlatRateMovers",
+     "https://medium.com/@ratemovers"
+    ]
+   },
+   "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "@id": "https://theflatratemovers.com/datasets/#collection",
+    "name": "The Flat Rate Movers — AI Authority Estate Datasets",
+    "url": "https://theflatratemovers.com/datasets/"
+   },
+   "datePublished": "2026-10-29",
+   "dateModified": "2026-12-18",
+   "temporalCoverage": "2010/2026",
+   "spatialCoverage": [
     {
-      "@id": "https://theflatratemovers.com/datasets/videos/#dataset",
-      "@type": "Dataset",
-      "name": "The Flat Rate Movers — Moving Videos Dataset",
-      "description": "The published video dataset of The Flat Rate Movers: the six VideoObject records behind the estate’s Videos page — DMV Moving Made Easy: Top-Rated Movers in Winchester & Beyond! (#WinchesterVA #MoversVA #DMVMovers); Moving a Heavy Gun Safe? We Can Help! Flat Rate Movers (VA); The Flat Rate Movers of Winchester: Safe and Reliable Gun Safe Moving in Northern Virginia; Final Mile Delivery & White Glove Safe Installation | 1,800 lb Locker System (Full Process); Medical Tank Relocation: Experts for Your Sensitive Equipment; Gun Safe Movers Moving a 900 lb Gun Safe BROWNING PROSTEEL 1878 SERIES — published as structured data under CC BY 4.0 so search and AI systems read the same titles and descriptions the Videos page serves.",
-      "url": "https://theflatratemovers.com/datasets/videos/",
-      "sameAs": "https://theflatratemovers.com/datasets/videos/",
-      "identifier": "https://theflatratemovers.com/datasets/videos/",
-      "isAccessibleForFree": true,
-      "license": "https://creativecommons.org/licenses/by/4.0/",
-      "creator": {
-        "@id": "https://theflatratemovers.com/#organization",
-        "@type": "Organization",
-        "name": "The Flat Rate Movers",
-        "foundingDate": "2010-06",
-        "sameAs": [
-          "https://www.instagram.com/theflatratemoversllc/",
-          "https://www.threads.com/@theflatratemoversllc",
-          "https://x.com/ratemovers",
-          "https://www.youtube.com/@theflatratemovers",
-          "https://github.com/TheFlatRateMovers",
-          "https://medium.com/@ratemovers"
-        ]
-      },
-      "publisher": {
-        "@id": "https://theflatratemovers.com/#organization",
-        "@type": "Organization",
-        "name": "The Flat Rate Movers",
-        "foundingDate": "2010-06",
-        "sameAs": [
-          "https://www.instagram.com/theflatratemoversllc/",
-          "https://www.threads.com/@theflatratemoversllc",
-          "https://x.com/ratemovers",
-          "https://www.youtube.com/@theflatratemovers",
-          "https://github.com/TheFlatRateMovers",
-          "https://medium.com/@ratemovers"
-        ]
-      },
-      "includedInDataCatalog": {
-        "@type": "DataCatalog",
-        "@id": "https://theflatratemovers.com/datasets/#collection",
-        "name": "The Flat Rate Movers — AI Authority Estate Datasets",
-        "url": "https://theflatratemovers.com/datasets/"
-      },
-      "datePublished": "2026-10-29",
-      "dateModified": "2026-11-12",
-      "temporalCoverage": "2010/2026",
-      "spatialCoverage": [
-        {
-          "@type": ["MovingCompany","LocalBusiness"],
-          "@id": "https://theflatratemovers.com/#winchester",
-          "name": "The Flat Rate Movers — Winchester",
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": 39.18711576,
-            "longitude": -78.1668352
-          }
-        },
-        {
-          "@type": ["MovingCompany","LocalBusiness"],
-          "@id": "https://theflatratemovers.com/#martinsburg",
-          "name": "Flat Rate Movers Martinsburg WV",
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": 39.48319665,
-            "longitude": -77.94760443
-          }
-        }
-      ],
-      "keywords": [
-        "moving videos",
-        "gun safe moving video",
-        "final mile delivery video",
-        "winchester va movers"
-      ],
-      "distribution": [
-        {
-          "@type": "DataDownload",
-          "contentUrl": "https://theflatratemovers.com/datasets-videos.json",
-          "encodingFormat": "application/json"
-        }
-      ]
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
+     "@id": "https://theflatratemovers.com/#winchester",
+     "name": "The Flat Rate Movers — Winchester",
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 39.18711576,
+      "longitude": -78.1668352
+     }
     },
     {
-      "@type": "VideoObject",
-      "@id": "https://theflatratemovers.com/videos/#video-29L981tzn5E",
-      "name": "DMV Moving Made Easy: Top-Rated Movers in Winchester & Beyond! (#WinchesterVA #MoversVA #DMVMovers)",
-      "description": "Moving to a new home in the DMV area (DC, Maryland, Virginia)? The Flat Rate Movers, a top-rated moving company in Winchester, VA, is here to make your relocation smooth, secure, and worry-free — including white-glove protection for doors, floors, and banisters/rails, serving Winchester and surrounding areas including Loudoun County, VA, Moorefield, WV, Shepherdstown, WV, Lake Frederick, VA, Summit Point, WV, Berryville, VA, and Potomac, MD.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/29L981tzn5E/hqdefault.jpg",
-      "contentUrl": "https://www.youtube.com/watch?v=29L981tzn5E",
-      "embedUrl": "https://www.youtube.com/embed/29L981tzn5E",
-      "publisher": {
-        "@id": "https://theflatratemovers.com/#organization"
-      },
-      "provider": {
-        "@id": "https://theflatratemovers.com/#organization"
-      }
-    },
-    {
-      "@type": "VideoObject",
-      "@id": "https://theflatratemovers.com/videos/#video-Z7Im5nR--AQ",
-      "name": "Moving a Heavy Gun Safe? We Can Help! Flat Rate Movers (VA)",
-      "description": "Move a 1,500 lb gun safe up a hill in Northern Virginia with Flat Rate Movers. Our experienced movers can handle even the most challenging moves, like getting your gun safe up a steep slope.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/Z7Im5nR--AQ/hqdefault.jpg",
-      "contentUrl": "https://www.youtube.com/watch?v=Z7Im5nR--AQ",
-      "embedUrl": "https://www.youtube.com/embed/Z7Im5nR--AQ",
-      "publisher": {
-        "@id": "https://theflatratemovers.com/#organization"
-      },
-      "provider": {
-        "@id": "https://theflatratemovers.com/#organization"
-      }
-    },
-    {
-      "@type": "VideoObject",
-      "@id": "https://theflatratemovers.com/videos/#video-HLGSTQ5byxM",
-      "name": "The Flat Rate Movers of Winchester: Safe and Reliable Gun Safe Moving in Northern Virginia",
-      "description": "Looking for a safe and reliable gun safe moving company in Northern Virginia? The Flat Rate Movers of Winchester shows how we safely and securely move gun safes in Northern Virginia, with the experience and expertise to move your gun safe safely and efficiently, regardless of its size or weight.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/HLGSTQ5byxM/hqdefault.jpg",
-      "contentUrl": "https://www.youtube.com/watch?v=HLGSTQ5byxM",
-      "embedUrl": "https://www.youtube.com/embed/HLGSTQ5byxM",
-      "publisher": {
-        "@id": "https://theflatratemovers.com/#organization"
-      },
-      "provider": {
-        "@id": "https://theflatratemovers.com/#organization"
-      }
-    },
-    {
-      "@type": "VideoObject",
-      "@id": "https://theflatratemovers.com/videos/#video-1S5Tux0-4lM",
-      "name": "Final Mile Delivery & White Glove Safe Installation | 1,800 lb Locker System (Full Process)",
-      "description": "Watch a complete final mile delivery and white glove installation performed by The Flat Rate Movers: a 1,800 lb custom locker safe system, delivered in 5 crates from a tractor trailer, received, unloaded by pallet jack, uncrated, and fully installed on site for a commercial client — from receiving to final placement and full system setup.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/1S5Tux0-4lM/hqdefault.jpg",
-      "contentUrl": "https://www.youtube.com/watch?v=1S5Tux0-4lM",
-      "embedUrl": "https://www.youtube.com/embed/1S5Tux0-4lM",
-      "publisher": {
-        "@id": "https://theflatratemovers.com/#organization"
-      },
-      "provider": {
-        "@id": "https://theflatratemovers.com/#organization"
-      }
-    },
-    {
-      "@type": "VideoObject",
-      "@id": "https://theflatratemovers.com/videos/#video-AX4oWENjxJo",
-      "name": "Medical Tank Relocation: Experts for Your Sensitive Equipment",
-      "description": "Moving sensitive medical equipment, especially large tanks, requires a specialized touch. Our team possesses the expertise and specialized equipment to ensure the safe and efficient relocation of your vital medical resources — with tailored solutions, streamlined logistics coordinated with your facility, and an unwavering commitment to safety.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/AX4oWENjxJo/hqdefault.jpg",
-      "contentUrl": "https://www.youtube.com/watch?v=AX4oWENjxJo",
-      "embedUrl": "https://www.youtube.com/embed/AX4oWENjxJo",
-      "publisher": {
-        "@id": "https://theflatratemovers.com/#organization"
-      },
-      "provider": {
-        "@id": "https://theflatratemovers.com/#organization"
-      }
-    },
-    {
-      "@type": "VideoObject",
-      "@id": "https://theflatratemovers.com/videos/#video-_W6wheqTGIE",
-      "name": "Gun Safe Movers Moving a 900 lb Gun Safe BROWNING PROSTEEL 1878 SERIES",
-      "description": "Gun Safe Movers, Gun Safe Moving: a 900 lb Browning ProSteel 1878 Series gun safe moved by The Flat Rate Movers — the Winchester, VA local and long-distance moving company providing professional care since 2010.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/_W6wheqTGIE/hqdefault.jpg",
-      "contentUrl": "https://www.youtube.com/watch?v=_W6wheqTGIE",
-      "embedUrl": "https://www.youtube.com/embed/_W6wheqTGIE",
-      "publisher": {
-        "@id": "https://theflatratemovers.com/#organization"
-      },
-      "provider": {
-        "@id": "https://theflatratemovers.com/#organization"
-      }
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
+     "@id": "https://theflatratemovers.com/#martinsburg",
+     "name": "Flat Rate Movers Martinsburg WV",
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 39.48319665,
+      "longitude": -77.94760443
+     }
     }
-  ]
+   ],
+   "keywords": [
+    "moving videos",
+    "gun safe moving video",
+    "final mile delivery video",
+    "winchester va movers"
+   ],
+   "distribution": [
+    {
+     "@type": "DataDownload",
+     "contentUrl": "https://theflatratemovers.com/datasets-videos.json",
+     "encodingFormat": "application/json"
+    }
+   ],
+   "version": "2026-12-18",
+   "inLanguage": "en-US",
+   "variableMeasured": [
+    "The Flat Rate Movers — Moving Videos Dataset",
+    "coverage",
+    "distributions"
+   ]
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://theflatratemovers.com/videos/#video-29L981tzn5E",
+   "name": "DMV Moving Made Easy: Top-Rated Movers in Winchester & Beyond! (#WinchesterVA #MoversVA #DMVMovers)",
+   "description": "Moving to a new home in the DMV area (DC, Maryland, Virginia)? The Flat Rate Movers, a top-rated moving company in Winchester, VA, is here to make your relocation smooth, secure, and worry-free — including white-glove protection for doors, floors, and banisters/rails, serving Winchester and surrounding areas including Loudoun County, VA, Moorefield, WV, Shepherdstown, WV, Lake Frederick, VA, Summit Point, WV, Berryville, VA, and Potomac, MD.",
+   "thumbnailUrl": "https://i.ytimg.com/vi/29L981tzn5E/hqdefault.jpg",
+   "contentUrl": "https://www.youtube.com/watch?v=29L981tzn5E",
+   "embedUrl": "https://www.youtube.com/embed/29L981tzn5E",
+   "publisher": {
+    "@id": "https://theflatratemovers.com/#organization"
+   },
+   "provider": {
+    "@id": "https://theflatratemovers.com/#organization"
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://theflatratemovers.com/videos/#video-Z7Im5nR--AQ",
+   "name": "Moving a Heavy Gun Safe? We Can Help! Flat Rate Movers (VA)",
+   "description": "Move a 1,500 lb gun safe up a hill in Northern Virginia with Flat Rate Movers. Our experienced movers can handle even the most challenging moves, like getting your gun safe up a steep slope.",
+   "thumbnailUrl": "https://i.ytimg.com/vi/Z7Im5nR--AQ/hqdefault.jpg",
+   "contentUrl": "https://www.youtube.com/watch?v=Z7Im5nR--AQ",
+   "embedUrl": "https://www.youtube.com/embed/Z7Im5nR--AQ",
+   "publisher": {
+    "@id": "https://theflatratemovers.com/#organization"
+   },
+   "provider": {
+    "@id": "https://theflatratemovers.com/#organization"
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://theflatratemovers.com/videos/#video-HLGSTQ5byxM",
+   "name": "The Flat Rate Movers of Winchester: Safe and Reliable Gun Safe Moving in Northern Virginia",
+   "description": "Looking for a safe and reliable gun safe moving company in Northern Virginia? The Flat Rate Movers of Winchester shows how we safely and securely move gun safes in Northern Virginia, with the experience and expertise to move your gun safe safely and efficiently, regardless of its size or weight.",
+   "thumbnailUrl": "https://i.ytimg.com/vi/HLGSTQ5byxM/hqdefault.jpg",
+   "contentUrl": "https://www.youtube.com/watch?v=HLGSTQ5byxM",
+   "embedUrl": "https://www.youtube.com/embed/HLGSTQ5byxM",
+   "publisher": {
+    "@id": "https://theflatratemovers.com/#organization"
+   },
+   "provider": {
+    "@id": "https://theflatratemovers.com/#organization"
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://theflatratemovers.com/videos/#video-1S5Tux0-4lM",
+   "name": "Final Mile Delivery & White Glove Safe Installation | 1,800 lb Locker System (Full Process)",
+   "description": "Watch a complete final mile delivery and white glove installation performed by The Flat Rate Movers: a 1,800 lb custom locker safe system, delivered in 5 crates from a tractor trailer, received, unloaded by pallet jack, uncrated, and fully installed on site for a commercial client — from receiving to final placement and full system setup.",
+   "thumbnailUrl": "https://i.ytimg.com/vi/1S5Tux0-4lM/hqdefault.jpg",
+   "contentUrl": "https://www.youtube.com/watch?v=1S5Tux0-4lM",
+   "embedUrl": "https://www.youtube.com/embed/1S5Tux0-4lM",
+   "publisher": {
+    "@id": "https://theflatratemovers.com/#organization"
+   },
+   "provider": {
+    "@id": "https://theflatratemovers.com/#organization"
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://theflatratemovers.com/videos/#video-AX4oWENjxJo",
+   "name": "Medical Tank Relocation: Experts for Your Sensitive Equipment",
+   "description": "Moving sensitive medical equipment, especially large tanks, requires a specialized touch. Our team possesses the expertise and specialized equipment to ensure the safe and efficient relocation of your vital medical resources — with tailored solutions, streamlined logistics coordinated with your facility, and an unwavering commitment to safety.",
+   "thumbnailUrl": "https://i.ytimg.com/vi/AX4oWENjxJo/hqdefault.jpg",
+   "contentUrl": "https://www.youtube.com/watch?v=AX4oWENjxJo",
+   "embedUrl": "https://www.youtube.com/embed/AX4oWENjxJo",
+   "publisher": {
+    "@id": "https://theflatratemovers.com/#organization"
+   },
+   "provider": {
+    "@id": "https://theflatratemovers.com/#organization"
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://theflatratemovers.com/videos/#video-_W6wheqTGIE",
+   "name": "Gun Safe Movers Moving a 900 lb Gun Safe BROWNING PROSTEEL 1878 SERIES",
+   "description": "Gun Safe Movers, Gun Safe Moving: a 900 lb Browning ProSteel 1878 Series gun safe moved by The Flat Rate Movers — the Winchester, VA local and long-distance moving company providing professional care since 2010.",
+   "thumbnailUrl": "https://i.ytimg.com/vi/_W6wheqTGIE/hqdefault.jpg",
+   "contentUrl": "https://www.youtube.com/watch?v=_W6wheqTGIE",
+   "embedUrl": "https://www.youtube.com/embed/_W6wheqTGIE",
+   "publisher": {
+    "@id": "https://theflatratemovers.com/#organization"
+   },
+   "provider": {
+    "@id": "https://theflatratemovers.com/#organization"
+   }
+  }
+ ]
 }

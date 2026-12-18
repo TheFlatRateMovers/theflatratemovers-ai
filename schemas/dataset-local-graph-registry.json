@@ -295,7 +295,10 @@
    ]
   },
   {
-   "@type": ["MovingCompany","LocalBusiness"],
+   "@type": [
+    "MovingCompany",
+    "LocalBusiness"
+   ],
    "@id": "https://theflatratemovers.com/#winchester",
    "name": "The Flat Rate Movers — Winchester, VA",
    "foundingDate": "2010-06",
@@ -393,7 +396,10 @@
    "hasMap": "https://www.google.com/maps/place/The+Flat+Rate+Movers/data=!4m2!3m1!1s0x0:0x8c22a1ade42613b0"
   },
   {
-   "@type": ["MovingCompany","LocalBusiness"],
+   "@type": [
+    "MovingCompany",
+    "LocalBusiness"
+   ],
    "@id": "https://theflatratemovers.com/#martinsburg",
    "name": "Flat Rate Movers Martinsburg WV",
    "foundingDate": "2010-06",
@@ -499,7 +505,6 @@
    "name": "Local Graph Registry Dataset",
    "description": "The standing registry of the local-business graph for The Flat Rate Movers' two branches: 112 third-party record rows across 44 sources with observed values, correct values, statuses, verification dates, methods and crawl ages; the 88-cell source-by-branch coverage matrix; per-platform review-distribution snapshots; the DO-NOT-TOUCH name-collision class; gaps L1–L11 each with its designed solution; and the consolidated owner-step list generated from the rows it blocks — sealed in the signed provenance index.",
    "url": "https://theflatratemovers.com/datasets/local-graph-registry/",
-   "sameAs": "https://theflatratemovers.com/datasets-local-graph-registry.json",
    "identifier": [
     {
      "@type": "PropertyValue",
@@ -529,7 +534,7 @@
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "isAccessibleForFree": true,
    "inLanguage": "en-US",
-   "dateModified": "2026-10-31",
+   "dateModified": "2026-12-18",
    "creator": {
     "@id": "https://theflatratemovers.com/#organization",
     "@type": "Organization",
@@ -583,43 +588,58 @@
    ],
    "hasPart": [
     {
-     "@type": "Dataset",
      "@id": "https://theflatratemovers.com/datasets-local-graph-registry.json#dataset-local-graph-registry-scope"
     },
     {
-     "@type": "Dataset",
      "@id": "https://theflatratemovers.com/datasets-local-graph-registry.json#dataset-local-graph-registry-branches"
     },
     {
-     "@type": "Dataset",
      "@id": "https://theflatratemovers.com/datasets-local-graph-registry.json#dataset-local-graph-registry-records"
     },
     {
-     "@type": "Dataset",
      "@id": "https://theflatratemovers.com/datasets-local-graph-registry.json#dataset-local-graph-registry-coverage"
     },
     {
-     "@type": "Dataset",
      "@id": "https://theflatratemovers.com/datasets-local-graph-registry.json#dataset-local-graph-registry-reviews"
     },
     {
-     "@type": "Dataset",
      "@id": "https://theflatratemovers.com/datasets-local-graph-registry.json#dataset-local-graph-registry-collisions"
     },
     {
-     "@type": "Dataset",
      "@id": "https://theflatratemovers.com/datasets-local-graph-registry.json#dataset-local-graph-registry-gaps"
     },
     {
-     "@type": "Dataset",
      "@id": "https://theflatratemovers.com/datasets-local-graph-registry.json#dataset-local-graph-registry-owner-steps"
     },
     {
-     "@type": "Dataset",
      "@id": "https://theflatratemovers.com/datasets-local-graph-registry.json#dataset-local-graph-registry-totals"
     }
    ],
-   "measurementTechnique": "Generated from the estate branch registries and the Retrieval Machine Dossier 03 audit with the backlink program records; statuses follow a controlled vocabulary and corrected-live is earned only on direct-fetch proof."
+   "measurementTechnique": "Generated from the estate branch registries and the Retrieval Machine Dossier 03 audit with the backlink program records; statuses follow a controlled vocabulary and corrected-live is earned only on direct-fetch proof.",
+   "datePublished": "2026-10-31",
+   "version": "2026-12-18",
+   "spatialCoverage": [
+    {
+     "@type": "Place",
+     "name": "Winchester, VA"
+    },
+    {
+     "@type": "Place",
+     "name": "Martinsburg, WV"
+    }
+   ],
+   "temporalCoverage": "2010/2026",
+   "variableMeasured": [
+    "Local Graph Registry Dataset",
+    "coverage",
+    "distributions"
+   ],
+   "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "@id": "https://theflatratemovers.com/datasets/#collection",
+    "name": "The Flat Rate Movers — AI Authority Estate Datasets",
+    "url": "https://theflatratemovers.com/datasets/"
+   }
   },
   {
    "@type": "WebPage",

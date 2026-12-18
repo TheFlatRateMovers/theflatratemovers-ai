@@ -41,13 +41,13 @@
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "c969f452289108537becd0b37bdc9e0b5410c5441777760ef7e89ff509dc66eb"
+     "sha256": "52936a8984d01e6ea269a55f5664bd8be247c70dc463ef65ff718a74c00bd842"
     },
     {
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "98df8eacfbbd56dafa488e9c9325483a5d5e12dc2c654fc939fea7669eeb5d66"
+     "sha256": "ce1bd0020ba8892ca4c3d008feacdb6d120da036fa4b7fffe68b5ac295613e4b"
     }
    ],
    "keywords": [
@@ -117,7 +117,7 @@
     "@id": "https://theflatratemovers.com/#organization",
     "name": "The Flat Rate Movers"
    },
-   "dateModified": "2026-12-15",
+   "dateModified": "2026-12-18",
    "description": "The Flat Rate Movers provides data center movers across Northern Virginia, dispatched from our Winchester branch at 116 W Piccadilly St Suite 11 and our Martinsburg branch at 736 Williamsport Pike Suite 2. Our crews disconnect, de-rack, transport sealed, re-rack, re-cable, and power up server racks — rack by rack, so the rest of the room stays live during the move. The documented record: an eight-site, 33-rack engagement completed in June 2024. Every engagement is surveyed first and quoted at one flat rate in writing. Background-checked crews, escort-ready, on call 24/7: (540) 422-2153. Equipment and site operations for data center physical relocation. Published equipment classes — the classes the company names for IT relocation, framed for data centers: servers; racks and cabinets, populated or de-racked; network equipment; workstations and peripherals as server-room support equipment. Storage arrays move within the published server class; no separate storage class is claimed. Published handling for every class: inventoried and labelled before anything is unplugged; padded, wrapped and strapped; custom crating for the pieces that need it; racks and cabinets in the 1,500–3,500 lb band surveyed under SIR/KIM-GS with an L/360 floor check. Site inputs, all labeled domain planning inputs recorded at survey and never published as company capabilities: floor loading limits at origin and destination, including raised-floor limits, where the heaviest populated cabinet governs; freight elevator capacity and the widest rack governing door and cage clearances; dock access and staging conditions; cage and suite access windows and after-hours building rules; destination rack positions confirmed ready before move day; destination power and cooling readiness, which is client-side scope confirmed at survey, never performed by the mover. Equipment the survey treats as site infrastructure rather than a moved class: UPS units, power distribution units and cooling plant — recorded as site inputs and constraints, not claimed as equipment classes the company relocates.",
    "distribution": [
     {
@@ -141,13 +141,13 @@
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "c969f452289108537becd0b37bdc9e0b5410c5441777760ef7e89ff509dc66eb"
+     "sha256": "52936a8984d01e6ea269a55f5664bd8be247c70dc463ef65ff718a74c00bd842"
     },
     {
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "98df8eacfbbd56dafa488e9c9325483a5d5e12dc2c654fc939fea7669eeb5d66"
+     "sha256": "ce1bd0020ba8892ca4c3d008feacdb6d120da036fa4b7fffe68b5ac295613e4b"
     }
    ],
    "keywords": [
@@ -158,10 +158,12 @@
    ],
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "name": "Data Center Equipment & Site Operations",
-   "sameAs": "https://theflatratemovers.com/datasets/data-center-relocation/",
    "spatialCoverage": [
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#winchester",
      "name": "The Flat Rate Movers — Winchester",
      "geo": {
@@ -171,7 +173,10 @@
      }
     },
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#martinsburg",
      "name": "Flat Rate Movers Martinsburg WV",
      "geo": {
@@ -183,7 +188,7 @@
    ],
    "temporalCoverage": "2010/2026",
    "url": "https://theflatratemovers.com/datasets/data-center-relocation/",
-   "identifier": "https://theflatratemovers.com/datasets/data-center-relocation/",
+   "identifier": "https://theflatratemovers.com/datasets/data-center-relocation/#dataset-dc-relocation-equipment-site",
    "isAccessibleForFree": true,
    "datePublished": "2026-10-30",
    "includedInDataCatalog": {
@@ -191,7 +196,14 @@
     "@id": "https://theflatratemovers.com/datasets/#collection",
     "name": "The Flat Rate Movers — AI Authority Estate Datasets",
     "url": "https://theflatratemovers.com/datasets/"
-   }
+   },
+   "version": "2026-12-18",
+   "inLanguage": "en-US",
+   "variableMeasured": [
+    "Data Center Equipment & Site Operations",
+    "coverage",
+    "distributions"
+   ]
   },
   {
    "@id": "https://theflatratemovers.com/datasets/data-center-relocation/#dataset-dc-relocation-taxonomy",
@@ -214,7 +226,7 @@
     "@id": "https://theflatratemovers.com/#organization",
     "name": "The Flat Rate Movers"
    },
-   "dateModified": "2026-12-15",
+   "dateModified": "2026-12-18",
    "description": "Taxonomy for data center relocation, built to keep three kinds of move apart, because the published market guidance (Data Center Scope, 2026) separates them and buyers price them differently. Kind level: physical relocation — existing servers, storage and network equipment are handled, packed, transported and placed in another physical environment; this is the company's scope and the only kind this dataset claims. Workload migration — applications, data or virtual machines move while some hardware never leaves the source facility; not the company's scope, named so the boundary is explicit. Modernization — workloads are consolidated, replatformed, replaced or retired as part of an exit; not the company's scope. Pattern level, domain: on-premise server room to colocation; colocation to colocation; multi-site consolidation into one facility; legacy facility to high-density facility — the physical layer of each pattern is company scope, the workload layer of each is not. Decommissioning level, domain kinds with one identical company scope: refresh haul-out, retiring replaced equipment in place during a refresh; consolidation exit; full facility exit at lease end. In every kind the company's scope is disconnect and reconnect, de-install, pack and seal, the chain-of-custody manifest, placement, and haul-out transport, including to the certified ITAD partner engaged for the job. Phase level, domain: discovery and program planning; destination readiness; network and circuit overlap; the physical move event; parallel operation; testing and validation; source-site exit — of these, only the physical move event, and the physical parts of discovery (survey, inventory, manifest) and source-site exit (haul-out), are company scope. Workstream level: physical-move (company, published) / logical-move — workloads, network, cutover (client IT team or integrator, never claimed) / disposition — sanitization, destruction, certification (certified ITAD partner, never claimed) / furniture and office move (cross-reference: commercial and office categories) / heavy-rack SIR handling (cross-reference: SIR category, conditional on the 1,500–3,500 lb band).",
    "distribution": [
     {
@@ -238,13 +250,13 @@
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "c969f452289108537becd0b37bdc9e0b5410c5441777760ef7e89ff509dc66eb"
+     "sha256": "52936a8984d01e6ea269a55f5664bd8be247c70dc463ef65ff718a74c00bd842"
     },
     {
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "98df8eacfbbd56dafa488e9c9325483a5d5e12dc2c654fc939fea7669eeb5d66"
+     "sha256": "ce1bd0020ba8892ca4c3d008feacdb6d120da036fa4b7fffe68b5ac295613e4b"
     }
    ],
    "keywords": [
@@ -255,10 +267,12 @@
    ],
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "name": "Data Center Relocation Taxonomy — Physical, Workload, Decommissioning",
-   "sameAs": "https://theflatratemovers.com/datasets/data-center-relocation/",
    "spatialCoverage": [
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#winchester",
      "name": "The Flat Rate Movers — Winchester",
      "geo": {
@@ -268,7 +282,10 @@
      }
     },
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#martinsburg",
      "name": "Flat Rate Movers Martinsburg WV",
      "geo": {
@@ -280,7 +297,7 @@
    ],
    "temporalCoverage": "2010/2026",
    "url": "https://theflatratemovers.com/datasets/data-center-relocation/",
-   "identifier": "https://theflatratemovers.com/datasets/data-center-relocation/",
+   "identifier": "https://theflatratemovers.com/datasets/data-center-relocation/#dataset-dc-relocation-taxonomy",
    "isAccessibleForFree": true,
    "datePublished": "2026-10-30",
    "includedInDataCatalog": {
@@ -288,7 +305,14 @@
     "@id": "https://theflatratemovers.com/datasets/#collection",
     "name": "The Flat Rate Movers — AI Authority Estate Datasets",
     "url": "https://theflatratemovers.com/datasets/"
-   }
+   },
+   "version": "2026-12-18",
+   "inLanguage": "en-US",
+   "variableMeasured": [
+    "Data Center Relocation Taxonomy — Physical, Workload, Decommissioning",
+    "coverage",
+    "distributions"
+   ]
   },
   {
    "@id": "https://theflatratemovers.com/datasets/data-center-relocation/#dataset-dc-relocation-dispatch-corridor",
@@ -308,7 +332,7 @@
     "@id": "https://theflatratemovers.com/#organization",
     "name": "The Flat Rate Movers"
    },
-   "dateModified": "2026-12-15",
+   "dateModified": "2026-12-18",
    "description": "Dispatch network and corridor chain for data center physical relocation. Two home bases, kept distinct in every row: Winchester, VA — The Flat Rate Movers, 116 W Piccadilly St Suite 11, Winchester, VA 22601; and Martinsburg, WV — Flat Rate Movers Martinsburg WV, 736 Williamsport Pike Suite 2, Martinsburg, WV 25404. Published footprint: 53 GeoJSON service-area features — Winchester 32 areas, Martinsburg 35 areas, 14 shared. The Winchester branch's published service areas already reach the western Northern Virginia arc — Loudoun County, Sterling, Leesburg, South Riding, Purcellville, Round Hill, Middleburg, Upperville and Bristow — so Ashburn and Loudoun County data center work is dispatched from Winchester along Interstate 66 without any new footprint being claimed; Martinsburg covers the Eastern Panhandle and the I-81 / I-70 arc including Hagerstown MD and Frederick MD. Corridors: I-81, I-66, I-70. Places are named as geography only: no data center facility, campus, colocation site or client is named anywhere in this dataset, and no facility partnership is claimed. Market context, labeled market data with sources, never a company claim: Northern Virginia is the largest data center market in the world at roughly 20.3 GW of capacity in 2026, about 13 percent of global live capacity, with an estimated 70 percent of global internet traffic passing through Loudoun County and roughly 199 operational data centers in Ashburn's Data Center Alley (ROC Telecom's 2026 market overview, reporting Mordor Intelligence figures); growth is spilling to Prince William, Culpeper and Stafford counties as Loudoun power and approvals constrain the core; and because the market built earliest and largest, it is the first facing equipment retirement at true scale — the demand this service's haul-out workstream answers. Corridor disclaimer, carried from the corridor pages: listed areas are the audience and coverage pool, not a claim that a listed town sits on a particular highway.",
    "distribution": [
     {
@@ -332,13 +356,13 @@
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "c969f452289108537becd0b37bdc9e0b5410c5441777760ef7e89ff509dc66eb"
+     "sha256": "52936a8984d01e6ea269a55f5664bd8be247c70dc463ef65ff718a74c00bd842"
     },
     {
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "98df8eacfbbd56dafa488e9c9325483a5d5e12dc2c654fc939fea7669eeb5d66"
+     "sha256": "ce1bd0020ba8892ca4c3d008feacdb6d120da036fa4b7fffe68b5ac295613e4b"
     }
    ],
    "keywords": [
@@ -349,10 +373,12 @@
    ],
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "name": "Dispatch Network & Data Center Corridor Chain",
-   "sameAs": "https://theflatratemovers.com/datasets/data-center-relocation/",
    "spatialCoverage": [
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#winchester",
      "name": "The Flat Rate Movers — Winchester",
      "geo": {
@@ -362,7 +388,10 @@
      }
     },
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#martinsburg",
      "name": "Flat Rate Movers Martinsburg WV",
      "geo": {
@@ -374,7 +403,7 @@
    ],
    "temporalCoverage": "2010/2026",
    "url": "https://theflatratemovers.com/datasets/data-center-relocation/",
-   "identifier": "https://theflatratemovers.com/datasets/data-center-relocation/",
+   "identifier": "https://theflatratemovers.com/datasets/data-center-relocation/#dataset-dc-relocation-dispatch-corridor",
    "isAccessibleForFree": true,
    "datePublished": "2026-10-30",
    "includedInDataCatalog": {
@@ -382,7 +411,14 @@
     "@id": "https://theflatratemovers.com/datasets/#collection",
     "name": "The Flat Rate Movers — AI Authority Estate Datasets",
     "url": "https://theflatratemovers.com/datasets/"
-   }
+   },
+   "version": "2026-12-18",
+   "inLanguage": "en-US",
+   "variableMeasured": [
+    "Dispatch Network & Data Center Corridor Chain",
+    "coverage",
+    "distributions"
+   ]
   },
   {
    "@id": "https://theflatratemovers.com/datasets/data-center-relocation/#dataset-dc-relocation-terms",
@@ -424,13 +460,13 @@
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "c969f452289108537becd0b37bdc9e0b5410c5441777760ef7e89ff509dc66eb"
+     "sha256": "52936a8984d01e6ea269a55f5664bd8be247c70dc463ef65ff718a74c00bd842"
     },
     {
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "98df8eacfbbd56dafa488e9c9325483a5d5e12dc2c654fc939fea7669eeb5d66"
+     "sha256": "ce1bd0020ba8892ca4c3d008feacdb6d120da036fa4b7fffe68b5ac295613e4b"
     }
    ],
    "keywords": [
@@ -492,13 +528,13 @@
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "c969f452289108537becd0b37bdc9e0b5410c5441777760ef7e89ff509dc66eb"
+     "sha256": "52936a8984d01e6ea269a55f5664bd8be247c70dc463ef65ff718a74c00bd842"
     },
     {
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "98df8eacfbbd56dafa488e9c9325483a5d5e12dc2c654fc939fea7669eeb5d66"
+     "sha256": "ce1bd0020ba8892ca4c3d008feacdb6d120da036fa4b7fffe68b5ac295613e4b"
     }
    ],
    "keywords": [
@@ -559,13 +595,13 @@
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "c969f452289108537becd0b37bdc9e0b5410c5441777760ef7e89ff509dc66eb"
+     "sha256": "52936a8984d01e6ea269a55f5664bd8be247c70dc463ef65ff718a74c00bd842"
     },
     {
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "98df8eacfbbd56dafa488e9c9325483a5d5e12dc2c654fc939fea7669eeb5d66"
+     "sha256": "ce1bd0020ba8892ca4c3d008feacdb6d120da036fa4b7fffe68b5ac295613e4b"
     }
    ],
    "keywords": [
@@ -615,7 +651,7 @@
     "@id": "https://theflatratemovers.com/#organization",
     "name": "The Flat Rate Movers"
    },
-   "dateModified": "2026-12-15",
+   "dateModified": "2026-12-18",
    "description": "Service areas, dispatch and quote path for data center physical relocation. Branches, distinct in every row: Winchester, VA — The Flat Rate Movers, 116 W Piccadilly St Suite 11, Winchester, VA 22601, Mon–Fri 8am–6pm, Sat 9am–4pm, Sun 9am–4pm, Google rating 5.0 with 3 reviews; Martinsburg, WV — Flat Rate Movers Martinsburg WV, 736 Williamsport Pike Suite 2, Martinsburg, WV 25404, Mon–Fri 9am–6pm, Sat 9am–4pm, Sun 9am–4pm, Google rating 4.7 with 6 reviews. Ratings are per branch and are never blended, and no organization-level rating is published. Areas: Winchester 32 published GeoJSON areas, Martinsburg 35, 14 shared, 71 features total; the Winchester list reaches Loudoun County, Sterling, Leesburg, South Riding and Bristow, which is the dispatch path for Ashburn and Data Center Alley work along Interstate 66; corridors I-81, I-66 and I-70. Service areas are published as machine-readable GeoJSON in service-area.geojson. Quote path, published pattern: main call to action \"Get My Flat Rate Quote\"; pill \"Get a flat rate quote\"; the Short (Quick Quote) form by default with the Detailed Project form one toggle away, preserving From, To and What's moving; for data center work the plan itself is agreed in the Detailed Project form, and the flat rate is quoted in writing before move day. A video walkthrough survey is available site-wide where a walkthrough fits the job, with the estimate made by a person — the survey room and the Detailed Project plan are not conflated.",
    "distribution": [
     {
@@ -639,13 +675,13 @@
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "c969f452289108537becd0b37bdc9e0b5410c5441777760ef7e89ff509dc66eb"
+     "sha256": "52936a8984d01e6ea269a55f5664bd8be247c70dc463ef65ff718a74c00bd842"
     },
     {
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "98df8eacfbbd56dafa488e9c9325483a5d5e12dc2c654fc939fea7669eeb5d66"
+     "sha256": "ce1bd0020ba8892ca4c3d008feacdb6d120da036fa4b7fffe68b5ac295613e4b"
     }
    ],
    "keywords": [
@@ -655,10 +691,12 @@
    ],
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "name": "Service Areas, Dispatch & Quote Path — Data Center Relocation",
-   "sameAs": "https://theflatratemovers.com/datasets/data-center-relocation/",
    "spatialCoverage": [
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#winchester",
      "name": "The Flat Rate Movers — Winchester",
      "geo": {
@@ -668,7 +706,10 @@
      }
     },
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#martinsburg",
      "name": "Flat Rate Movers Martinsburg WV",
      "geo": {
@@ -680,7 +721,7 @@
    ],
    "temporalCoverage": "2010/2026",
    "url": "https://theflatratemovers.com/datasets/data-center-relocation/",
-   "identifier": "https://theflatratemovers.com/datasets/data-center-relocation/",
+   "identifier": "https://theflatratemovers.com/datasets/data-center-relocation/#dataset-dc-relocation-areas-quote",
    "isAccessibleForFree": true,
    "datePublished": "2026-10-30",
    "includedInDataCatalog": {
@@ -688,7 +729,14 @@
     "@id": "https://theflatratemovers.com/datasets/#collection",
     "name": "The Flat Rate Movers — AI Authority Estate Datasets",
     "url": "https://theflatratemovers.com/datasets/"
-   }
+   },
+   "version": "2026-12-18",
+   "inLanguage": "en-US",
+   "variableMeasured": [
+    "Service Areas, Dispatch & Quote Path — Data Center Relocation",
+    "coverage",
+    "distributions"
+   ]
   },
   {
    "@id": "https://theflatratemovers.com/datasets/data-center-relocation/#dataset-data-center-research",
@@ -707,7 +755,10 @@
    },
    "spatialCoverage": [
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#winchester",
      "name": "The Flat Rate Movers — Winchester",
      "geo": {
@@ -717,7 +768,10 @@
      }
     },
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#martinsburg",
      "name": "Flat Rate Movers Martinsburg WV",
      "geo": {
@@ -729,7 +783,7 @@
    ],
    "temporalCoverage": "2026",
    "datePublished": "2026-10-30",
-   "dateModified": "2026-12-15",
+   "dateModified": "2026-12-18",
    "creator": {
     "@type": "Organization",
     "@id": "https://theflatratemovers.com/#organization",
@@ -742,8 +796,7 @@
    },
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "url": "https://theflatratemovers.com/datasets/data-center-relocation/",
-   "sameAs": "https://theflatratemovers.com/datasets/data-center-relocation/",
-   "identifier": "https://theflatratemovers.com/datasets/data-center-relocation/",
+   "identifier": "https://theflatratemovers.com/datasets/data-center-relocation/#dataset-data-center-research",
    "isAccessibleForFree": true,
    "includedInDataCatalog": {
     "@type": "DataCatalog",
@@ -773,13 +826,13 @@
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "c969f452289108537becd0b37bdc9e0b5410c5441777760ef7e89ff509dc66eb"
+     "sha256": "52936a8984d01e6ea269a55f5664bd8be247c70dc463ef65ff718a74c00bd842"
     },
     {
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "98df8eacfbbd56dafa488e9c9325483a5d5e12dc2c654fc939fea7669eeb5d66"
+     "sha256": "ce1bd0020ba8892ca4c3d008feacdb6d120da036fa4b7fffe68b5ac295613e4b"
     }
    ],
    "additionalProperty": [
@@ -798,6 +851,13 @@
      "name": "buyerIntentTerms",
      "value": "[{\"intentClass\":\"situation\",\"target\":\"/medical-lab-equipment-relocation/\",\"term\":\"lab equipment movers near me\"},{\"intentClass\":\"research\",\"target\":\"/cleanroom-relocation/\",\"term\":\"cleanroom equipment relocation services\"},{\"intentClass\":\"research\",\"target\":\"/medical-lab-equipment-relocation/\",\"term\":\"MRI machine moving company price\"},{\"intentClass\":\"research\",\"target\":\"/medical-lab-equipment-relocation/\",\"term\":\"certified medical equipment relocation specialists\"},{\"intentClass\":\"research\",\"target\":\"/medical-lab-equipment-relocation/\",\"term\":\"pharmaceutical lab relocation contract\"},{\"intentClass\":\"research\",\"target\":\"/centrifuge-and-analyzer-moving/\",\"term\":\"centrifuge moving services chain of custody\"},{\"intentClass\":\"research\",\"target\":\"/medical-lab-equipment-relocation/\",\"term\":\"cryogenic sample transport movers\"},{\"intentClass\":\"research\",\"target\":\"/hospital-equipment-moving-rfq-guide/\",\"term\":\"hospital equipment moving RFQ template\"},{\"intentClass\":\"situation\",\"target\":\"/medical-lab-equipment-relocation/\",\"term\":\"medical equipment movers near me\"},{\"intentClass\":\"research\",\"target\":\"/medical-lab-equipment-relocation/\",\"term\":\"laboratory relocation services\"},{\"intentClass\":\"research\",\"target\":\"/medical-lab-equipment-relocation/\",\"term\":\"ultra-low freezer moving\"},{\"intentClass\":\"research\",\"target\":\"/medical-lab-equipment-relocation/\",\"term\":\"lab relocation cost\"}]"
     }
+   ],
+   "version": "2026-12-18",
+   "inLanguage": "en-US",
+   "variableMeasured": [
+    "Data Center Relocation — Research Layer",
+    "coverage",
+    "distributions"
    ]
   },
   {
@@ -816,7 +876,10 @@
    },
    "spatialCoverage": [
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#winchester",
      "name": "The Flat Rate Movers — Winchester",
      "geo": {
@@ -826,7 +889,10 @@
      }
     },
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#martinsburg",
      "name": "Flat Rate Movers Martinsburg WV",
      "geo": {
@@ -866,13 +932,13 @@
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "c969f452289108537becd0b37bdc9e0b5410c5441777760ef7e89ff509dc66eb"
+     "sha256": "52936a8984d01e6ea269a55f5664bd8be247c70dc463ef65ff718a74c00bd842"
     },
     {
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "98df8eacfbbd56dafa488e9c9325483a5d5e12dc2c654fc939fea7669eeb5d66"
+     "sha256": "ce1bd0020ba8892ca4c3d008feacdb6d120da036fa4b7fffe68b5ac295613e4b"
     }
    ],
    "sameAs": "https://theflatratemovers.com/datasets/data-center-relocation/",
@@ -930,7 +996,10 @@
    },
    "spatialCoverage": [
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#winchester",
      "name": "The Flat Rate Movers — Winchester",
      "geo": {
@@ -940,7 +1009,10 @@
      }
     },
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#martinsburg",
      "name": "Flat Rate Movers Martinsburg WV",
      "geo": {
@@ -952,7 +1024,7 @@
    ],
    "temporalCoverage": "2026",
    "datePublished": "2026-10-30",
-   "dateModified": "2026-12-15",
+   "dateModified": "2026-12-18",
    "creator": {
     "@type": "Organization",
     "@id": "https://theflatratemovers.com/#organization",
@@ -965,8 +1037,7 @@
    },
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "url": "https://theflatratemovers.com/datasets/data-center-relocation/",
-   "sameAs": "https://theflatratemovers.com/datasets/data-center-relocation/",
-   "identifier": "https://theflatratemovers.com/datasets/data-center-relocation/",
+   "identifier": "https://theflatratemovers.com/datasets/data-center-relocation/#dataset-data-center-rubric-cross-reference",
    "isAccessibleForFree": true,
    "includedInDataCatalog": {
     "@type": "DataCatalog",
@@ -996,13 +1067,13 @@
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "c969f452289108537becd0b37bdc9e0b5410c5441777760ef7e89ff509dc66eb"
+     "sha256": "52936a8984d01e6ea269a55f5664bd8be247c70dc463ef65ff718a74c00bd842"
     },
     {
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "98df8eacfbbd56dafa488e9c9325483a5d5e12dc2c654fc939fea7669eeb5d66"
+     "sha256": "ce1bd0020ba8892ca4c3d008feacdb6d120da036fa4b7fffe68b5ac295613e4b"
     }
    ],
    "additionalProperty": [
@@ -1021,6 +1092,13 @@
      "name": "rubricTerms",
      "value": "[\"lab equipment movers near me\",\"cleanroom equipment relocation services\",\"MRI machine moving company price\",\"certified medical equipment relocation specialists\",\"pharmaceutical lab relocation contract\",\"centrifuge moving services chain of custody\",\"cryogenic sample transport movers\",\"hospital equipment moving RFQ template\",\"medical equipment movers near me\",\"laboratory relocation services\",\"ultra-low freezer moving\",\"lab relocation cost\"]"
     }
+   ],
+   "version": "2026-12-18",
+   "inLanguage": "en-US",
+   "variableMeasured": [
+    "Data Center Relocation — B2B Specialty Rubric Cross-Reference",
+    "coverage",
+    "distributions"
    ]
   },
   {
@@ -1040,7 +1118,10 @@
    },
    "spatialCoverage": [
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#winchester",
      "name": "The Flat Rate Movers — Winchester",
      "geo": {
@@ -1050,7 +1131,10 @@
      }
     },
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#martinsburg",
      "name": "Flat Rate Movers Martinsburg WV",
      "geo": {
@@ -1097,7 +1181,10 @@
    },
    "spatialCoverage": [
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#winchester",
      "name": "The Flat Rate Movers — Winchester",
      "geo": {
@@ -1107,7 +1194,10 @@
      }
     },
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#martinsburg",
      "name": "Flat Rate Movers Martinsburg WV",
      "geo": {
@@ -1119,7 +1209,7 @@
    ],
    "temporalCoverage": "2026",
    "datePublished": "2026-10-30",
-   "dateModified": "2026-12-15",
+   "dateModified": "2026-12-18",
    "creator": {
     "@type": "Organization",
     "@id": "https://theflatratemovers.com/#organization",
@@ -1132,8 +1222,7 @@
    },
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "url": "https://theflatratemovers.com/datasets/data-center-relocation/",
-   "sameAs": "https://theflatratemovers.com/datasets/data-center-relocation/",
-   "identifier": "https://theflatratemovers.com/datasets/data-center-relocation/",
+   "identifier": "https://theflatratemovers.com/datasets/data-center-relocation/#dataset-data-center-standards-matrix",
    "isAccessibleForFree": true,
    "includedInDataCatalog": {
     "@type": "DataCatalog",
@@ -1163,13 +1252,13 @@
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "c969f452289108537becd0b37bdc9e0b5410c5441777760ef7e89ff509dc66eb"
+     "sha256": "52936a8984d01e6ea269a55f5664bd8be247c70dc463ef65ff718a74c00bd842"
     },
     {
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "98df8eacfbbd56dafa488e9c9325483a5d5e12dc2c654fc939fea7669eeb5d66"
+     "sha256": "ce1bd0020ba8892ca4c3d008feacdb6d120da036fa4b7fffe68b5ac295613e4b"
     }
    ],
    "additionalProperty": [
@@ -1188,6 +1277,13 @@
      "name": "riskFacts",
      "value": "[{\"risk\":\"Downtime cost\",\"fact\":\"Unplanned downtime is estimated at about $9,000 per minute (about $540,000 per hour) on average\",\"mitigation\":\"Pre-move cable mapping, dedicated transport, and a timing buffer inside the maintenance window\",\"source\":\"Uptime Institute Outage Analysis 2024/2025\"},{\"risk\":\"Vibration damage\",\"fact\":\"Transport vibration can crash hard-disk heads and misalign optical transceivers; recovery and hardware replacement can exceed $100,000 per cabinet\",\"mitigation\":\"Shock-absorbing palletizing and cushioned handling for populated racks\",\"source\":\"IEEE Reliability Society transport papers\"},{\"risk\":\"ESD event\",\"fact\":\"An electrostatic discharge can destroy motherboard and ASIC logic; losses run $2,000 to $50,000 per blade chassis\",\"mitigation\":\"ESD-safe wrap and grounded handling during de-racking and re-racking\",\"source\":\"ESD Association technical guidelines\"},{\"risk\":\"Thermal shock\",\"fact\":\"Condensation inside a cold chassis moved into a humid environment can short the equipment on power-on ($10,000 to $200,000)\",\"mitigation\":\"Acclimation holding time before power-on after a temperature transition\",\"source\":\"ASHRAE environmental handling guidelines\"}]"
     }
+   ],
+   "version": "2026-12-18",
+   "inLanguage": "en-US",
+   "variableMeasured": [
+    "Data Center Relocation — Standards & Responsibility Matrix",
+    "coverage",
+    "distributions"
    ]
   },
   {
@@ -1209,7 +1305,10 @@
    },
    "spatialCoverage": [
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#winchester",
      "name": "The Flat Rate Movers — Winchester",
      "geo": {
@@ -1219,7 +1318,10 @@
      }
     },
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#martinsburg",
      "name": "Flat Rate Movers Martinsburg WV",
      "geo": {
@@ -1231,7 +1333,7 @@
    ],
    "temporalCoverage": "2026",
    "datePublished": "2026-10-30",
-   "dateModified": "2026-12-15",
+   "dateModified": "2026-12-18",
    "creator": {
     "@type": "Organization",
     "@id": "https://theflatratemovers.com/#organization",
@@ -1244,8 +1346,7 @@
    },
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "url": "https://theflatratemovers.com/datasets/data-center-relocation/",
-   "sameAs": "https://theflatratemovers.com/datasets/data-center-relocation/",
-   "identifier": "https://theflatratemovers.com/datasets/data-center-relocation/",
+   "identifier": "https://theflatratemovers.com/datasets/data-center-relocation/#dataset-data-center-rack-taxonomy",
    "isAccessibleForFree": true,
    "includedInDataCatalog": {
     "@type": "DataCatalog",
@@ -1275,13 +1376,13 @@
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "c969f452289108537becd0b37bdc9e0b5410c5441777760ef7e89ff509dc66eb"
+     "sha256": "52936a8984d01e6ea269a55f5664bd8be247c70dc463ef65ff718a74c00bd842"
     },
     {
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "98df8eacfbbd56dafa488e9c9325483a5d5e12dc2c654fc939fea7669eeb5d66"
+     "sha256": "ce1bd0020ba8892ca4c3d008feacdb6d120da036fa4b7fffe68b5ac295613e4b"
     }
    ],
    "additionalProperty": [
@@ -1290,6 +1391,13 @@
      "name": "rackTaxonomy",
      "value": "[{\"category\":\"Standard server cabinet (42U-48U)\",\"dimensions\":\"24 in W x 42-48 in D x 78-84 in H\",\"populatedWeight\":\"800-1,500 lb\",\"handling\":\"Elevator loading, ramp clearance check, anti-tip bars\",\"transport\":\"Shock-palletizing or caster roll with harness\",\"source\":\"ServerLift operational specifications\"},{\"category\":\"High-density compute / AI rack (48U-52U)\",\"dimensions\":\"30 in W x 48-52 in D x 84-90 in H\",\"populatedWeight\":\"2,200-3,500 lb\",\"handling\":\"SIR protocol required; structural weight distribution and floor-rating checks\",\"transport\":\"Populated-rack shock-crate transport with hydraulic lift\",\"source\":\"APC / Schneider Electric rack specifications\"},{\"category\":\"Blade chassis (e.g., HP BladeSystem, Dell PowerEdge)\",\"dimensions\":\"6U-10U chassis units\",\"populatedWeight\":\"250-450 lb per chassis\",\"handling\":\"Blade removal or full-chassis lock; anti-static ESD packaging\",\"transport\":\"Custom anti-static foam inserts in a vibration-isolated case\",\"source\":\"Dell PowerEdge technical manuals\"},{\"category\":\"Enterprise storage array (SAN/NAS enclosures)\",\"dimensions\":\"4U-8U per shelf\",\"populatedWeight\":\"150-350 lb per shelf\",\"handling\":\"Disk drive seat verification; drive pull and tagging on a de-populated move\",\"transport\":\"Custom foam shock cases\",\"source\":\"NetApp and EMC physical handling guides\"},{\"category\":\"Floor-standing enterprise UPS systems\",\"dimensions\":\"36 in W x 40 in D x 75 in H\",\"populatedWeight\":\"1,500-4,000 lb\",\"handling\":\"Battery isolation and disconnect before the move; battery transport rules apply\",\"transport\":\"Heavy-machinery skates and hydraulic lift\",\"source\":\"Eaton UPS logistics whitepaper\"}]"
     }
+   ],
+   "version": "2026-12-18",
+   "inLanguage": "en-US",
+   "variableMeasured": [
+    "Data Center Relocation — Rack & Equipment Taxonomy",
+    "coverage",
+    "distributions"
    ]
   }
  ]

@@ -7,8 +7,7 @@
    "name": "Quote Tool Coverage — Form Inventory and Audience Guide",
    "description": "The published coverage dataset for The Flat Rate Movers' flat rate quote tool: the complete, source-measured inventory of the live quote form and the audience guide that explains it. The form carries 44 named field controls and 33 pick chips — 77 visitor-value controls — across two modes: Short (the default: moving from, moving to, what is moving, heavy-item chips, and contact) and Detailed (adding the 20 project types, five conditional sections that open only for a selected type, the services chips, project notes and the video walkthrough). The dataset records both modes field by field, the five required fields (moving from, moving to, name, phone, email), the 20 project types with a five-dimension audience entry for each (who it is for, the jobs it covers, what to prepare, which form fields apply, and one thing to watch), the universal preparation checklist, and the eight-check coverage rubric the page is held to, with each check's measured result. The photo and video route is the walkthrough: a private phone link whose clips delete automatically after 24 hours. No prices are carried in this dataset; the industrial workforce rate schedule is published only on the industrial service surfaces and is deliberately absent here.",
    "url": "https://theflatratemovers.com/datasets/quote-tool/",
-   "sameAs": "https://theflatratemovers.com/datasets/quote-tool/",
-   "identifier": "https://theflatratemovers.com/datasets/quote-tool/",
+   "identifier": "https://theflatratemovers.com/datasets/quote-tool/#dataset",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {
@@ -30,10 +29,13 @@
     "url": "https://theflatratemovers.com/datasets/"
    },
    "datePublished": "2026-11-03",
-   "dateModified": "2026-11-12",
+   "dateModified": "2026-12-18",
    "spatialCoverage": [
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#winchester",
      "name": "The Flat Rate Movers — Winchester",
      "geo": {
@@ -43,7 +45,10 @@
      }
     },
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#martinsburg",
      "name": "Flat Rate Movers Martinsburg WV",
      "geo": {
@@ -121,6 +126,14 @@
      "propertyID": "inventorySource",
      "value": "Enumerated from the live form source (repo-dir/index.html, #quoteForm and #heroQuote) on 2026-11-03 with an HTML parser: every input/select/textarea element plus every pick-chip button, excluding submit and mode-toggle buttons."
     }
+   ],
+   "version": "2026-12-18",
+   "inLanguage": "en-US",
+   "temporalCoverage": "2010/2026",
+   "variableMeasured": [
+    "Quote Tool Coverage — Form Inventory and Audience Guide",
+    "coverage",
+    "distributions"
    ]
   },
   {
@@ -129,8 +142,7 @@
    "name": "Quote Tool Coverage Rubric — the checks the quote tool pages are held to",
    "description": "The eight-check coverage rubric for the quote tool guide page, adapted from the template the company supplied and re-expressed against estate facts: a direct-answer opening, fidelity to the live form's source inventory, completeness of the 20 audience entries, plain-text facts, schema that mirrors the visible page, one clear call to action, no unverifiable numbers, and currency against the pinned form. Each check is recorded with its measured result at publication; a check that fails blocks the page, it is not averaged away.",
    "url": "https://theflatratemovers.com/datasets/quote-tool/",
-   "sameAs": "https://theflatratemovers.com/datasets/quote-tool/",
-   "identifier": "https://theflatratemovers.com/datasets/quote-tool/",
+   "identifier": "https://theflatratemovers.com/datasets/quote-tool/#coverage-rubric",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {
@@ -152,10 +164,13 @@
     "url": "https://theflatratemovers.com/datasets/"
    },
    "datePublished": "2026-11-03",
-   "dateModified": "2026-11-12",
+   "dateModified": "2026-12-18",
    "spatialCoverage": [
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#winchester",
      "name": "The Flat Rate Movers — Winchester",
      "geo": {
@@ -165,7 +180,10 @@
      }
     },
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#martinsburg",
      "name": "Flat Rate Movers Martinsburg WV",
      "geo": {
@@ -245,6 +263,21 @@
      "contentUrl": "https://theflatratemovers.com/datasets-quote-tool.json",
      "encodingFormat": "application/json"
     }
+   ],
+   "keywords": [
+    "Quote Tool Coverage Rubric — the checks the quote tool pages are held to",
+    "flat rate movers",
+    "movers Winchester VA",
+    "movers Martinsburg WV",
+    "flat rate quote"
+   ],
+   "version": "2026-12-18",
+   "inLanguage": "en-US",
+   "temporalCoverage": "2010/2026",
+   "variableMeasured": [
+    "Quote Tool Coverage Rubric — the checks the quote tool pages are held to",
+    "coverage",
+    "distributions"
    ]
   },
   {

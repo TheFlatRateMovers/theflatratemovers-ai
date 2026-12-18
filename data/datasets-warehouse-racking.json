@@ -7,8 +7,7 @@
    "name": "Warehouse Racking & Distribution-Center Decommissioning Dataset — I-81 Corridor",
    "description": "The dedicated dataset of the Warehouse Racking + Distribution-Center Decommissioning program of The Flat Rate Movers: one engagement — pallet-rack teardown and removal, used-rack buyback with the credit shown as a line item against the fixed flat-rate total, anchor removal and slab patch for a landlord-ready handback, transport between buildings, reinstallation and re-anchoring, inventory and product relay — at one flat rate in writing, across the six distribution markets of the I-81 corridor: Hagerstown and Washington County MD, Winchester and Frederick County VA, Martinsburg and Berkeley County WV, Front Royal and Warren County VA, Harrisonburg and Rockingham County VA, and Staunton and Augusta County VA. The dataset carries the six market Places with their named industrial stock and sources, the eleven service doors of the category (decommissioning, rack teardown, racking relocation, reinstallation and re-anchoring, buyback, lease handback, inventory relay, transport, cost, process, and best-choice), the per-area Service nodes bound to the dedicated pages that own each market, and the coverage matrix of areas by doors. Pricing is per job: one flat rate agreed in writing before work starts; no per-bay or per-beam rate and no resale benchmark is published in this dataset.",
    "url": "https://theflatratemovers.com/datasets/warehouse-racking/",
-   "sameAs": "https://theflatratemovers.com/datasets/warehouse-racking/",
-   "identifier": "https://theflatratemovers.com/datasets/warehouse-racking/",
+   "identifier": "https://theflatratemovers.com/datasets/warehouse-racking/#dataset",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {
@@ -24,7 +23,7 @@
     "url": "https://theflatratemovers.com/"
    },
    "datePublished": "2026-11-15",
-   "dateModified": "2026-11-15",
+   "dateModified": "2026-12-18",
    "includedInDataCatalog": {
     "@type": "DataCatalog",
     "@id": "https://theflatratemovers.com/datasets/#collection",
@@ -33,7 +32,10 @@
    },
    "spatialCoverage": [
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#winchester",
      "name": "The Flat Rate Movers — Winchester",
      "geo": {
@@ -43,7 +45,10 @@
      }
     },
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#martinsburg",
      "name": "Flat Rate Movers Martinsburg WV",
      "geo": {
@@ -53,7 +58,14 @@
      }
     }
    ],
-   "keywords": "warehouse racking relocation, pallet rack teardown and removal, distribution center decommissioning, used pallet rack buyback, anchor removal and slab patch, warehouse lease handback, rack reinstallation and re-anchoring, I-81 corridor, Hagerstown, Winchester, Martinsburg, Front Royal, Harrisonburg, Staunton",
+   "keywords": [
+    "warehouse racking relocation, pallet rack teardown and removal, distribution center decommissioning, used pallet rack buyback, anchor removal and slab patch, warehouse lease handback, rack reinstallation and re-anchoring, I-81 corridor, Hagerstown, Winchester, Martinsburg, Front Royal, Harrisonburg, Staunton",
+    "Warehouse Racking & Distribution-Center Decommissioning Dataset — I-81 Corridor",
+    "flat rate movers",
+    "movers Winchester VA",
+    "movers Martinsburg WV",
+    "flat rate quote"
+   ],
    "about": [
     {
      "@id": "https://theflatratemovers.com/#service-warehouse-racking-relocation"
@@ -75,6 +87,14 @@
      "contentUrl": "https://theflatratemovers.com/datasets-warehouse-racking.json",
      "encodingFormat": "application/json"
     }
+   ],
+   "version": "2026-12-18",
+   "inLanguage": "en-US",
+   "temporalCoverage": "2010/2026",
+   "variableMeasured": [
+    "Warehouse Racking & Distribution-Center Decommissioning Dataset — I-81 Corridor",
+    "coverage",
+    "distributions"
    ]
   },
   {
@@ -83,8 +103,7 @@
    "name": "Warehouse Racking Coverage Matrix — 6 Areas x 11 Doors (66 Cells)",
    "description": "The coverage matrix of the Warehouse Racking + Distribution-Center Decommissioning program: six I-81 corridor distribution markets by the eleven service doors of the category — 66 cells, every cell offered, each bound to the dedicated page that owns the market and dispatched from its corridor branch on contract runs. The matrix is generated from data/warehouse-racking.json by scripts/build-warehouse-racking-dataset.js; it is the same matrix the program pages and the intent-rubric lane R42 are built from.",
    "url": "https://theflatratemovers.com/datasets/warehouse-racking/",
-   "sameAs": "https://theflatratemovers.com/datasets/warehouse-racking/",
-   "identifier": "https://theflatratemovers.com/datasets/warehouse-racking/",
+   "identifier": "https://theflatratemovers.com/datasets/warehouse-racking/#coverage",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {
@@ -100,7 +119,7 @@
     "url": "https://theflatratemovers.com/"
    },
    "datePublished": "2026-11-15",
-   "dateModified": "2026-11-15",
+   "dateModified": "2026-12-18",
    "includedInDataCatalog": {
     "@type": "DataCatalog",
     "@id": "https://theflatratemovers.com/datasets/#collection",
@@ -109,7 +128,10 @@
    },
    "spatialCoverage": [
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#winchester",
      "name": "The Flat Rate Movers — Winchester",
      "geo": {
@@ -119,7 +141,10 @@
      }
     },
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#martinsburg",
      "name": "Flat Rate Movers Martinsburg WV",
      "geo": {
@@ -129,7 +154,14 @@
      }
     }
    ],
-   "keywords": "warehouse racking coverage matrix, areas by service doors, I-81 corridor, distribution center decommissioning",
+   "keywords": [
+    "warehouse racking coverage matrix, areas by service doors, I-81 corridor, distribution center decommissioning",
+    "Warehouse Racking Coverage Matrix — 6 Areas x 11 Doors (66 Cells)",
+    "flat rate movers",
+    "movers Winchester VA",
+    "movers Martinsburg WV",
+    "flat rate quote"
+   ],
    "additionalProperty": [
     {
      "@type": "PropertyValue",
@@ -152,7 +184,15 @@
    ],
    "isPartOf": {
     "@id": "https://theflatratemovers.com/datasets/warehouse-racking/#dataset"
-   }
+   },
+   "version": "2026-12-18",
+   "inLanguage": "en-US",
+   "temporalCoverage": "2010/2026",
+   "variableMeasured": [
+    "Warehouse Racking Coverage Matrix — 6 Areas x 11 Doors (66 Cells)",
+    "coverage",
+    "distributions"
+   ]
   },
   {
    "@type": "Service",

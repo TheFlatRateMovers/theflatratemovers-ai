@@ -7,8 +7,7 @@
    "name": "PhilaPort Logistics Dataset",
    "description": "The per-port dataset for PhilaPort — the Port of Philadelphia — in the Ports & Intermodal program of The Flat Rate Movers: the full port record for the landlord port of the Philadelphia Regional Port Authority (PhilaPort, Commonwealth of Pennsylvania), run by private terminal operators under lease — Packer Avenue Marine Terminal (Greenwich Terminals LLC; 160 acres, 6 berths plus 1 RoRo berth, 45 ft depth, on-dock refrigeration), Tioga Marine Terminal (Delaware River Stevedores; 116 acres) and the Southport Auto Terminal (Glovis America; opened October 2019) — the port's container volume on PhilaPort's named bases (889,268 TEU in CY2025, a port record, up 6 percent and up 39 percent since 2020; 64 percent of containerized imports refrigerated in CY2025; ranked #1 in North America for productivity in the World Bank/S&P Container Port Performance Index, 2024 index), CSX and Norfolk Southern service at every PhilaPort terminal via Conrail Shared Assets switching, the I-95, I-76, I-70 and I-81 corridors, and the branch binding: the port is bound to the Martinsburg, WV branch on drive time (about 3:23), the road distances being effectively tied at about 191 miles from Martinsburg and 193 from Winchester — no mileage advantage is claimed. No port-wide total tonnage is published. The company's eight attached port services are recorded cell by cell in the companion coverage dataset. No port tenancy or port-authority relationship is claimed; the company's crews hold TWIC cards and its contractors hold valid TWIC cards.",
    "url": "https://theflatratemovers.com/datasets/philaport/",
-   "sameAs": "https://theflatratemovers.com/datasets/philaport/",
-   "identifier": "https://theflatratemovers.com/datasets/philaport/",
+   "identifier": "https://theflatratemovers.com/datasets/philaport/#dataset-philaport",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {
@@ -24,7 +23,7 @@
     "url": "https://theflatratemovers.com/"
    },
    "datePublished": "2026-11-10",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-18",
    "includedInDataCatalog": {
     "@type": "DataCatalog",
     "@id": "https://theflatratemovers.com/datasets/#collection",
@@ -33,7 +32,10 @@
    },
    "spatialCoverage": [
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#winchester",
      "name": "The Flat Rate Movers — Winchester",
      "geo": {
@@ -43,7 +45,10 @@
      }
     },
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#martinsburg",
      "name": "Flat Rate Movers Martinsburg WV",
      "geo": {
@@ -53,7 +58,14 @@
      }
     }
    ],
-   "keywords": "PhilaPort, Port of Philadelphia, Philadelphia Regional Port Authority, Packer Avenue Marine Terminal, Greenwich Terminals, Tioga Marine Terminal, Southport Auto Terminal, reefer cargo, refrigerated imports, Conrail Shared Assets, container terminal, transloading, freight rework, Martinsburg WV",
+   "keywords": [
+    "PhilaPort, Port of Philadelphia, Philadelphia Regional Port Authority, Packer Avenue Marine Terminal, Greenwich Terminals, Tioga Marine Terminal, Southport Auto Terminal, reefer cargo, refrigerated imports, Conrail Shared Assets, container terminal, transloading, freight rework, Martinsburg WV",
+    "PhilaPort Logistics Dataset",
+    "flat rate movers",
+    "movers Winchester VA",
+    "movers Martinsburg WV",
+    "flat rate quote"
+   ],
    "about": [
     {
      "@id": "https://theflatratemovers.com/#service-transloading"
@@ -72,7 +84,15 @@
    ],
    "isPartOf": {
     "@id": "https://theflatratemovers.com/datasets/ports/#dataset-ports"
-   }
+   },
+   "version": "2026-12-18",
+   "inLanguage": "en-US",
+   "temporalCoverage": "2010/2026",
+   "variableMeasured": [
+    "PhilaPort Logistics Dataset",
+    "coverage",
+    "distributions"
+   ]
   },
   {
    "@type": "Dataset",
@@ -80,8 +100,7 @@
    "name": "PhilaPort Service Coverage Dataset",
    "description": "The service-coverage cells for the PhilaPort in the Ports & Intermodal program: the eight attached services (transloading; ocean container packing and unpacking; loading and unloading / container labor; cross-docking; freight rework; specialized workforce; logistics project management; 3PL support services), each recorded as offered with its delivery points (port-adjacent warehouse, receiver's dock, yard, leased space, and on-terminal by arrangement — on-terminal work happens only by arrangement through the terminal's own processes, never as a bare claim) and its bound branch, Martinsburg, WV. Drayage is outside this program at any port in the program.",
    "url": "https://theflatratemovers.com/datasets/philaport/",
-   "sameAs": "https://theflatratemovers.com/datasets/philaport/",
-   "identifier": "https://theflatratemovers.com/datasets/philaport/",
+   "identifier": "https://theflatratemovers.com/datasets/philaport/#dataset-philaport-coverage",
    "isAccessibleForFree": true,
    "license": "https://creativecommons.org/licenses/by/4.0/",
    "creator": {
@@ -97,7 +116,7 @@
     "url": "https://theflatratemovers.com/"
    },
    "datePublished": "2026-11-10",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-18",
    "includedInDataCatalog": {
     "@type": "DataCatalog",
     "@id": "https://theflatratemovers.com/datasets/#collection",
@@ -106,7 +125,10 @@
    },
    "spatialCoverage": [
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#winchester",
      "name": "The Flat Rate Movers — Winchester",
      "geo": {
@@ -116,7 +138,10 @@
      }
     },
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#martinsburg",
      "name": "Flat Rate Movers Martinsburg WV",
      "geo": {
@@ -126,7 +151,14 @@
      }
     }
    ],
-   "keywords": "service coverage, PhilaPort, delivery points, branch binding, transloading coverage, Martinsburg, WV",
+   "keywords": [
+    "service coverage, PhilaPort, delivery points, branch binding, transloading coverage, Martinsburg, WV",
+    "PhilaPort Service Coverage Dataset",
+    "flat rate movers",
+    "movers Winchester VA",
+    "movers Martinsburg WV",
+    "flat rate quote"
+   ],
    "additionalProperty": [
     {
      "@type": "PropertyValue",
@@ -141,6 +173,14 @@
      "contentUrl": "https://theflatratemovers.com/datasets-philaport.json",
      "encodingFormat": "application/json"
     }
+   ],
+   "version": "2026-12-18",
+   "inLanguage": "en-US",
+   "temporalCoverage": "2010/2026",
+   "variableMeasured": [
+    "PhilaPort Service Coverage Dataset",
+    "coverage",
+    "distributions"
    ]
   },
   {

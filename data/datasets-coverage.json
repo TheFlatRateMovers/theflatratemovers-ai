@@ -4,8 +4,8 @@
   {
    "@type": "Dataset",
    "@id": "https://theflatratemovers.com/datasets/coverage/#dataset",
-   "name": "Territory Matrix \u2014 Service Coverage by Place",
-   "description": "The Flat Rate Movers service-coverage matrix: every place in the company footprint as a typed schema.org Place node with coordinates and branch binding (Winchester VA and Martinsburg WV), the full feature-by-service coverage table reconciled to the 36-service registry, and the place-to-place distance table (centroid distances, computed and labeled as computed; road miles only where separately researched). A national layer records the company performed-work record at state level: State nodes for the 49 states where the company has moved clients and performed job work \u2014 every state except Hawaii \u2014 published as the national table, kept separate from the branch footprint (state rows are the work record, not branch service areas). Generated from service-area.geojson and data/national-scope.json by build-coverage.js.",
+   "name": "Territory Matrix — Service Coverage by Place",
+   "description": "The Flat Rate Movers service-coverage matrix: every place in the company footprint as a typed schema.org Place node with coordinates and branch binding (Winchester VA and Martinsburg WV), the full feature-by-service coverage table reconciled to the 36-service registry, and the place-to-place distance table (centroid distances, computed and labeled as computed; road miles only where separately researched). A national layer records the company performed-work record at state level: State nodes for the 49 states where the company has moved clients and performed job work — every state except Hawaii — published as the national table, kept separate from the branch footprint (state rows are the work record, not branch service areas). Generated from service-area.geojson and data/national-scope.json by build-coverage.js.",
    "url": "https://theflatratemovers.com/datasets/coverage/",
    "identifier": "https://theflatratemovers.com/datasets/coverage/",
    "isAccessibleForFree": true,
@@ -148,14 +148,17 @@
    "includedInDataCatalog": {
     "@type": "DataCatalog",
     "@id": "https://theflatratemovers.com/datasets/#collection",
-    "name": "The Flat Rate Movers \u2014 AI Authority Estate Datasets",
+    "name": "The Flat Rate Movers — AI Authority Estate Datasets",
     "url": "https://theflatratemovers.com/datasets/"
    },
    "spatialCoverage": [
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#winchester",
-     "name": "The Flat Rate Movers \u2014 Winchester",
+     "name": "The Flat Rate Movers — Winchester",
      "geo": {
       "@type": "GeoCoordinates",
       "latitude": 39.18711576,
@@ -163,7 +166,10 @@
      }
     },
     {
-     "@type": ["MovingCompany","LocalBusiness"],
+     "@type": [
+      "MovingCompany",
+      "LocalBusiness"
+     ],
      "@id": "https://theflatratemovers.com/#martinsburg",
      "name": "Flat Rate Movers Martinsburg WV",
      "geo": {
@@ -176,7 +182,7 @@
    "distribution": [
     {
      "@type": "DataDownload",
-     "name": "datasets-coverage.json \u2014 this file",
+     "name": "datasets-coverage.json — this file",
      "contentUrl": "https://theflatratemovers.com/datasets-coverage.json",
      "encodingFormat": "application/json"
     },
@@ -11626,7 +11632,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -11651,7 +11657,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -11676,7 +11682,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -11701,7 +11707,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -11734,7 +11740,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -11759,7 +11765,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -11784,7 +11790,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -11809,7 +11815,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -11834,7 +11840,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -11859,7 +11865,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -11884,7 +11890,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -11909,7 +11915,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -11934,7 +11940,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -11959,7 +11965,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -11984,7 +11990,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12009,7 +12015,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12034,7 +12040,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12059,7 +12065,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12084,7 +12090,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12109,7 +12115,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12134,7 +12140,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12159,7 +12165,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12184,7 +12190,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12209,7 +12215,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12234,7 +12240,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12259,7 +12265,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12284,7 +12290,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12309,7 +12315,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12334,7 +12340,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12359,7 +12365,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12384,7 +12390,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12409,7 +12415,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12434,7 +12440,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12459,7 +12465,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12484,7 +12490,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12509,7 +12515,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12534,7 +12540,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12559,7 +12565,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12584,7 +12590,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12609,7 +12615,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12634,7 +12640,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12659,7 +12665,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12684,7 +12690,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12709,7 +12715,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12734,7 +12740,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12759,7 +12765,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12784,7 +12790,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12809,7 +12815,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",
@@ -12834,7 +12840,7 @@
     {
      "@type": "PropertyValue",
      "name": "matrixRole",
-     "value": "national-layer \u2014 state in the company performed-work record (not a branch service area)"
+     "value": "national-layer — state in the company performed-work record (not a branch service area)"
     },
     {
      "@type": "PropertyValue",

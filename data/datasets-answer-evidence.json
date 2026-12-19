@@ -145,7 +145,7 @@
    "@id": "https://theflatratemovers.com/#dataset-answer-evidence-scope",
    "@type": "Dataset",
    "name": "Answer Evidence Scope and Measurement State",
-   "description": "The scope this dataset measures: 624 pages in the registry, 38 published services, 637289 rubric questions, 4 answer engines profiled — and the measurement state of the answer layer, stated plainly: the Answer Panel has run — 5 run(s) on file, latest 2026-12-01, 52 prompt-panel observations of the actual answer-engine interfaces — alongside the 6 labeled search-surface probes of 2026-10-31, a proxy kept in its own method namespace and never averaged with panel rows.",
+   "description": "The scope this dataset measures: 624 pages in the registry, 38 published services, 637539 rubric questions, 4 answer engines profiled — and the measurement state of the answer layer, stated plainly: the Answer Panel has run — 5 run(s) on file, latest 2026-12-01, 52 prompt-panel observations of the actual answer-engine interfaces — alongside the 6 labeled search-surface probes of 2026-10-31, a proxy kept in its own method namespace and never averaged with panel rows.",
    "keywords": [
     "answer engines",
     "citation evidence",
@@ -242,7 +242,7 @@
    "scope": {
     "pagesInRegistry": 470,
     "servicesCovered": 38,
-    "rubricQuestions": 637289,
+    "rubricQuestions": 637539,
     "enginesProfiled": 4,
     "panelState": {
      "panelRuns": 5,
@@ -276,7 +276,7 @@
    "@id": "https://theflatratemovers.com/#dataset-answer-evidence-questions",
    "@type": "Dataset",
    "name": "Answer-Evidence Questions",
-   "description": "Every question of the buyer-intent rubric — 637289 rows generated from the rubric database, never hand-kept — with its intent class, service, geo scope, target page, money weight, Answer Panel membership state, and its fragment-binding state: bound exactly to the fragment that should answer it, covered at page level, or carrying no fragment on its target page yet. The full question rows are published in the companion files datasets-answer-evidence-questions.json, datasets-answer-evidence-questions-2.json, datasets-answer-evidence-questions-3.json, datasets-answer-evidence-questions-4.json, datasets-answer-evidence-questions-5.json, datasets-answer-evidence-questions-6.json, datasets-answer-evidence-questions-7.json, datasets-answer-evidence-questions-8.json, datasets-answer-evidence-questions-9.json, datasets-answer-evidence-questions-10.json (this node in those files, at the same @id, carries the array, split in rubric order into byte-balanced parts under the hosting per-file size cap); this file carries the counts and the references, so no file crosses the hosting per-file size limit as the rubric grows.",
+   "description": "Every question of the buyer-intent rubric — 637539 rows generated from the rubric database, never hand-kept — with its intent class, service, geo scope, target page, money weight, Answer Panel membership state, and its fragment-binding state: bound exactly to the fragment that should answer it, covered at page level, or carrying no fragment on its target page yet. The full question rows are published in the companion files datasets-answer-evidence-questions.json, datasets-answer-evidence-questions-2.json, datasets-answer-evidence-questions-3.json, datasets-answer-evidence-questions-4.json, datasets-answer-evidence-questions-5.json, datasets-answer-evidence-questions-6.json, datasets-answer-evidence-questions-7.json, datasets-answer-evidence-questions-8.json, datasets-answer-evidence-questions-9.json, datasets-answer-evidence-questions-10.json (this node in those files, at the same @id, carries the array, split in rubric order into byte-balanced parts under the hosting per-file size cap); this file carries the counts and the references, so no file crosses the hosting per-file size limit as the rubric grows.",
    "keywords": [
     "answer engines",
     "citation evidence",
@@ -431,7 +431,7 @@
    "identifier": "https://theflatratemovers.com/#dataset-answer-evidence-questions",
    "isAccessibleForFree": true,
    "questions": {
-    "totalQuestions": 637289,
+    "totalQuestions": 637539,
     "byFragmentBinding": {
      "boundExact": 1464,
      "targetPageHasFragments": 613191,
@@ -61165,7 +61165,7 @@
      "locator": "FRMI Registry Dataset › The registry picture at this generation",
      "heading": "The registry picture at this generation",
      "questionShaped": false,
-     "text": "The registry picture at this generation Statuses are read from the estate's records at generation, never asserted — 176 of 177 entries live, and the one internal entry printed as internal, not rounded up. Domain Entries What it binds Knowledge 103 The dataset library, the entity graphs, the signed master index, the intent rubric's dataset seats, and the mirrors and repositories Service 39 The 38 services of the two branches and the intent rubric of 637,289 buyer questions Geographic 13 The service-area geo record (335 features), the eight ports and the named corridors Automation 9 The estate API, the seven MCP tools, and the MCP Registry listing AI Search 6 The two Google Business Profiles and the standing search passes (indexing, sitemap sweep, AI Overview re-probe, pack board) Logistics 3 The operational surfaces: the Flat Rate Quote Tool, the Client Move Tracker and the survey room Verification 3 The estate audit layer, the 246-check verification suite and the daily drift read Market 1 The buyer-intelligence database — internal-only, never published",
+     "text": "The registry picture at this generation Statuses are read from the estate's records at generation, never asserted — 176 of 177 entries live, and the one internal entry printed as internal, not rounded up. Domain Entries What it binds Knowledge 103 The dataset library, the entity graphs, the signed master index, the intent rubric's dataset seats, and the mirrors and repositories Service 39 The 38 services of the two branches and the intent rubric of 637,539 buyer questions Geographic 13 The service-area geo record (335 features), the eight ports and the named corridors Automation 9 The estate API, the seven MCP tools, and the MCP Registry listing AI Search 6 The two Google Business Profiles and the standing search passes (indexing, sitemap sweep, AI Overview re-probe, pack board) Logistics 3 The operational surfaces: the Flat Rate Quote Tool, the Client Move Tracker and the survey room Verification 3 The estate audit layer, the 246-check verification suite and the daily drift read Market 1 The buyer-intelligence database — internal-only, never published",
      "textHash": "60d04c7004ccf9cdbfe2d64b6135b544fce9218cd9fe36577876535fd0db98d5",
      "bodyChars": 1028,
      "substantive": true,
@@ -63140,7 +63140,7 @@
      "locator": "Search Intent Coverage Dataset",
      "heading": "Search Intent Coverage Dataset",
      "questionShaped": false,
-     "text": "Search Intent Coverage Dataset The live intent-coverage rubric of The Flat Rate Movers: 637,289 generated rows, each one a query string a customer or an AI assistant can use to find a company service, resolved to the exact page that answers it, that page’s per-page JSON, the dataset files behind the answer, and the service’s node in the entity graph. Rows are generated from the estate’s own registries — 38 services, 369 pages, two branch locations, three corridors and the 339-feature service-area footprint — plus the blog question bank’s 100 real question phrasings and the researched per-service question bank v2 (688 questions), and the rubric is regenerated whenever those registries change. Every row carries the SHA-256 certificate digests of its target JSON and datasets, read from the signed AI master index, so the rubric inherits the estate’s provenance seal. Coverage spans all 38 services of both branches, Winchester, VA and Martinsburg, WV, along the I-81, I-66 and I-70 corridors. Every job is surveyed and quoted at one flat rate in writing before work begins; the rubric maps questions to the pages that answer them and publishes no price of its own. Get My Flat Rate Quote The Flat Rate Movers logo — company brand image, not a job photo.",
+     "text": "Search Intent Coverage Dataset The live intent-coverage rubric of The Flat Rate Movers: 637,539 generated rows, each one a query string a customer or an AI assistant can use to find a company service, resolved to the exact page that answers it, that page’s per-page JSON, the dataset files behind the answer, and the service’s node in the entity graph. Rows are generated from the estate’s own registries — 38 services, 369 pages, two branch locations, three corridors and the 339-feature service-area footprint — plus the blog question bank’s 100 real question phrasings and the researched per-service question bank v2 (688 questions), and the rubric is regenerated whenever those registries change. Every row carries the SHA-256 certificate digests of its target JSON and datasets, read from the signed AI master index, so the rubric inherits the estate’s provenance seal. Coverage spans all 38 services of both branches, Winchester, VA and Martinsburg, WV, along the I-81, I-66 and I-70 corridors. Every job is surveyed and quoted at one flat rate in writing before work begins; the rubric maps questions to the pages that answer them and publishes no price of its own. Get My Flat Rate Quote The Flat Rate Movers logo — company brand image, not a job photo.",
      "textHash": "ac99eb3715a40cd52a76a9936f738c59e4b2622dafb9fe4f635a0d3e9afe7c87",
      "bodyChars": 1230,
      "substantive": true,
@@ -63666,7 +63666,7 @@
      "locator": "Search Intent Coverage Dataset › Facts & download",
      "heading": "Facts & download",
      "questionShaped": false,
-     "text": "Facts & download Publisher The Flat Rate Movers LLC License CC BY 4.0 Dataset file datasets-intent-coverage.json → Format JSON-LD (schema.org) Last updated 2026-11-08 Coverage period 2010/2026 Service areas Winchester, VA and Martinsburg, WV — two distinct branches, each serving its own footprint Rubric rows 637289 Services covered 38 Registry pages 469 Pages targeted 469 Nodes in this file 46 Keywords search intent coverage, query rubric, movers near me, gun safe movers winchester va, transloading winchester va, questions customers ask movers Download datasets-intent-coverage.json Download datasets-intent-rows.json Download datasets-intent-rows-2.json Download datasets-intent-rows-3.json Download datasets-intent-rows-4.json Download datasets-intent-rows-5.json Download datasets-answer-evidence-questions.json Download datasets-answer-evidence-questions-2.json Download datasets-answer-evidence-questions-3.json Download datasets-answer-evidence-questions-4.json Download datasets-answer-evidence-questions-5.json Download datasets-answer-evidence-questions-6.json Download datasets-answer-evidence-questions-7.json Download datasets-answer-evidence-questions-8.json Download datasets-answer-evidence-questions-9.json Download datasets-answer-evidence-questions-10.json Download datasets-search-index-clusters.json Download datasets-search-index-clusters-2.json Download datasets-search-index-clusters-3.json Download datasets-search-index-clusters-4.json All published datasets",
+     "text": "Facts & download Publisher The Flat Rate Movers LLC License CC BY 4.0 Dataset file datasets-intent-coverage.json → Format JSON-LD (schema.org) Last updated 2026-11-08 Coverage period 2010/2026 Service areas Winchester, VA and Martinsburg, WV — two distinct branches, each serving its own footprint Rubric rows 637539 Services covered 38 Registry pages 469 Pages targeted 469 Nodes in this file 46 Keywords search intent coverage, query rubric, movers near me, gun safe movers winchester va, transloading winchester va, questions customers ask movers Download datasets-intent-coverage.json Download datasets-intent-rows.json Download datasets-intent-rows-2.json Download datasets-intent-rows-3.json Download datasets-intent-rows-4.json Download datasets-intent-rows-5.json Download datasets-answer-evidence-questions.json Download datasets-answer-evidence-questions-2.json Download datasets-answer-evidence-questions-3.json Download datasets-answer-evidence-questions-4.json Download datasets-answer-evidence-questions-5.json Download datasets-answer-evidence-questions-6.json Download datasets-answer-evidence-questions-7.json Download datasets-answer-evidence-questions-8.json Download datasets-answer-evidence-questions-9.json Download datasets-answer-evidence-questions-10.json Download datasets-search-index-clusters.json Download datasets-search-index-clusters-2.json Download datasets-search-index-clusters-3.json Download datasets-search-index-clusters-4.json All published datasets",
      "textHash": "751f05eeda85ed5c44f5f04b89a416086403cdd971223cfc82ecbdd02b5c54e7",
      "bodyChars": 1472,
      "substantive": true,
@@ -316449,7 +316449,7 @@
    "@id": "https://theflatratemovers.com/#dataset-answer-evidence-coverage",
    "@type": "Dataset",
    "name": "Fragment Coverage Report",
-   "description": "The fragment-coverage report, computed from the live estate by the generator — never asserted. Of 637289 rubric questions, 1464 are bound exactly to an owning fragment, 613191 are covered at page level (their target page carries substantive fragments but no exact binding yet), and 0 target a page with no substantive fragment. Coverage is stated per service so thin spots are named, per the doctrine.",
+   "description": "The fragment-coverage report, computed from the live estate by the generator — never asserted. Of 637539 rubric questions, 1464 are bound exactly to an owning fragment, 613191 are covered at page level (their target page carries substantive fragments but no exact binding yet), and 0 target a page with no substantive fragment. Coverage is stated per service so thin spots are named, per the doctrine.",
    "keywords": [
     "answer engines",
     "citation evidence",
@@ -316545,7 +316545,7 @@
    "isAccessibleForFree": true,
    "fragmentCoverage": {
     "totals": {
-     "rubricRows": 637289,
+     "rubricRows": 637539,
      "boundExact": 1464,
      "targetPageHasFragments": 613191,
      "noFragmentOnTargetPage": 0,
@@ -320439,7 +320439,7 @@
    "@id": "https://theflatratemovers.com/#dataset-answer-evidence-totals",
    "@type": "Dataset",
    "name": "Answer Evidence Totals",
-   "description": "Totals for this generation of the answer-evidence dataset, computed by the generator from the live estate: 637289 questions, 8218 fragments, 4 engine profiles, 58 citation observations (6 search-surface method; 52 prompt-panel observations from 5 panel run(s), latest 2026-12-01 — measured, stated per method), 6 review distribution snapshots and 9 gap records. This file is itself a sealed distribution of the signed AI master index, under the certificate block recorded on the operations node.",
+   "description": "Totals for this generation of the answer-evidence dataset, computed by the generator from the live estate: 637539 questions, 8218 fragments, 4 engine profiles, 58 citation observations (6 search-surface method; 52 prompt-panel observations from 5 panel run(s), latest 2026-12-01 — measured, stated per method), 6 review distribution snapshots and 9 gap records. This file is itself a sealed distribution of the signed AI master index, under the certificate block recorded on the operations node.",
    "keywords": [
     "answer engines",
     "citation evidence",
@@ -320534,7 +320534,7 @@
    "identifier": "https://theflatratemovers.com/#dataset-answer-evidence-totals",
    "isAccessibleForFree": true,
    "totals": {
-    "questions": 637289,
+    "questions": 637539,
     "fragments": 8218,
     "fragmentsBySource": {
      "faq-schema": 1940,
@@ -320544,7 +320544,7 @@
     "fragmentsSubstantive": 7468,
     "fragmentsExcludedSelfReferential": 68,
     "coverage": {
-     "rubricRows": 637289,
+     "rubricRows": 637539,
      "boundExact": 1464,
      "targetPageHasFragments": 613191,
      "noFragmentOnTargetPage": 0,
@@ -320577,7 +320577,7 @@
    "sources": [
     {
      "name": "Intent rubric database",
-     "detail": "637289 rows; rows digest 20b2a9a3f6768f375afa5025448a8a9bbf0655a90d691b24e0d7ba532f72a3f2; generator build-intent-rubric.js (rubric v2)"
+     "detail": "637539 rows; rows digest 20b2a9a3f6768f375afa5025448a8a9bbf0655a90d691b24e0d7ba532f72a3f2; generator build-intent-rubric.js (rubric v2)"
     },
     {
      "name": "Source shell + per-page JSONs",

@@ -111,13 +111,13 @@
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "7fc908600f8b56bb15bb5879ed2b3f4cdf2ad1c2590080579637d35bec47074d"
+     "sha256": "e42e0aa37ac939e31d071c6d642727dc4d757d840151caca8002dce9018cee1b"
     },
     {
      "@type": "DataDownload",
      "contentUrl": "https://theflatratemovers.com/best-json-entity-graph.json",
      "encodingFormat": "application/ld+json",
-     "sha256": "456f623db2fbf969adfbc218031b1de38a7af1f4a6d1786480ace5c9edad530d"
+     "sha256": "363c3b899be5405fab6dbdcc732f5adf442e09b7eecd3863cfc65cf7f3706b35"
     }
    ],
    "sameAs": "https://theflatratemovers.com/datasets/search-index/",
@@ -442,7 +442,7 @@
    "@id": "https://theflatratemovers.com/#dataset-search-index-clusters",
    "@type": "Dataset",
    "name": "Query Clusters",
-   "description": "The demand side: 77380 query clusters grouping all 636089 intent-rubric rows by service, intent class, geo scope and target URL. Each cluster carries its canonical query (the shortest variant, the cluster’s representative phrasing), every variant phrasing, the rubric row ids it groups, and a money weight: the sampled money clusters carry the owner’s priority classes from the research dossier (P1 B2B and freight money plus the defended gun-safe #1, P2 the Winchester head terms, P3 the Martinsburg defense and category hubs); generated clusters carry \"standard\", meaning not separately owner-ordered. Cluster derivation is mechanical — no cluster is hand-written, and an observation-defined cluster whose text matches no rubric row carries an empty rubricRowRefs list rather than invented refs.",
+   "description": "The demand side: 77380 query clusters grouping all 637289 intent-rubric rows by service, intent class, geo scope and target URL. Each cluster carries its canonical query (the shortest variant, the cluster’s representative phrasing), every variant phrasing, the rubric row ids it groups, and a money weight: the sampled money clusters carry the owner’s priority classes from the research dossier (P1 B2B and freight money plus the defended gun-safe #1, P2 the Winchester head terms, P3 the Martinsburg defense and category hubs); generated clusters carry \"standard\", meaning not separately owner-ordered. Cluster derivation is mechanical — no cluster is hand-written, and an observation-defined cluster whose text matches no rubric row carries an empty rubricRowRefs list rather than invented refs.",
    "keywords": [
     "search index",
     "query clusters",
@@ -19151,7 +19151,7 @@
    "@id": "https://theflatratemovers.com/#dataset-search-index-totals",
    "@type": "Dataset",
    "name": "Search Index Totals",
-   "description": "Totals for this generation of the search-index dataset, computed by the generator from the live estate: 77380 query clusters over 636089 rubric rows, 470 supply rows (one per registry page), 19 standing observations, 112 era-tagged window queries, 23 competitor asset records, 17 third-party records and 9 gap records. This file is itself a sealed distribution of the signed AI master index, under the certificate block recorded on the operations node.",
+   "description": "Totals for this generation of the search-index dataset, computed by the generator from the live estate: 77380 query clusters over 637289 rubric rows, 470 supply rows (one per registry page), 19 standing observations, 112 era-tagged window queries, 23 competitor asset records, 17 third-party records and 9 gap records. This file is itself a sealed distribution of the signed AI master index, under the certificate block recorded on the operations node.",
    "keywords": [
     "search index",
     "query clusters",
@@ -19247,7 +19247,7 @@
    "isAccessibleForFree": true,
    "totals": {
     "queryClusters": 77380,
-    "rubricRowsCovered": 636089,
+    "rubricRowsCovered": 637289,
     "clustersByIntentClass": {
      "ai-question": 13499,
      "best-choice": 15400,
@@ -19278,7 +19278,7 @@
    "sources": [
     {
      "name": "Intent rubric database",
-     "detail": "636089 rows; rows digest 20b2a9a3f6768f375afa5025448a8a9bbf0655a90d691b24e0d7ba532f72a3f2; generator build-intent-rubric.js (rubric v2)"
+     "detail": "637289 rows; rows digest 20b2a9a3f6768f375afa5025448a8a9bbf0655a90d691b24e0d7ba532f72a3f2; generator build-intent-rubric.js (rubric v2)"
     },
     {
      "name": "Search Console performance export",

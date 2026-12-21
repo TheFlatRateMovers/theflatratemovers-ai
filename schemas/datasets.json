@@ -2589,6 +2589,121 @@
      "@type": "WebPage",
      "@id": "https://theflatratemovers.com/datasets/decommissioning/",
      "name": "Decommissioning Dataset"
+    },
+    {
+     "@type": "Dataset",
+     "@id": "https://theflatratemovers.com/datasets-answer-evidence-questions.json#dataset",
+     "name": "Answer-Evidence Questions — the full question table of the Answer-Engine Evidence Dataset",
+     "description": "Every question of the buyer-intent rubric — 638739 rows generated from the rubric database, never hand-kept — with its intent class, service, geo scope, target page, money weight, Answer Panel membership state, and its fragment-binding state: bound exactly to the fragment that should answer it, covered at page level, or carrying no fragment on its target page yet. The full question rows are published in the companion files datasets-answer-evidence-questions.json, datasets-answer-evidence-questions-2.json, datasets-answer-evidence-questions-3.json, datasets-answer-evidence-questions-4.json, datasets-answer-evidence-questions-5.json, datasets-answer-evidence-questions-6.json, datasets-answer-evidence-questions-7.json, datasets-answer-evidence-questions-8.json, datasets-answer-evidence-questions-9.json, datasets-answer-evidence-questions-11.json (this node in those files, at the same @id, carries the array, split in rubric order into byte-balanced parts under the hosting per-file size cap); this file carries the counts and the references, so no file crosses the hosting per-file size limit as the rubric grows. This file carries part 1 of 10 of the array — rows 1–61313 of 638739 in rubric order; the 10 parts in file order are the full array. Rows omit a field whose value is the default: panelState defaults to “not a panel question.”, panelMember to false, owningFragmentId to null and moneyWeight to “standard”; non-default values are carried verbatim.",
+     "url": "https://theflatratemovers.com/datasets/answer-evidence/",
+     "identifier": "https://theflatratemovers.com/datasets-answer-evidence-questions.json#dataset",
+     "keywords": [
+      "answer engines",
+      "citation evidence",
+      "answer fragments",
+      "prompt panel",
+      "AI Overviews",
+      "retrieval machine"
+     ],
+     "datePublished": "2026-11-12",
+     "dateModified": "2026-12-18",
+     "version": "2026-12-18",
+     "inLanguage": "en-US",
+     "license": "https://creativecommons.org/licenses/by/4.0/",
+     "isAccessibleForFree": true,
+     "creator": {
+      "@id": "https://theflatratemovers.com/#organization",
+      "@type": "Organization",
+      "name": "The Flat Rate Movers",
+      "foundingDate": "2010-06",
+      "sameAs": [
+       "https://www.instagram.com/theflatratemoversllc/",
+       "https://www.threads.com/@theflatratemoversllc",
+       "https://x.com/ratemovers",
+       "https://www.youtube.com/@theflatratemovers",
+       "https://github.com/TheFlatRateMovers",
+       "https://medium.com/@ratemovers"
+      ]
+     },
+     "publisher": {
+      "@id": "https://theflatratemovers.com/#organization",
+      "@type": "Organization",
+      "name": "The Flat Rate Movers",
+      "foundingDate": "2010-06",
+      "sameAs": [
+       "https://www.instagram.com/theflatratemoversllc/",
+       "https://www.threads.com/@theflatratemoversllc",
+       "https://x.com/ratemovers",
+       "https://www.youtube.com/@theflatratemovers",
+       "https://github.com/TheFlatRateMovers",
+       "https://medium.com/@ratemovers"
+      ]
+     },
+     "spatialCoverage": [
+      {
+       "@type": "Place",
+       "name": "The Flat Rate Movers — Winchester",
+       "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 39.18711576,
+        "longitude": -78.1668352
+       },
+       "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "116 W Piccadilly St",
+        "addressLocality": "Winchester",
+        "addressRegion": "VA",
+        "postalCode": "22601"
+       }
+      },
+      {
+       "@type": "Place",
+       "name": "Flat Rate Movers Martinsburg WV",
+       "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 39.48319665,
+        "longitude": -77.94760443
+       },
+       "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "736 Williamsport Pike Suite 2",
+        "addressLocality": "Martinsburg",
+        "addressRegion": "WV",
+        "postalCode": "25404"
+       }
+      }
+     ],
+     "temporalCoverage": "2010/2026",
+     "variableMeasured": [
+      "Answer-Evidence Questions",
+      "coverage",
+      "distributions"
+     ],
+     "distribution": [
+      {
+       "@type": "DataDownload",
+       "contentUrl": "https://theflatratemovers.com/datasets-answer-evidence-questions.json",
+       "encodingFormat": "application/json"
+      },
+      {
+       "@type": "DataDownload",
+       "contentUrl": "https://theflatratemovers.com/ai-master-index.json",
+       "encodingFormat": "application/json"
+      }
+     ],
+     "includedInDataCatalog": {
+      "@type": "DataCatalog",
+      "@id": "https://theflatratemovers.com/datasets/#collection",
+      "name": "The Flat Rate Movers — AI Authority Estate Datasets",
+      "url": "https://theflatratemovers.com/datasets/"
+     },
+     "about": [
+      {
+       "@id": "https://theflatratemovers.com/#organization"
+      }
+     ],
+     "citation": "The Flat Rate Movers LLC (2026). Answer-Evidence Questions — the full question table of the Answer-Engine Evidence Dataset. https://theflatratemovers.com/datasets/answer-evidence/ CC BY 4.0.",
+     "measurementTechnique": "Compiled from The Flat Rate Movers estate records and verified against the signed master index (SHA-256) at https://theflatratemovers.com/ai-master-index.json."
     }
    ],
    "dateModified": "2026-11-03"

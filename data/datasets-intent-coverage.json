@@ -996,7 +996,7 @@
       "@id": "https://theflatratemovers.com/#dataset-intent-coverage-totals",
       "@type": "Dataset",
       "name": "The Flat Rate Movers \u2014 Intent Coverage Totals, Areas and Certificate Dataset",
-      "description": "Totals for this generation of the intent-coverage rubric, computed by the generator run of 2026-12-15: 643411 rows across 38 services \u2014 navigational-local (390261), cost (36644), how-process (27078), best-choice (38467), ai-question (150941). Per-service row counts are carried on the 38 coverage nodes in this file. Area coverage follows the service-area GeoJSON: 335 features in total; the Winchester footprint is 267 areas and the Martinsburg footprint is 89 areas, with 21 areas served by both branches and recorded as shared. The canonical serialization of the rows hashes to the SHA-256 digest recorded on this node (intentRowsDigest), which is also stored in the rubric database, so any reader can re-prove that the published totals describe the exact row set the generator produced. This file is itself a sealed distribution of the signed AI master index, under the certificate block recorded on this node.",
+      "description": "Totals for this generation of the intent-coverage rubric, computed by the generator run of 2026-12-15: 643525 rows across 38 services \u2014 navigational-local (390375), cost (36644), how-process (27078), best-choice (38467), ai-question (150941). Per-service row counts are carried on the 38 coverage nodes in this file. Area coverage follows the service-area GeoJSON: 335 features in total; the Winchester footprint is 267 areas and the Martinsburg footprint is 89 areas, with 21 areas served by both branches and recorded as shared. The canonical serialization of the rows hashes to the SHA-256 digest recorded on this node (intentRowsDigest), which is also stored in the rubric database, so any reader can re-prove that the published totals describe the exact row set the generator produced. This file is itself a sealed distribution of the signed AI master index, under the certificate block recorded on this node.",
       "keywords": [
         "coverage totals",
         "rows digest",
@@ -1107,7 +1107,7 @@
       "intentRowsDigest": "8f788f5595d6dedd50f29f126943543c796a177ac8b4bcb8f1a50c7c68172e4b",
       "intentRowsDigestAlgorithm": "SHA-256",
       "rowSources": {
-        "estateGenerated": 643411,
+        "estateGenerated": 643525,
         "pageDerived": 654,
         "gscObservedRows": 0
       },
@@ -1172,14 +1172,14 @@
           "name": "Winchester, VA",
           "type": "branch",
           "branch": "winchester",
-          "rows": 6094
+          "rows": 6141
         },
         {
           "area": "place-martinsburg-wv",
           "name": "Martinsburg, WV",
           "type": "branch",
           "branch": "martinsburg",
-          "rows": 5810
+          "rows": 5867
         },
         {
           "area": "place-leesburg-va",
@@ -3639,7 +3639,7 @@
         "racking-program": 8
       },
       "outcomeRollup": {
-        "rows": 643411,
+        "rows": 643525,
         "byHighestGate": {
           "none": 65471,
           "crawled": 22793,
@@ -3650,7 +3650,7 @@
         },
         "byStatus": {
           "unknown": 43940,
-          "awaiting-observation": 28603,
+          "awaiting-observation": 28717,
           "partial": 550334,
           "blocked": 0,
           "complete": 0
@@ -4171,7 +4171,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-19",
+      "dateModified": "2026-12-21",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -4222,16 +4222,16 @@
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
       "graphNode": "https://theflatratemovers.com/#service-local-regional",
-      "queryRows": 26572,
+      "queryRows": 26606,
       "queryRowsByIntentClass": {
-        "navigational-local": 14779,
+        "navigational-local": 14813,
         "cost": 2335,
         "how-process": 1895,
         "best-choice": 3592,
         "ai-question": 3970
       },
       "queryRowsBySource": {
-        "generated": 26571,
+        "generated": 26605,
         "gscObserved": 0
       },
       "generatedRowsEnrichedByGsc": 67,
@@ -4940,7 +4940,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-19",
+      "dateModified": "2026-12-21",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -4997,16 +4997,16 @@
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
       "graphNode": "https://theflatratemovers.com/#service-gun-safe",
-      "queryRows": 15613,
+      "queryRows": 15633,
       "queryRowsByIntentClass": {
-        "navigational-local": 9388,
+        "navigational-local": 9408,
         "cost": 891,
         "how-process": 505,
         "best-choice": 907,
         "ai-question": 3913
       },
       "queryRowsBySource": {
-        "generated": 15604,
+        "generated": 15624,
         "gscObserved": 0
       },
       "generatedRowsEnrichedByGsc": 28,
@@ -5831,16 +5831,16 @@
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
       "graphNode": "https://theflatratemovers.com/#service-transloading",
-      "queryRows": 20839,
+      "queryRows": 20849,
       "queryRowsByIntentClass": {
-        "navigational-local": 11349,
+        "navigational-local": 11359,
         "cost": 1719,
         "how-process": 1609,
         "best-choice": 1781,
         "ai-question": 4381
       },
       "queryRowsBySource": {
-        "generated": 20839,
+        "generated": 20849,
         "gscObserved": 0
       },
       "generatedRowsEnrichedByGsc": 17,
@@ -6164,7 +6164,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-21",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -6221,17 +6221,17 @@
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
       "graphNode": "https://theflatratemovers.com/#service-white-glove",
-      "queryRows": 17086,
+      "queryRows": 17096,
       "queryRowsByIntentClass": {
         "research": 9,
-        "navigational-local": 9803,
+        "navigational-local": 9813,
         "cost": 1093,
         "how-process": 713,
         "best-choice": 1104,
         "ai-question": 4364
       },
       "queryRowsBySource": {
-        "generated": 17086,
+        "generated": 17096,
         "gscObserved": 0
       },
       "generatedRowsEnrichedByGsc": 17,
@@ -9534,16 +9534,16 @@
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
       "graphNode": "https://theflatratemovers.com/#service-freight-rework-transloading",
-      "queryRows": 22804,
+      "queryRows": 22814,
       "queryRowsByIntentClass": {
-        "navigational-local": 13034,
+        "navigational-local": 13044,
         "cost": 1830,
         "how-process": 1773,
         "best-choice": 1491,
         "ai-question": 4596
       },
       "queryRowsBySource": {
-        "generated": 22724,
+        "generated": 22734,
         "gscObserved": 0
       },
       "generatedRowsEnrichedByGsc": 17,
@@ -10467,7 +10467,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-19",
+      "dateModified": "2026-12-21",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -10518,16 +10518,16 @@
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
       "graphNode": "https://theflatratemovers.com/#service-vaulted-storage",
-      "queryRows": 15902,
+      "queryRows": 15922,
       "queryRowsByIntentClass": {
-        "navigational-local": 8844,
+        "navigational-local": 8864,
         "cost": 824,
         "how-process": 439,
         "best-choice": 827,
         "ai-question": 4968
       },
       "queryRowsBySource": {
-        "generated": 15902,
+        "generated": 15922,
         "gscObserved": 0
       },
       "generatedRowsEnrichedByGsc": 17,
@@ -11043,7 +11043,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-21",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -11094,16 +11094,16 @@
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
       "graphNode": "https://theflatratemovers.com/#service-decommissioning",
-      "queryRows": 27313,
+      "queryRows": 27323,
       "queryRowsByIntentClass": {
-        "navigational-local": 21579,
+        "navigational-local": 21589,
         "cost": 818,
         "how-process": 759,
         "best-choice": 1132,
         "ai-question": 3025
       },
       "queryRowsBySource": {
-        "generated": 27313,
+        "generated": 27323,
         "gscObserved": 0
       },
       "generatedRowsEnrichedByGsc": 17,

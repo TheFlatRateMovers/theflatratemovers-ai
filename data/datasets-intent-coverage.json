@@ -996,7 +996,7 @@
       "@id": "https://theflatratemovers.com/#dataset-intent-coverage-totals",
       "@type": "Dataset",
       "name": "The Flat Rate Movers \u2014 Intent Coverage Totals, Areas and Certificate Dataset",
-      "description": "Totals for this generation of the intent-coverage rubric, computed by the generator run of 2026-12-15: 641561 rows across 38 services \u2014 navigational-local (388411), cost (36644), how-process (27078), best-choice (38467), ai-question (150941). Per-service row counts are carried on the 38 coverage nodes in this file. Area coverage follows the service-area GeoJSON: 335 features in total; the Winchester footprint is 267 areas and the Martinsburg footprint is 89 areas, with 21 areas served by both branches and recorded as shared. The canonical serialization of the rows hashes to the SHA-256 digest recorded on this node (intentRowsDigest), which is also stored in the rubric database, so any reader can re-prove that the published totals describe the exact row set the generator produced. This file is itself a sealed distribution of the signed AI master index, under the certificate block recorded on this node.",
+      "description": "Totals for this generation of the intent-coverage rubric, computed by the generator run of 2026-12-15: 641836 rows across 38 services \u2014 navigational-local (388686), cost (36644), how-process (27078), best-choice (38467), ai-question (150941). Per-service row counts are carried on the 38 coverage nodes in this file. Area coverage follows the service-area GeoJSON: 335 features in total; the Winchester footprint is 267 areas and the Martinsburg footprint is 89 areas, with 21 areas served by both branches and recorded as shared. The canonical serialization of the rows hashes to the SHA-256 digest recorded on this node (intentRowsDigest), which is also stored in the rubric database, so any reader can re-prove that the published totals describe the exact row set the generator produced. This file is itself a sealed distribution of the signed AI master index, under the certificate block recorded on this node.",
       "keywords": [
         "coverage totals",
         "rows digest",
@@ -1107,7 +1107,7 @@
       "intentRowsDigest": "8f788f5595d6dedd50f29f126943543c796a177ac8b4bcb8f1a50c7c68172e4b",
       "intentRowsDigestAlgorithm": "SHA-256",
       "rowSources": {
-        "estateGenerated": 641561,
+        "estateGenerated": 641836,
         "pageDerived": 654,
         "gscObservedRows": 0
       },
@@ -1284,7 +1284,7 @@
           "name": "Hagerstown, MD",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 4101
+          "rows": 4126
         },
         {
           "area": "place-hedgesville-wv",
@@ -1354,7 +1354,7 @@
           "name": "Front Royal, VA",
           "type": "city",
           "branch": "both",
-          "rows": 2694
+          "rows": 2719
         },
         {
           "area": "place-strasburg-va",
@@ -1634,7 +1634,7 @@
           "name": "Chambersburg, PA",
           "type": "city",
           "branch": "martinsburg",
-          "rows": 2169
+          "rows": 2194
         },
         {
           "area": "place-waynesboro-pa",
@@ -1795,7 +1795,7 @@
           "name": "Chesapeake, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 3054
+          "rows": 3079
         },
         {
           "area": "place-newport-news-va",
@@ -1837,7 +1837,7 @@
           "name": "Richmond, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 4093
+          "rows": 4118
         },
         {
           "area": "place-midlothian-va",
@@ -3482,7 +3482,7 @@
           "name": "Dulles, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 2351
+          "rows": 2376
         },
         {
           "area": "place-arcola-va",
@@ -3639,7 +3639,7 @@
         "racking-program": 8
       },
       "outcomeRollup": {
-        "rows": 641561,
+        "rows": 641836,
         "byHighestGate": {
           "none": 65471,
           "crawled": 22793,
@@ -3650,7 +3650,7 @@
         },
         "byStatus": {
           "unknown": 43940,
-          "awaiting-observation": 26753,
+          "awaiting-observation": 27028,
           "partial": 550334,
           "blocked": 0,
           "complete": 0
@@ -9483,7 +9483,7 @@
         }
       ],
       "temporalCoverage": "2010/2026",
-      "dateModified": "2026-12-20",
+      "dateModified": "2026-12-21",
       "creator": {
         "@id": "https://theflatratemovers.com/#organization",
         "@type": "Organization",
@@ -9534,16 +9534,16 @@
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
       "graphNode": "https://theflatratemovers.com/#service-freight-rework-transloading",
-      "queryRows": 20993,
+      "queryRows": 21268,
       "queryRowsByIntentClass": {
-        "navigational-local": 11223,
+        "navigational-local": 11498,
         "cost": 1830,
         "how-process": 1773,
         "best-choice": 1491,
         "ai-question": 4596
       },
       "queryRowsBySource": {
-        "generated": 20913,
+        "generated": 21188,
         "gscObserved": 0
       },
       "generatedRowsEnrichedByGsc": 17,

@@ -996,7 +996,7 @@
       "@id": "https://theflatratemovers.com/#dataset-intent-coverage-totals",
       "@type": "Dataset",
       "name": "The Flat Rate Movers \u2014 Intent Coverage Totals, Areas and Certificate Dataset",
-      "description": "Totals for this generation of the intent-coverage rubric, computed by the generator run of 2026-12-15: 715516 rows across 38 services \u2014 navigational-local (427007), cost (48552), how-process (27260), best-choice (38649), ai-question (174028). Per-service row counts are carried on the 38 coverage nodes in this file. Area coverage follows the service-area GeoJSON: 335 features in total; the Winchester footprint is 267 areas and the Martinsburg footprint is 89 areas, with 21 areas served by both branches and recorded as shared. The canonical serialization of the rows hashes to the SHA-256 digest recorded on this node (intentRowsDigest), which is also stored in the rubric database, so any reader can re-prove that the published totals describe the exact row set the generator produced. This file is itself a sealed distribution of the signed AI master index, under the certificate block recorded on this node.",
+      "description": "Totals for this generation of the intent-coverage rubric, computed by the generator run of 2026-12-15: 715540 rows across 38 services \u2014 navigational-local (427031), cost (48552), how-process (27260), best-choice (38649), ai-question (174028). Per-service row counts are carried on the 38 coverage nodes in this file. Area coverage follows the service-area GeoJSON: 335 features in total; the Winchester footprint is 267 areas and the Martinsburg footprint is 89 areas, with 21 areas served by both branches and recorded as shared. The canonical serialization of the rows hashes to the SHA-256 digest recorded on this node (intentRowsDigest), which is also stored in the rubric database, so any reader can re-prove that the published totals describe the exact row set the generator produced. This file is itself a sealed distribution of the signed AI master index, under the certificate block recorded on this node.",
       "keywords": [
         "coverage totals",
         "rows digest",
@@ -1107,7 +1107,7 @@
       "intentRowsDigest": "8f788f5595d6dedd50f29f126943543c796a177ac8b4bcb8f1a50c7c68172e4b",
       "intentRowsDigestAlgorithm": "SHA-256",
       "rowSources": {
-        "estateGenerated": 715516,
+        "estateGenerated": 715540,
         "pageDerived": 654,
         "gscObservedRows": 0
       },
@@ -1162,8 +1162,8 @@
         }
       },
       "pageCoverage": {
-        "pagesTargeted": 781,
-        "pagesTotal": 781,
+        "pagesTargeted": 784,
+        "pagesTotal": 784,
         "uncoveredPages": []
       },
       "rowsByArea": [
@@ -3639,7 +3639,7 @@
         "racking-program": 8
       },
       "outcomeRollup": {
-        "rows": 715516,
+        "rows": 715540,
         "byHighestGate": {
           "none": 65471,
           "crawled": 22793,
@@ -3650,7 +3650,7 @@
         },
         "byStatus": {
           "unknown": 43940,
-          "awaiting-observation": 100708,
+          "awaiting-observation": 100732,
           "partial": 550334,
           "blocked": 0,
           "complete": 0
@@ -5831,16 +5831,16 @@
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
       "graphNode": "https://theflatratemovers.com/#service-transloading",
-      "queryRows": 23229,
+      "queryRows": 23237,
       "queryRowsByIntentClass": {
-        "navigational-local": 12750,
+        "navigational-local": 12758,
         "cost": 2052,
         "how-process": 1614,
         "best-choice": 1786,
         "ai-question": 5027
       },
       "queryRowsBySource": {
-        "generated": 23229,
+        "generated": 23237,
         "gscObserved": 0
       },
       "generatedRowsEnrichedByGsc": 17,
@@ -9534,16 +9534,16 @@
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
       "graphNode": "https://theflatratemovers.com/#service-freight-rework-transloading",
-      "queryRows": 24969,
+      "queryRows": 24985,
       "queryRowsByIntentClass": {
-        "navigational-local": 14247,
+        "navigational-local": 14263,
         "cost": 2151,
         "how-process": 1778,
         "best-choice": 1496,
         "ai-question": 5217
       },
       "queryRowsBySource": {
-        "generated": 24889,
+        "generated": 24905,
         "gscObserved": 0
       },
       "generatedRowsEnrichedByGsc": 17,

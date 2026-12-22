@@ -996,7 +996,7 @@
       "@id": "https://theflatratemovers.com/#dataset-intent-coverage-totals",
       "@type": "Dataset",
       "name": "The Flat Rate Movers \u2014 Intent Coverage Totals, Areas and Certificate Dataset",
-      "description": "Totals for this generation of the intent-coverage rubric, computed by the generator run of 2026-12-15: 714995 rows across 38 services \u2014 navigational-local (426486), cost (48552), how-process (27260), best-choice (38649), ai-question (174028). Per-service row counts are carried on the 38 coverage nodes in this file. Area coverage follows the service-area GeoJSON: 335 features in total; the Winchester footprint is 267 areas and the Martinsburg footprint is 89 areas, with 21 areas served by both branches and recorded as shared. The canonical serialization of the rows hashes to the SHA-256 digest recorded on this node (intentRowsDigest), which is also stored in the rubric database, so any reader can re-prove that the published totals describe the exact row set the generator produced. This file is itself a sealed distribution of the signed AI master index, under the certificate block recorded on this node.",
+      "description": "Totals for this generation of the intent-coverage rubric, computed by the generator run of 2026-12-15: 715006 rows across 38 services \u2014 navigational-local (426497), cost (48552), how-process (27260), best-choice (38649), ai-question (174028). Per-service row counts are carried on the 38 coverage nodes in this file. Area coverage follows the service-area GeoJSON: 335 features in total; the Winchester footprint is 267 areas and the Martinsburg footprint is 89 areas, with 21 areas served by both branches and recorded as shared. The canonical serialization of the rows hashes to the SHA-256 digest recorded on this node (intentRowsDigest), which is also stored in the rubric database, so any reader can re-prove that the published totals describe the exact row set the generator produced. This file is itself a sealed distribution of the signed AI master index, under the certificate block recorded on this node.",
       "keywords": [
         "coverage totals",
         "rows digest",
@@ -1107,7 +1107,7 @@
       "intentRowsDigest": "8f788f5595d6dedd50f29f126943543c796a177ac8b4bcb8f1a50c7c68172e4b",
       "intentRowsDigestAlgorithm": "SHA-256",
       "rowSources": {
-        "estateGenerated": 714995,
+        "estateGenerated": 715006,
         "pageDerived": 654,
         "gscObservedRows": 0
       },
@@ -1172,14 +1172,14 @@
           "name": "Winchester, VA",
           "type": "branch",
           "branch": "winchester",
-          "rows": 6259
+          "rows": 6263
         },
         {
           "area": "place-martinsburg-wv",
           "name": "Martinsburg, WV",
           "type": "branch",
           "branch": "martinsburg",
-          "rows": 6034
+          "rows": 6038
         },
         {
           "area": "place-leesburg-va",
@@ -1200,7 +1200,7 @@
           "name": "Sterling, VA",
           "type": "city",
           "branch": "winchester",
-          "rows": 5005
+          "rows": 5008
         },
         {
           "area": "place-stephens-city-va",
@@ -3639,7 +3639,7 @@
         "racking-program": 8
       },
       "outcomeRollup": {
-        "rows": 714995,
+        "rows": 715006,
         "byHighestGate": {
           "none": 65471,
           "crawled": 22793,
@@ -3650,7 +3650,7 @@
         },
         "byStatus": {
           "unknown": 43940,
-          "awaiting-observation": 100187,
+          "awaiting-observation": 100198,
           "partial": 550334,
           "blocked": 0,
           "complete": 0
@@ -4222,16 +4222,16 @@
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
       "graphNode": "https://theflatratemovers.com/#service-local-regional",
-      "queryRows": 28759,
+      "queryRows": 28763,
       "queryRowsByIntentClass": {
-        "navigational-local": 15977,
+        "navigational-local": 15981,
         "cost": 2668,
         "how-process": 1900,
         "best-choice": 3597,
         "ai-question": 4616
       },
       "queryRowsBySource": {
-        "generated": 28758,
+        "generated": 28762,
         "gscObserved": 0
       },
       "generatedRowsEnrichedByGsc": 67,
@@ -4997,16 +4997,16 @@
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
       "graphNode": "https://theflatratemovers.com/#service-gun-safe",
-      "queryRows": 17601,
+      "queryRows": 17605,
       "queryRowsByIntentClass": {
-        "navigational-local": 10387,
+        "navigational-local": 10391,
         "cost": 1224,
         "how-process": 510,
         "best-choice": 912,
         "ai-question": 4559
       },
       "queryRowsBySource": {
-        "generated": 17592,
+        "generated": 17596,
         "gscObserved": 0
       },
       "generatedRowsEnrichedByGsc": 28,
@@ -6023,16 +6023,16 @@
       ],
       "url": "https://theflatratemovers.com/datasets/intent-coverage/",
       "graphNode": "https://theflatratemovers.com/#service-final-mile",
-      "queryRows": 16502,
+      "queryRows": 16505,
       "queryRowsByIntentClass": {
-        "navigational-local": 10200,
+        "navigational-local": 10203,
         "cost": 1365,
         "how-process": 958,
         "best-choice": 1050,
         "ai-question": 2929
       },
       "queryRowsBySource": {
-        "generated": 16502,
+        "generated": 16505,
         "gscObserved": 0
       },
       "generatedRowsEnrichedByGsc": 17,
